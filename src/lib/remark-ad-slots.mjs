@@ -5,7 +5,7 @@
 // Markupen som injiseres må matche AdSlot.astro for format='in-content'
 // så CSS-en treffer (deler felles is:global-regler i AdSlot.astro).
 
-const CLIENT_ID = 'ca-pub-6610380824794050';
+const CLIENT_ID = 'ca-pub-6512975307570989';
 
 function escapeHtml(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')

@@ -9,7 +9,7 @@ export interface AdSlotOptions {
   lang?: 'nb' | 'sv' | 'en';
 }
 
-const CLIENT_ID = 'ca-pub-6610380824794050';
+const CLIENT_ID = 'ca-pub-6512975307570989';
 
 function escape(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
