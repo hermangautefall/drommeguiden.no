@@ -1,0 +1,58 @@
+# nb_slug	da_slug	seksjon
+# Danske slugger for guider og soevnartikler.
+#
+# Translitterering foelger artikkelkonvensjonen i drommer-da: oe, ae, aa.
+# Merk at sti-segmentene i i18n/config.ts bruker en annen regel — /da/dromme/
+# og /da/sovn/ med enkel o. Det er inkonsekvent, men det staar allerede slik
+# i live-URLer og roeres ikke her.
+#
+# To eksisterende slugger bryter oe-regelen: afdod-person og at-do. Begge er
+# fra 13. september, foer konvensjonen ble satt. De staar som de staar, fordi
+# aa endre dem ville brutt URLer Google har indeksert.
+barn-og-drommer	boern-og-droemme	guider
+drommejournalen	droemmejournalen	guider
+drommer-om-avdode	droemme-om-afdoede	guider
+falsk-oppvakning	falsk-opvaagnen	guider
+farger-i-drommer	farver-i-droemme	guider
+gjentakende-drommer	gentagne-droemme	guider
+hva-er-drommer	hvad-er-droemme	guider
+lucid-dromming	lucid-droemning	guider
+mareritt	mareridt	guider
+nattskrekk	natteskraek	guider
+norske-drommesymboler	nordiske-droemmesymboler	guider
+profetiske-drommer	profetiske-droemme	guider
+sovnparalyse	soevnparalyse	guider
+stress-og-drommer	stress-og-droemme	guider
+alkohol-sovn	alkohol-soevn	sovn
+angst-sovn	angst-soevn	sovn
+astralprosjeksjon	astralprojektion	sovn
+beroemte-drommer	beroemte-droemme	sovn
+depresjon-sovn	depression-soevn	sovn
+dognrytme	doegnrytme	sovn
+drommer-og-hjernen	droemme-og-hjernen	sovn
+hva-er-sovn	hvad-er-soevn	sovn
+hvit-stoy-sovn	hvid-stoej-soevn	sovn
+hvorfor-drommer-vi	hvorfor-droemmer-vi	sovn
+koffein-sovn	koffein-soevn	sovn
+leggetidsrutine	sengetidsrutine	sovn
+melatonin	melatonin	sovn
+menopause-sovn	overgangsalder-soevn	sovn
+norrene-drommesagaer	nordiske-droemmesagaer	sovn
+polyfasisk-sovn	polyfasisk-soevn	sovn
+ptsd-drommer	ptsd-droemme	sovn
+sorg-sovn	sorg-soevn	sovn
+soverom-sovn	sovevaerelse-soevn	sovn
+sovn-eldre	soevn-aeldre	sovn
+sovn-graviditet	soevn-graviditet	sovn
+sovn-immunforsvar	soevn-immunforsvar	sovn
+sovnapne	soevnapnoe	sovn
+sovnapper	soevnapps	sovn
+sovnbehov	soevnbehov	sovn
+sovnfaser	soevnfaser	sovn
+sovnhygiene	soevnhygiejne	sovn
+sovnmaske	soevnmaske	sovn
+sovnproblemer	soevnproblemer	sovn
+sovntilskudd	soevntilskud	sovn
+tenaring-sovn	teenager-soevn	sovn
+trening-sovn	traening-soevn	sovn
+vektet-teppe	tyngdedyne	sovn

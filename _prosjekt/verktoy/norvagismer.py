@@ -89,7 +89,20 @@ MYK = [
 # Felter som med vilje beholder den norske formen: nb_slug er koblingen til
 # den norske filen, og bilde peker paa en fil med norsk navn paa disk. Begge
 # SKAL staa uendret, saa de skal ikke leses som broedtekst.
-NORSKE_FELT = re.compile(r'^\s*(nb_slug|bilde|slug|dato|oppdatert|author|da_slug|kategori)\s*:')
+NORSKE_FELT = re.compile(r'^\s*(nb_slug|bilde|slug|dato|oppdatert|author|da_slug|kategori|seksjon|leseminutter|sv_slug|en_slug|de_slug|relaterte\w*)\s*:')
+
+# URLer er ikke broedtekst. Soevnartiklene lenker til norske kilder, og
+# «seksjon» og «sykdom» inne i en NHI- eller Helse-Bergen-sti ble lest som
+# norvagismer. Samme feilklasse som da «gate» felte lufthavnen: regelen
+# traff noe som ikke er tekst en leser ser.
+URL = re.compile(r'<?https?://\S+>?|(?<=\])\([^)]*\)')
+
+# Kildelister: «- Helsenorge — ["Depresjon — en oversikt"](url)». Tittelen paa
+# et norsk verk skal IKKE oversettes, saa lenketeksten paa en listelinje er
+# ikke broedtekst. Maskeres bare der — i selve teksten skal [...] fortsatt
+# leses, for der er det en lenke som skulle vaert strippet.
+KILDELINJE = re.compile(r'^\s*-\s')
+LENKETEKST = re.compile(r'\[[^\]]*\]')
 
 def skann(sti):
     tekst = pathlib.Path(sti).read_text()
@@ -97,6 +110,9 @@ def skann(sti):
     for lnr, linje in enumerate(tekst.split('\n'), 1):
         if NORSKE_FELT.match(linje):
             continue
+        linje = URL.sub(lambda x: ' ' * len(x.group(0)), linje)
+        if KILDELINJE.match(linje):
+            linje = LENKETEKST.sub(lambda x: ' ' * len(x.group(0)), linje)
         for regler, ut in ((HARD, h), (MYK, m)):
             for moenster, forkl in regler:
                 for t in re.finditer(moenster, linje, re.I):
