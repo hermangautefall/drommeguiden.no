@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Sovn from '../../../layouts/Sovn.astro';
+import { seksjonsAlternates } from '../../../lib/seksjons-alternates';
 import { pathFor } from '../../../i18n/utils';
 import type { Lang } from '../../../i18n/config';
 
@@ -15,21 +16,7 @@ export async function getStaticPaths() {
 const { artikkel } = Astro.props;
 const { Content } = await render(artikkel);
 
-const alternates: { lang: Lang; url: string }[] = [
-  { lang: 'en', url: `https://drommeguiden.no${pathFor('en', 'sovn', artikkel.data.slug)}` },
-];
-if (artikkel.data.nb_slug) {
-  alternates.push({
-    lang: 'nb',
-    url: `https://drommeguiden.no${pathFor('nb', 'sovn', artikkel.data.nb_slug)}`,
-  });
-}
-if (artikkel.data.sv_slug) {
-  alternates.push({
-    lang: 'sv',
-    url: `https://drommeguiden.no${pathFor('sv', 'sovn', artikkel.data.sv_slug)}`,
-  });
-}
+const alternates = await seksjonsAlternates('sovn', artikkel.data.nb_slug ?? artikkel.data.slug);
 ---
 
 <Sovn
