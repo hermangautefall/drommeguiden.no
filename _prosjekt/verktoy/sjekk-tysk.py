@@ -52,6 +52,21 @@ for f in filer:
     elif nb in KART and KART[nb] != f.stem:
         feil['slug avviker fra slugkartet'].append(f"{n}: kartet sier {KART[nb]}")
 
+    # Lengde mot den engelske kilden, som er det tysk oversettes fra.
+    # Tysk har aldri hatt dette problemet — alle 237 ligger paa 95–109 % —
+    # fordi hver artikkel ble skrevet under kontraktens ±10 %-krav. Dansk
+    # hadde ti artikler paa 34–59 % av kilden i tre maaneder, nettopp fordi
+    # ingen port maalte det. Sjekken staar her for at det ikke skal kunne
+    # skje naar de siste fire skrives.
+    if nb and nb in EN_FOR_NB:
+        en_fil = EN / f'{EN_FOR_NB[nb]}.md'
+        if en_fil.exists():
+            o_de = len(t.split('---', 2)[2].split())
+            o_en = len(en_fil.read_text().split('---', 2)[2].split())
+            if o_en and not 85 <= 100 * o_de / o_en <= 115:
+                feil['lengde utenfor 85–115 % av engelsk kilde'].append(
+                    f"{n}: {o_de} mot {o_en} ord = {100 * o_de / o_en:.0f} %")
+
     kat = felt(front, 'kategori')
     if kat not in KATEGORIER:
         feil['ugyldig kategori'].append(f"{n}: {kat}")

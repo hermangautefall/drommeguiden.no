@@ -43,7 +43,7 @@ kontakt med hverandre. I gresk mytologi ble veversken Arachne forvandlet
 til en edderkopp av gudinnen Athene, som straff for å ha utfordret gudinnen
 selv i vevekunst — en historie som knytter edderkoppen til talent så stort
 at det kan bli farlig. I Vest-Afrika er Anansi en av de mest kjente
-skikkelsene i muntlig fortellertradisjon — en klok og lurvete
+skikkelsene i muntlig fortellertradisjon — en klok og slu
 historieforteller. Og i flere nordamerikanske urfolkstradisjoner er Spider
 Woman en skapende kraft som vever selve verdens struktur. Er edderkoppen i
 drømmen din fredfull og arbeidsom, snarere enn truende, peker det ofte mot

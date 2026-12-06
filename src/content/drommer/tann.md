@@ -22,7 +22,7 @@ relaterte_sovn:
   - sovnfaser
 ---
 
-## Halvannet tusen år med tanntap
+## Snart to tusen år med tanntap
 
 En av de eldste bevarte tekstene om drømmetydning i det hele tatt tar for seg akkurat denne drømmen. Rundt år 200 skrev den greske forfatteren Artemidoros fra Daldis ned en systematisk drømmebok, *Oneirocritica*, der tenner ble tolket som representanter for medlemmer av husholdningen. Å miste en tann i drømme kunne varsle tap av en slektning, eller tap av penger og eiendom, avhengig av hvilken tann det gjaldt og hvordan den forsvant. Tanken om at tennene «står for» de nærmeste, har overlevd i ulike former helt frem til vår tid, selv om få av oss i dag tenker bevisst på det slik.
 
@@ -30,7 +30,7 @@ Det sier noe om denne drømmens kraft at den har blitt tolket, nesten uavbrutt, 
 
 ## Overtroen som overlevde
 
-I folketro utbredt i store deler av Europa og Hellas ble det å miste tenner i en drøm gjerne forstått som et varsel om sykdom eller dødsfall i familien. Det er en dyster tolkning etter dagens standard, men den peker mot noe som fortsatt er sant den dag i dag: tanndrømmer oppleves som tunge, kroppslige varsler — noe som kjennes viktig når du våkner, selv om du ikke helt vet hvorfor.
+I folketro utbredt i store deler av Europa ble det å miste tenner i en drøm gjerne forstått som et varsel om sykdom eller dødsfall i familien. Det er en dyster tolkning etter dagens standard, men den peker mot noe som fortsatt er sant den dag i dag: tanndrømmer oppleves som tunge, kroppslige varsler — noe som kjennes viktig når du våkner, selv om du ikke helt vet hvorfor.
 
 I dag forstås denne gamle overtroen sjelden bokstavelig. De færreste av oss tenker lenger at en tanndrøm faktisk varsler et dødsfall i familien. Men selve intensiteten i drømmen — den ubehagelige refleksen av å kjenne etter med tungen når man våkner, bare for å være sikker på at tennene fortsatt sitter der de skal — har overlevd overtroen selv, som en slags kroppslig ekko av en gammel frykt. Det er nesten som om kroppen husker alvoret lenge etter at forklaringen bak det er glemt.
 

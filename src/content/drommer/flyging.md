@@ -45,7 +45,7 @@ Noen bruker flyging bevisst som et signal de har avtalt med seg selv: klarer jeg
 
 ## Formen på flukten forteller noe
 
-Måten flyvningen oppleves på, gir ofte mer informasjon enn at den skjer i det hele tatt.
+Måten flygingen oppleves på, gir ofte mer informasjon enn at den skjer i det hele tatt.
 
 **Høyt og fritt:** en følelse av mestring, selvtillit og god kontroll på retningen livet ditt tar akkurat nå.
 

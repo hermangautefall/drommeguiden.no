@@ -42,7 +42,20 @@ for f in filer:
     nb = felt(front, 'nb_slug')
     if not nb:
         feil['mangler nb_slug'].append(n)
-    elif not (NB / f'{nb}.md').exists():
+    elif (NB / f'{nb}.md').exists():
+        # Lengde mot kilden. Ingen port maalte dette, og ti artikler laa derfor
+        # paa 34–59 % av kilden i tre maaneder — edderkop, hund, kat, slange,
+        # tann og fem til, altsaa de mest soekte symbolene paa hele siden.
+        # De var ikke forkortede oversettelser, men selvstendig skrevne
+        # artikler presset inn i en fast mal med seks H2-er. Agentene
+        # rapporterte sin egen ordtelling, men bare for filene de selv skrev,
+        # saa en fil ingen skrev om igjen ble aldri maalt.
+        o_da = len(t.split('---', 2)[2].split())
+        o_nb = len((NB / f'{nb}.md').read_text().split('---', 2)[2].split())
+        if o_nb and not 85 <= 100 * o_da / o_nb <= 115:
+            feil['lengde utenfor 85–115 % av norsk kilde'].append(
+                f"{n}: {o_da} mot {o_nb} ord = {100 * o_da / o_nb:.0f} %")
+    if nb and not (NB / f'{nb}.md').exists():
         feil['nb_slug peker paa ingenting'].append(f"{n} → {nb}")
     elif nb in KART and KART[nb] != f.stem:
         feil['slug avviker fra slugkartet'].append(f"{n}: kartet sier {KART[nb]}")

@@ -61,7 +61,7 @@ symbolikk, kan kattedrømmen handle om sannheter som er i ferd med å komme
 til overflaten.
 
 Sto katten stille og stirret på noe du selv ikke kunne se — inn i et mørkt
-hjørne, mot en vegg, ut i tomme luften — forsterker det gjerne akkurat
+hjørne, mot en vegg, ut i den tomme luften — forsterker det gjerne akkurat
 denne tolkningen. Det er et bilde de fleste kjenner igjen fra virkelige
 katter, og i en drøm blir det ofte lest som at det finnes noe utenfor din
 egen oppmerksomhet som fortjener at du ser nærmere etter — en detalj, en
@@ -80,7 +80,7 @@ ofte mot det ukjente, det skjulte, eller en ubevisst frykt du bærer på uten
 selvrefleksjon: en invitasjon til å betrakte deg selv med nysgjerrighet i
 stedet for selvkritikk.
 
-## Sanselighet og feminine energi
+## Sanselighet og feminin energi
 
 I mange tradisjoner er katten knyttet til feminine arketyper. Det betyr
 ikke at drømmen bare er relevant for kvinner — det handler om kvaliteter
@@ -93,7 +93,7 @@ siste, kan drømmen minne deg om å komme tilbake til kroppen og sansene.
 Hva katten gjorde i drømmen kan nyansere dette videre. En katt som ligger
 og spinner symboliserer gjerne tilfredshet og velvære — en påminnelse om
 at det er lov å nyte øyeblikket uten at det skal føre til noe mer. En katt
-på jakt representerer derimot en mer målrettet feminine styrke: stille,
+på jakt representerer derimot en mer målrettet feminin styrke: stille,
 fokusert og effektiv, uten å måtte heve stemmen for å nå målet sitt. Og en
 katt som strekker seg langsomt, nesten dovent, etter å ha ligget lenge i
 ro, kan peke mot en periode der du trenger å bevege deg i eget tempo — uten
