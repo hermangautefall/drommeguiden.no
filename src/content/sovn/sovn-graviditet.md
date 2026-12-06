@@ -81,7 +81,7 @@ Disse drømmene er normale og er et tegn på at hjernen bearbeider en av de stø
 
 **Emosjonell uro.** Skriv ned bekymringer og tanker før leggetid — ikke for å løse dem, men for å "parkere" dem. En enkel dagbok fungerer godt. Se også guiden om [drømmejournalen](/guider/drommejournalen/) for en struktur som fungerer spesielt godt i denne perioden.
 
-**Hvil på dagtid.** En kort søvn (20–30 minutter) midt på dagen er ikke latskap — det er nødvendig kompensasjon. Etter 15. uke anbefales ikke lang ryggleie, så sørg for sideleie eller sittende posisjon.
+**Hvil på dagtid.** En kort søvn (20–30 minutter) midt på dagen er ikke latskap — det er nødvendig kompensasjon. Lang ryggleie anbefales ikke i siste del av svangerskapet, så sørg for sideleie eller sittende posisjon.
 
 ## Hva du ikke bør gjøre
 

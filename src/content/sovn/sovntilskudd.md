@@ -61,7 +61,7 @@ Typisk dose: 100–200 mg 30–60 minutter før leggetid.
 
 Valerian (baldrian) er det klassiske urte-sovemiddelet, brukt i europeisk folkemedisin siden antikken. Forskning er langt mer blandet enn populariteten tilsier.
 
-Meta-analyser viser moderat og inkonsistent støtte for redusert innsovningstid og bedret søvnkvalitet. Effekten er gjerne svak i enkeltskudier, men noen individer responderer bra. Sikkerheten er god.
+Meta-analyser viser moderat og inkonsistent støtte for redusert innsovningstid og bedret søvnkvalitet. Effekten er gjerne svak i enkeltstudier, men noen individer responderer bra. Sikkerheten er god.
 
 Viktig: valerian tar gjerne 2–4 ukers regelmessig bruk før eventuell effekt sees — det er ikke et akutt sovemiddel.
 

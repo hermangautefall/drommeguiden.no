@@ -69,7 +69,7 @@ Temaene i overgangsalderens drømmer er gjerne knyttet til identitet, roller, kr
 
 **Unngå kjente triggere.** Koffein, alkohol og krydret mat kan forverre hetebølger hos mange — særlig om kvelden.
 
-## En livsfaseovergang, ikke bare en søvnstyrrelse
+## En livsfaseovergang, ikke bare en søvnforstyrrelse
 
 Det er verdt å si høyt: overgangsalderen er ikke bare et medisinsk problem som skal fikses. Det er en livsfaseovergang med psykologisk og eksistensielt innhold som fortjener rom og oppmerksomhet.
 

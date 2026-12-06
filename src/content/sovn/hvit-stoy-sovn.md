@@ -33,11 +33,11 @@ Det er ikke magisk. Det er akustikk.
 
 ## De ulike støy-typene
 
-**Hvit støy** er det tradisjonelle valget — alle frekvenser likt. Mange opplever det som skarpt og anstrengende ved høy volum.
+**Hvit støy** er det tradisjonelle valget — alle frekvenser likt. Mange opplever det som skarpt og anstrengende ved høyt volum.
 
 **Rosa støy** har mer energi i de lavere frekvensene enn de høye — det høres mykere ut, som regn på et tak. Forskning fra 2017 (Northwestern University) viste at rosa støy synkronisert med hjernebølger under dyp søvn økte minnekonsolideringen hos eldre. Det er forsiktige, lovende funn.
 
-**Brunt støy** (også kalt rød støy) har enda mer energi i de lave frekvensene og lyder som tung regn, torden i det fjerne eller en elv. Mange opplever det som det mest behagelige av de tre.
+**Brunt støy** (også kalt rød støy) har enda mer energi i de lave frekvensene og lyder som tungt regn, torden i det fjerne eller en elv. Mange opplever det som det mest behagelige av de tre.
 
 **Naturlyder** — regn, hav, skog, bekk — er populære og har et psykologisk element utover ren lydmaskering: de er assosiert med trygghet og natur, noe som kan bidra til raskere avslapning.
 
@@ -72,7 +72,7 @@ Klassisk musikk, ambient elektronika, akustisk gitar og piano er blant de best s
 
 ## Beste fremgangsmåte
 
-**Volum:** Hold støyen på et lavt til moderat nivå — 50–65 dB er et vanlig anbefalt område. For høy volum kan faktisk forstyrre søvnen.
+**Volum:** Hold støyen på et lavt til moderat nivå — 50–65 dB er et vanlig anbefalt område. For høyt volum kan faktisk forstyrre søvnen.
 
 **Konsistens:** Bruk den samme lyden konsistent, så hjernen kondisjoneres til å assosiere den med søvn.
 

@@ -25,7 +25,7 @@ Men ikke for alle, og ikke av de grunnene mange tror.
 
 ## Hva er et vektet teppe?
 
-Et vektet teppe er et teppe fylt med et tungt materiale — oftest glassperler eller plastgranulat — som gir jevnt trykk over kroppen. Vekten varierer vanligvis mellom 4 og 12 kilo, mot en vanlig dunduks vekt på rundt 1 kilo.
+Et vektet teppe er et teppe fylt med et tungt materiale — oftest glassperler eller plastgranulat — som gir jevnt trykk over kroppen. Vekten varierer vanligvis mellom 4 og 12 kilo, mot en vanlig dundynes vekt på rundt 1 kilo.
 
 Det jevne trykket over kroppen kalles "Deep Pressure Stimulation" (DPS) — og det er her den dokumenterte effekten ligger.
 
@@ -59,7 +59,7 @@ Det hjelper sannsynligvis mindre for:
 
 **Søvnapné** — trykket over brystet kan faktisk være kontraproduktivt ved respirasjonsproblemer.
 
-**Klausofobi** — noen opplever den tunge vekten som innestengt og ubehagelig.
+**Klaustrofobi** — noen opplever den tunge vekten som innestengt og ubehagelig.
 
 **Varme sover** — vektede tepper holder mer varme enn vanlige dyner og kan forverre søvnen hos dem som allerede sover varmt.
 

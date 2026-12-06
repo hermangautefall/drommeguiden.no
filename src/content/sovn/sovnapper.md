@@ -37,7 +37,7 @@ Ingen forbrukerprodukt bruker EEG. De måler noe annet og estimerer søvnfaser u
 
 **Pulsfrekvens (HR) og HRV** (heart rate variability) er tilgjengelig på de fleste wearables. HRV — variasjonen i tid mellom hjerteslag — er faktisk en brukbar indikator for søvnkvalitet og stressbelastning. REM-søvn er assosiert med høyere HRV.
 
-**Blodsyreoksygenering (SpO2)** er tilgjengelig på avanserte wearables og er verdifull for å oppdage søvnapné-episoder.
+**Oksygenmetning i blodet (SpO2)** er tilgjengelig på avanserte wearables og er verdifull for å oppdage søvnapné-episoder.
 
 **Hudtemperatur** brukes av bl.a. Oura Ring for å estimere søvnkvalitet og sykdomssignaler.
 
@@ -89,7 +89,7 @@ De to brukt sammen gir et rikere bilde av søvnens og drømmenes helse enn hvert
 - Dem som er nysgjerrige på egne søvnmønstre og vil bygge bedre vaner over tid
 - Dem som mistenker søvnapné og vil ha data til legemøtet
 - Dem som trener mye og vil optimalisere restitusjon
-- Dem som bruker drømmejournalen og vil korrellere søvndata med drømmemateriale
+- Dem som bruker drømmejournalen og vil korrelere søvndata med drømmemateriale
 
 **Mindre nyttig for:**
 - Dem med søvnangst — tracking kan forverre det

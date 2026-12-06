@@ -62,7 +62,7 @@ En viss søvnforstyrrelse er forventet og normal i sorgtiden. Det som trenger op
 
 Langvarig alvorlig insomni — over tre måneder med søvnproblemer tre eller flere netter per uke. Dette kan utvikle seg til kronisk insomni som krever behandling uavhengig av sorgprosessen.
 
-Tegn på kompliksert sorg (prolonged grief disorder) — der sorgen er like intens etter seks til tolv måneder som i akuttfasen, og der funksjonsevnen er alvorlig svekket. Dette er en klinisk tilstand som responderer på behandling.
+Tegn på komplisert sorg (prolonged grief disorder) — der sorgen er like intens etter seks til tolv måneder som i akuttfasen, og der funksjonsevnen er alvorlig svekket. Dette er en klinisk tilstand som responderer på behandling.
 
 Tegn på depresjon — som skiller seg fra vanlig sorg ved vedvarende manglende evne til å oppleve noe glede, generalisert håpløshet og intens selvkritikk.
 

@@ -51,7 +51,7 @@ Konsekvensene er godt dokumentert:
 
 Den biologisk forsinkede søvnfasen forsterkes av skjermbruk. Tenåringer er de tyngste brukerne av sosiale medier og skjerminnhold om kvelden — og blått lys om kvelden undertrykker melatoninproduksjonen ytterligere.
 
-Det skaper en dobbelt effekt: biologi og atferd trekker i samme retning, og sengelegging forskyves stadig later.
+Det skaper en dobbelt effekt: biologi og atferd trekker i samme retning, og sengelegging forskyves stadig senere.
 
 ## Tiltak som virker for en tenåringsdøgnrytme
 
@@ -59,7 +59,7 @@ Det skaper en dobbelt effekt: biologi og atferd trekker i samme retning, og seng
 
 **Konsistent oppvåkningstid.** Å la tenåringen "ta igjen" søvn i helgene ved å sove til middag forsinker den biologiske klokken ytterligere og forverrer mandagsproblemet. En moderat helgeoppvåkning — ikke mer enn én time etter hverdag-oppvåkningstiden — er bedre.
 
-**Skjerm-cutoff.** 60 minutter uten skjerm før leggetid er et realistisk mål. Ladesone for telefon utenfor soverommet hjelper (og er tilbudt av mange foreldre med varierende suksess).
+**Skjerm-cutoff.** 60 minutter uten skjerm før leggetid er et realistisk mål. Ladesone for telefon utenfor soverommet hjelper (og er forsøkt av mange foreldre med varierende suksess).
 
 **Støtte, ikke maktbruk.** Forskning på tenåringers søvnvaner viser at autoritær håndhevelse sjelden virker godt — men forståelse og samarbeid gjør det. Å forklare biologien bak søvnforsinkingen kan hjelpe tenåringen til å forstå og eie problemet.
 

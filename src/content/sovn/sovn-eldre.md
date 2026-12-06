@@ -31,7 +31,7 @@ Men det er viktig å skille mellom det som er normal aldringsbetinget søvnendri
 
 **Søvnfasen forskyves fremover.** Eldre opplever gjerne at de blir søvnige tidligere om kvelden og våkner tidligere om morgenen — det er "avansert søvnfasesyndrom". Det er motsatt av tenåringenes forsinkede fase, og like biologisk.
 
-**Melatoninproduksjonen avtar.** Pinealkjertelen produserer gradvis mindre melatonin med alderen. Det bidrar til den forsinkede og reduserte søvnigheten om kvelden.
+**Melatoninproduksjonen avtar.** Pinealkjertelen produserer gradvis mindre melatonin med alderen. Det bidrar til den reduserte søvnigheten om kvelden.
 
 **Total søvntid reduseres moderat.** De fleste eldre trenger litt mindre søvn enn yngre voksne — 7–8 timer mot 7–9. Men behovet er fortsatt der, og kronisk søvnunderskudd er like skadelig i høy alder.
 
