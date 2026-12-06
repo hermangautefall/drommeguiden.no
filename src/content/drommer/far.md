@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om faren din?
+
+Faren din kan dukke opp i drømme på mange måter, og følelsen de etterlater, avhenger gjerne av hvordan dere har hatt det sammen. Drømmen kan handle om ham, men like ofte om det han står for i deg: trygghet, krav eller noe du har savnet. Ofte sier det mest hvordan han ser på deg i det dere møtes.
+
 ## Blikket som vurderer
 
 Du står foran faren din i drømmen, og før noe er sagt, vet du allerede om han er fornøyd eller ikke. Dette er en av de mest gjenkjennelige følelsene i drømmer om far — en vurdering som skjer før ordene kommer. Faren i drømmer er sjelden bare faren; han bærer med seg alt det farsfiguren representerer i oss: autoritet, forventning, beskyttelse og dom. Om relasjonen din til ham er varm, distansert, savnet eller komplisert, henter disse drømmene ofte frem noe grunnleggende i hvordan du forholder deg til deg selv.

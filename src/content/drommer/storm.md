@@ -18,6 +18,10 @@ bilde: /bilder/symboler/storm.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om storm?
+
+Stormdrømmer fester seg ofte i kroppen, og mange våkner med en følelse av at noe har rystet dem. Hva stormen kan bety, avhenger mye av hva som skjedde i drømmen og hvordan den føltes. Men det begynner sjelden med selve uværet, og derfor starter vi med det som gjerne kommer først.
+
 ## Det som bygger seg opp
 
 Ingen storm kommer helt uten forvarsel. Trykket faller, luften blir tung, og noe ferdes gjennom deg lenge før første tordenklapp. Denne oppbyggingsfasen er kanskje det mest oversette ved stormdrømmer, men det er ofte her mye av meningen ligger. Drømmer du om en storm som er i ferd med å danne seg — mørke skyer i horisonten, en uro i luften, dyr som søker ly — kan drømmen peke mot noe som har samlet seg i deg over tid: sinne du ikke har gitt rom, en bekymring du har utsatt, eller en beslutning du har skjøvet foran deg.

@@ -22,6 +22,10 @@ relaterte_sovn:
   - menopause-sovn
 ---
 
+## Hva betyr det å drømme om blod?
+
+Blod er et av de drømmebildene som kan få pulsen til å stige, men det er sjelden så dramatisk som det først føles. Det kan tolkes på mange måter, fra energi og livskraft til skyld, tilhørighet og slekt. Vi begynner med hvorfor akkurat dette symbolet fester seg så sterkt, og hvorfor det kan romme så ulike betydninger.
+
 ## Den væsken som holder oss i live
 
 Få drømmebilder skaker oss så raskt som blod. I det øyeblikket det dukker opp — på hendene, på gulvet, ut av et sår du ikke kan forklare — er kroppen allerede i beredskap før den bevisste tanken rekker å følge etter. Det er ikke tilfeldig. Blod er selve grensen mellom liv og død gjort synlig, og når underbevisstheten griper etter et bilde for noe stort og vesentlig, er blod noe av det første den henter frem.

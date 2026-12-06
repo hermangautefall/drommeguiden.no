@@ -18,6 +18,10 @@ bilde: /bilder/symboler/bil.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om bil?
+
+Bilen dukker opp i drømmer oftere enn man skulle tro, og den følger gjerne med på reisen fra hverdagen din inn i søvnen. Å drømme om bil tolkes ofte som et bilde på retning, tempo og hvor mye du føler at du styrer selv. Før vi ser på hvem som sitter bak rattet, kan det være nyttig å se på hvor ung og hvor kjent denne symbolikken egentlig er.
+
 ## Et ungt symbol i et gammelt bildespråk
 
 Bilen er et ungt symbol, sett i lys av drømmenes historie. Hus, skog og fjell har fulgt mennesker i drømmer i årtusener; bilen har vært en del av det kollektive bildespråket vårt i knapt hundre år. Det gjør den til et av de tydeligste eksemplene på hvordan drømmespråket stadig fornyer seg i takt med samfunnet — nye gjenstander og ny teknologi blir nye symboler, mens de bærer med seg gamle, gjenkjennelige temaer om makt, frihet og retning.

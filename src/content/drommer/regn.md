@@ -18,6 +18,10 @@ bilde: /bilder/symboler/regn.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om regn?
+
+Regn i en drøm kan tolkes på flere måter, og svaret ligger ofte i hvordan det kjentes: stille og trygt, eller kaldt og tungt. Det kan handle om følelser som får plass, om renselse, eller om noe som endelig får vokse. Først ser vi på hvorfor regn ofte sier mer om stemning enn om vær.
+
 ## Regn som følelse, ikke bare vær
 
 Regn er annerledes enn de fleste andre værsymbolene i drømmer, fordi det sjelden er dramatisk i seg selv. Der storm bryter løs og brann truer med å ødelegge, er regn oftest noe som bare er der — stille, vedvarende, en bakgrunn snarere enn en hovedrolle. Nettopp derfor er regndrømmer ofte mer om stemning enn om handling. Hvordan regnet oppleves — kaldt eller varmt, lett eller pisende, noe du søker ly fra eller noe du lar falle på deg — sier ofte mer om drømmen enn hva som faktisk skjer i den.

@@ -21,6 +21,10 @@ relaterte_sovn:
   - beroemte-drommer
 ---
 
+## Hva betyr det å drømme om en avdød person?
+
+Å drømme om et menneske som ikke lenger lever, hører til de mest personlige drømmene vi har, og de aller fleste som har mistet noen, kjenner til den. Hva drømmen kan bety, varierer fra person til person, men den tolkes ofte som en naturlig del av sorgen og savnet, ikke som noe du trenger å være bekymret for. Mange beskriver den som et besøk, og det er der vi starter.
+
 ## En drøm som føles som et besøk
 
 Mange som har mistet noen nær, forteller om den samme opplevelsen: du våkner, og drømmen sitter i kroppen på en annen måte enn vanlige drømmer pleier å gjøre. Den kjennes mer virkelig, mer levende — nesten som om noe faktisk har skjedd, ikke bare blitt drømt. Har du drømt om en avdød person på denne måten, er du langt fra alene. Nesten alle som har mistet noen de var glad i, drømmer om dem før eller siden, og det er ingenting å frykte i det.

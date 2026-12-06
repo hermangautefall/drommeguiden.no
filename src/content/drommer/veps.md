@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om veps?
+
+En veps i drømmen kan gi en ubehagelig følelse, selv om det ikke gikk så langt som et stikk. Den tolkes ofte som irritasjon, sinne eller noe som kan gjøre vondt hvis du ikke tar det på alvor. Først kan det være nyttig å se på hva som gjør vepsen til et eget symbol, og ikke bare et annet insekt.
+
 ## Insektet som bare stikker
 
 Vepsen er ikke som biet — den produserer ikke honning, den gagner ikke direkte. Den er et dyr som bare stikker, og som kan stikke flere ganger. I drømmeverdenen er den et av de klarere symbolene på aggresjon, irritasjon og noe som kan skade deg hvis du ikke er oppmerksom.

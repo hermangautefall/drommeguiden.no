@@ -22,6 +22,10 @@ relaterte_sovn:
   - sovnfaser
 ---
 
+## Hva betyr det å drømme om å falle?
+
+Følelsen av å falle er noe de fleste har kjent, og den er blant de aller vanligste drømmeopplevelsene vi har. Den kan ha ganske ulike opphav, fra kroppens egne reaksjoner til tanker du bærer med deg fra dagen. Vi begynner med det mest kjente øyeblikket, helt i overgangen til søvn.
+
 ## Rykket i det du sovner
 
 Det mest studerte øyeblikket i en falledrøm skjer ofte ikke midt i en lang, dramatisk sekvens — det skjer i selve overgangen til søvn. Rett før du sovner kan kroppen plutselig rykke til, som om du snubler eller mister fotfestet, og du våkner med et støkk, gjerne med pulsen i halsen. Dette kalles en hypnagogisk rykning, eller «hypnic jerk» — et helt normalt og ufarlig fenomen som oppstår når kroppen slapper av raskere enn hjernen rekker å følge med. Musklene faller til ro, hjernen feiltolker det plutselige slappet som et tegn på at du faktisk faller, og sender en rask, ufrivillig sammentrekning gjennom kroppen for å «fange» deg før noe skjer.

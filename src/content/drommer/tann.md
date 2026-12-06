@@ -22,6 +22,10 @@ relaterte_sovn:
   - sovnfaser
 ---
 
+## Hva betyr det å drømme om å miste tenner?
+
+Drømmen om at tennene løsner eller faller ut, er blant de aller vanligste som finnes, og de fleste husker den tydelig. Den kan tolkes på flere måter, fra uro for hva andre tenker til en følelse av å miste kontroll. Men for å forstå hvorfor den griper oss så sterkt, kan det hjelpe å se hvor langt tilbake den går.
+
 ## Snart to tusen år med tanntap
 
 En av de eldste bevarte tekstene om drømmetydning i det hele tatt tar for seg akkurat denne drømmen. Rundt år 200 skrev den greske forfatteren Artemidoros fra Daldis ned en systematisk drømmebok, *Oneirocritica*, der tenner ble tolket som representanter for medlemmer av husholdningen. Å miste en tann i drømme kunne varsle tap av en slektning, eller tap av penger og eiendom, avhengig av hvilken tann det gjaldt og hvordan den forsvant. Tanken om at tennene «står for» de nærmeste, har overlevd i ulike former helt frem til vår tid, selv om få av oss i dag tenker bevisst på det slik.

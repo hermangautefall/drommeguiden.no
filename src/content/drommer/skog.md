@@ -18,6 +18,10 @@ bilde: /bilder/symboler/skog.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om skog?
+
+Skogen er et sted vi går inn i, og en drøm om skog kan tolkes som et bilde på en fase der noe står på spill: usikkerhet og prøvelse, men også ro. Hvilken skog du møtte, mørk og tett eller lys og åpen, sier ofte mye. Vi starter med skogen slik eventyrene har fortalt om den.
+
 ## Skogen alle eventyr sender deg gjennom
 
 I nesten alle eventyr og folkefortellinger, fra Hans og Grete til Rødhette, må helten på et tidspunkt inn i skogen. Ikke rundt den, ikke utenom den — gjennom den. Dante lot til og med sin egen fortelling begynne midt i «en mørk skog», som et bilde på å ha mistet retningen i livet. Skogen er stedet der prøvelsen skjer, der noe blir satt på spill, og der den som kommer ut på andre siden, sjelden er helt den samme som den som gikk inn.

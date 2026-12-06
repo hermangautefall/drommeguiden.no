@@ -18,6 +18,10 @@ bilde: /bilder/symboler/hus.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om hus?
+
+Huset er et av de mest brukte bildene på deg selv i drømmer, og rommene i det kan tolkes som ulike sider av livet ditt. Har du drømt om hus, sier detaljene som hvilket rom, hvilken stand og hvilken følelse ofte mer enn selve bygningen. Et godt sted å begynne er med den mest gjenkjente huset-drømmen av alle.
+
 ## Et rom du ikke visste var der
 
 Du åpner en dør du er sikker på fører til bad eller vaskerom, og finner i stedet en helt ukjent del av huset — en trapp opp til et loft du aldri har sett, en fløy med rom du ikke visste eksisterte. Denne drømmen er en av de mest gjenkjennelige i hele drømmeverdenen, og det som gjør den spesiell, er følelsen den etterlater: sjelden frykt, oftest en slags forundret glede. Du har funnet noe som var der hele tiden, uten at du visste om det.

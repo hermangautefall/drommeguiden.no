@@ -21,6 +21,8 @@ relaterte_sovn:
   - hvorfor-drommer-vi
 ---
 
+## Hva betyr det å drømme om edderkopper?
+
 Araknofobi — frykt for edderkopper — er en av de aller vanligste fobiene, og
 for svært mange er drømmen om en edderkopp i seg selv en marerittsopplevelse.
 Men samme dyr spinner også noen av naturens mest forbløffende kunstverk, med

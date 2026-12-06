@@ -22,6 +22,10 @@ relaterte_sovn:
   - angst-sovn
 ---
 
+## Hva betyr det å drømme om å drukne?
+
+Å drømme om å drukne kan være så ubehagelig at du kjenner det i kroppen lenge etterpå. Det er likevel en drøm som oftest tolkes som et bilde på følelser og belastninger, ikke som et tegn på at noe faktisk vil skje. La oss starte med hva kroppen din kan forsøke å fortelle deg.
+
 ## Et kroppslig alarmvarsel, ikke et faktisk varsel
 
 Å drømme om å drukne hører til blant de mest intense opplevelsene drømmelivet kan by på. Du våkner kanskje med et rykk, pulsen i taket, kroppen fortsatt spent som om faren var reell. Det er en ubehagelig måte å våkne på, men det er godt å vite: denne drømmen handler så godt som aldri om vann i bokstavelig forstand, og enda sjeldnere om noe som faktisk kommer til å skje deg. Den handler nesten alltid om følelser — og det den prøver å fortelle deg, kan være verdt å lytte til.

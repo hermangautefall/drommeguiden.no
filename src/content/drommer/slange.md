@@ -22,6 +22,8 @@ relaterte_sovn:
   - hvorfor-drommer-vi
 ---
 
+## Hva betyr det å drømme om slanger?
+
 Få dyr har fått lov til å bety så mye motstridende på én gang som slangen. Samme
 bilde har i årtusener stått for både død og legedom, gift og visdom — sjelden
 gir ett eneste symbol et så delt budskap. Nettopp denne dobbeltheten er trolig

@@ -18,6 +18,10 @@ bilde: /bilder/symboler/speil.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om speil?
+
+Et speil i en drøm kan tolkes som en invitasjon til å se på deg selv: hvem du er nå, og hvordan du møter deg selv. Hva du ser i det, og hvordan det kjennes, sier ofte mer enn selve speilet. Men først et blikk på hvorfor speil har vært så ladede lenge før vi begynte å drømme om dem.
+
 ## Speilet som ble dekket til
 
 I mange europeiske hjem var det lenge en fast skikk å dekke til speilene i huset når noen døde. Tanken var at et speil kunne fange sjelen til den avdøde på vei ut, eller at den som så sitt eget speilbilde i sorghuset, snart ville følge etter. Knuste man et speil ved et uhell, fulgte gjerne troen om år med ulykke i kjølvannet. Slike forestillinger er stort sett glemt i dag, men de sier noe vesentlig om hvordan mennesker i lang tid har forholdt seg til speilet: ikke som møbel, men som en slags terskel — et sted der noe sant, eller noe farlig, kunne vise seg.

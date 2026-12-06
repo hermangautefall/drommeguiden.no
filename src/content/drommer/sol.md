@@ -20,6 +20,10 @@ relaterte_sovn:
   - soverom-sovn
 ---
 
+## Hva betyr det å drømme om solen?
+
+Solen er et av de mest gjenkjennelige symbolene vi har, og drømmer om den tolkes ofte som et bilde på energi, klarhet og det å bli sett. Hvordan solen kom til syne, stigende, brennende eller bak skyer, kan endre bildet ganske mye. Først ser vi på det lyse utgangspunktet.
+
 ## Lys, energi og det å bli sett
 
 Solen er sjelden en drøm du våkner fra med uro. I de fleste kulturer er solen knyttet til liv, bevissthet og vekst, og den samme assosiasjonen følger ofte med inn i drømmene våre. Å drømme om en strålende sol tolkes ofte som et bilde på vitalitet — en periode der du har krefter, klarhet og overskudd til det som venter. Solen skinner utenpå fordi noe skinner der inne også.

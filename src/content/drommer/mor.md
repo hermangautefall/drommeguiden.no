@@ -17,6 +17,10 @@ oppdatert: 2026-08-24
 author: 'default'
 ---
 
+## Hva betyr det å drømme om moren din?
+
+Mor er en av de mest nærværende figurene i drømmer, og hva det kan bety, avhenger av forholdet dere har. Drømmen kan handle om henne, men like gjerne om omsorg, trygghet eller deg selv. Forholdet til mor regnes ofte som utgangspunktet for alle senere forhold, og derfor starter vi der.
+
 ## Mor som drømmenes dypeste tilknytningsbilde
 
 Innen tilknytningsteori regnes forholdet til mor gjerne som malen vi bærer med oss inn i alle senere forhold — det første stedet vi lærer hva nærhet, trygghet og det å bli sett kan kjennes ut som. Kanskje er det derfor hun vender tilbake i drømmene våre livet igjennom, lenge etter at vi selv har blitt voksne. Å ha drømt om mor er blant de aller vanligste drømmeopplevelsene som finnes, og det er sjelden tilfeldig at hun melder seg akkurat nå.

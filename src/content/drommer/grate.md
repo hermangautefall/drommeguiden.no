@@ -17,6 +17,10 @@ oppdatert: 2026-08-24
 author: 'default'
 ---
 
+## Hva betyr det å drømme om å gråte?
+
+Tårer i en drøm kan føles like ekte som de man feller våken, og de kan sitte i kroppen en stund etter at du har våknet. De trenger likevel ikke bety at noe er galt, og de tolkes ofte som et tegn på at en følelse får plass. Her ser vi nærmere på hva som kan ligge bak.
+
 ## Kroppens egen måte å slippe noe løs
 
 Å gråte i en drøm er en av de mer ettervirkende opplevelsene vi kan ha om natten — mange våkner med faktiske tårer på kinnet, eller med en tyngde i brystet som blir hengende lenge etter at drømmen egentlig er over. Det er lett å tenke at gråt i drøm bare betyr tristhet, men det stemmer sjeldnere enn man skulle tro. Oftest er det noe mye enklere og mer velvillig på ferde: en følelse som endelig får rom til å bevege seg.

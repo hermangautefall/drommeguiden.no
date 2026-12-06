@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om kirke?
+
+Å drømme om kirke tolkes ofte som et møte med noe større enn hverdagen, uansett om du er troende eller ikke. Bygget bærer på minner og ritualer som drømmen kan trekke frem på sin egen måte. Kirkedrømmer handler som regel om en lengsel, snarere enn om selve bygget.
+
 ## Hva er det du leter etter?
 
 Ikke alle som drømmer om kirke er troende, og det er sjelden noe å bekymre seg over om spørsmålet melder seg likevel: hva er det du egentlig leter etter? Kirken er et av de mest symbolmettede stedene i norsk kultur — et bygg som bærer dåp og begravelse, [bryllup](/drommer/bryllup/) og konfirmasjon, søndagsmesse og stillhet — og selv for dem som sjelden eller aldri går dit, har den en kulturell og følelsesmessig klangbunn som er vanskelig å unngå helt.

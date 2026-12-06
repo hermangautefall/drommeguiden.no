@@ -22,6 +22,10 @@ relaterte_sovn:
   - angst-sovn
 ---
 
+## Hva betyr det å drømme om brann?
+
+Ild er et av de sterkeste bildene vi kan møte i en drøm, og det er lett å våkne med inntrykk av at noe alvorlig er på gang. Ofte tolkes brann som et bilde på kraftige følelser eller på forandring, og hvordan flammene oppførte seg, sier mye om hva drømmen kan handle om. Det første å merke seg er at ilden har to ansikter.
+
 ## To branner i én drøm
 
 Få symboler er så uttalt doble som ilden. Den samme flammen som varmer et rom og lager mat, kan i neste øyeblikk legge et hus i aske. Denne dobbeltheten er ikke et biprodukt av branndrømmer — den er selve poenget. Når du drømmer om ild, er det sjelden nyttig å lete etter én fast betydning. Mer interessant er det å spørre: hvilken av ildens to sider viste seg i akkurat denne drømmen — den som skaper, eller den som tar?

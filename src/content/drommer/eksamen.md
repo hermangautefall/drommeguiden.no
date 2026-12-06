@@ -20,6 +20,10 @@ relaterte_sovn:
   - hvorfor-drommer-vi
 ---
 
+## Hva betyr det å drømme om eksamen?
+
+Du trenger ikke ha gått på skole på mange år for å våkne med hjertet i halsen etter en drøm om eksamen. Drømmen tolkes ofte som et bilde på at du føler deg vurdert eller testet, ikke som et ønske om å gå tilbake til skolebenken. Vi begynner med en gammel observasjon som viser hvor seiglivet dette bildet er.
+
 ## Prøven som aldri tar slutt
 
 Sigmund Freud la merke til noe underlig hos flere av sine pasienter: mange av dem drømte om eksamener de for lengst hadde bestått. Ikke eksamener de fryktet i fremtiden, men eksamener som allerede lå år, av og til tiår, tilbake i tid — fullført, godkjent, arkivert for lenge siden. Likevel dukket de opp igjen om natten, med den samme uroen som om resultatet fortsatt sto åpent og kunne gå begge veier.

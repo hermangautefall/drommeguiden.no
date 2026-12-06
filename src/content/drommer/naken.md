@@ -21,6 +21,10 @@ relaterte_sovn:
   - angst-sovn
 ---
 
+## Hva betyr det å drømme om å være naken?
+
+Å drømme om å være naken er en av de mest gjenkjente drømmene, og den tolkes ofte som et bilde på sårbarhet. Det som slår de fleste, er ikke hva som skjer, men hvordan det kjennes. Kjernen i drømmen kan ligge i en liten detalj ved omgivelsene.
+
 ## Rommet legger ikke merke til deg
 
 Du står midt i en forsamling — et klasserom, et møterom, et sted du egentlig kjenner godt — og oppdager plutselig at du er naken. Hjertet hopper, du ser deg febrilsk etter noe å dekke deg med, kanskje et bord eller en jakke som aldri helt strekker til. Men når du ser deg rundt, skjer det noe uventet: nesten ingen reagerer. Folk fortsetter samtalen sin, snur seg bort, eller ser rett gjennom deg som om ingenting i det hele tatt er galt.

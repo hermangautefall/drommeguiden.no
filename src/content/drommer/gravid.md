@@ -20,6 +20,10 @@ relaterte_sovn:
   - hvorfor-drommer-vi
 ---
 
+## Hva betyr det å drømme om å være gravid?
+
+Å drømme om graviditet kan være overraskende, uansett hvor du er i livet og hvilket kjønn du har. Mange opplever det som en rolig drøm, mens andre våkner med spørsmål. Drømmen tolkes ofte som et bilde på noe annet enn et barn, og det kan være betryggende å vite at du slett ikke er alene om den.
+
 ## Ingen grunn til bekymring — dette handler sjelden om et barn
 
 Å drømme om å være gravid er blant de aller vanligste drømmene mennesker har — og en av dem som oftest blir mistolket. Har du våknet forvirret, kanskje til og med litt urolig, fordi du åpenbart ikke er gravid, ikke ønsker å bli det, eller er av et kjønn som biologisk ikke kan bli det? Da er du ikke alene, og drømmen sier ingenting om fremtiden din på det punktet. Mennesker i alle livssituasjoner, aldre og kjønn drømmer om graviditet, og det har som regel lite å gjøre med et faktisk ønske om barn.

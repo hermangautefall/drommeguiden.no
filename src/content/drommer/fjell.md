@@ -18,6 +18,10 @@ bilde: /bilder/symboler/fjell.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om fjell?
+
+Fjellet dukker ofte opp i drømmer når noe i livet ditt krever tid, krefter og utholdenhet. Det kan være et bilde på en vei du går, på høyden du ser mot, eller på perspektivet du får underveis. Mye av tolkningen ligger i hvordan det føles å bevege seg, og det er der vi starter.
+
 ## Steg for steg oppover
 
 Fjellet er sjelden et geografisk sted i en drøm — det er nesten alltid et bilde på anstrengelse. Å klatre oppover en fjellside, kjenne beina bli tyngre og pusten kortere, er en av de mest kroppslige drømmeopplevelsene som finnes, og nettopp derfor sitter den så lenge igjen etter oppvåkning.

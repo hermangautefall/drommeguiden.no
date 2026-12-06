@@ -18,6 +18,8 @@ bilde: /bilder/symboler/hund.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om hund?
+
 Du våkner med hjertet i halsen fordi en hund du stolte på snudde seg mot deg
 i drømmen — kanskje til og med bet deg. Den typen drøm sitter lenge, nettopp
 fordi den bryter med alt vi forbinder med symbolet. Hunden er tross alt

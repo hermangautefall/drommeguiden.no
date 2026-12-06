@@ -21,6 +21,10 @@ relaterte_sovn:
   - angst-sovn
 ---
 
+## Hva betyr det å drømme om eksen?
+
+Å møte eksen i drømme kan sette i gang en hel rekke spørsmål før du har rukket å åpne øynene. Mange våkner med en uro for hva det sier om dem, og om følelsene egentlig er helt borte. Det finnes flere måter å forstå en slik drøm på, og den første handler nettopp om den uroen.
+
 ## Nei, det betyr nesten aldri at du vil ha eksen tilbake
 
 Det er som regel det første spørsmålet som melder seg idet du våkner: har jeg fortsatt følelser for eksen? Nesten alltid er svaret nei — eller i hvert fall ikke på den måten du frykter. Å ha drømt om eksen handler i de aller fleste tilfeller ikke om et ønske om å komme tilbake til forholdet. Det handler om noe i deg selv: en følelse som ennå ikke er ferdig bearbeidet, en egenskap du forbinder med personen, eller et kapittel som er i ferd med å avsluttes for godt.

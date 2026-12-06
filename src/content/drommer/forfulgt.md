@@ -21,6 +21,10 @@ relaterte_sovn:
   - ptsd-drommer
 ---
 
+## Hva betyr det å drømme om å bli forfulgt?
+
+Å bli jaget i drømme er en av de mest gjenkjennelige og mest kroppslige drømmeopplevelsene som finnes. Den kan kjennes skremmende, men tolkes ofte som en måte for sinnet å bearbeide uro eller noe du har skjøvet foran deg. Det mest nyttige å vite er ofte hvem eller hva som egentlig kommer etter deg.
+
 ## Hvem er det som jager deg?
 
 Du løper, eller prøver å løpe — beina er tunge, som om skoene er fylt med bly. Noe eller noen er bak deg. Avstanden endrer seg aldri helt, uansett hvor fort du beveger deg eller hvor mye du anstrenger deg. Du våkner med hjertet i halsen, ofte før du finner ut om du ble tatt igjen, og med en uro som henger igjen lenge etter at du har skjønt at det bare var en drøm.

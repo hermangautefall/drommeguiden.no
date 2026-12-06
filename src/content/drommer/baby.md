@@ -21,6 +21,10 @@ relaterte_sovn:
   - tenaring-sovn
 ---
 
+## Hva betyr det å drømme om en baby?
+
+Å drømme om en baby er en av de drømmene folk oftest legger merke til, og tanken melder seg gjerne raskt: venter jeg barn, eller er det noe jeg ønsker meg? Svaret er som regel mindre bokstavelig enn man først tror. Drømmen kan peke mot noe nytt eller sårbart i deg selv, og det er verdt å ta et lite steg tilbake før du leser den for direkte.
+
 ## Drømmen betyr sjelden det du tror
 
 La oss starte med det viktigste: å ha drømt om en baby betyr som regel ikke at du ønsker deg barn, venter barn, eller tenker på graviditet i det hele tatt — selv om det ofte er den første tanken som melder seg. Babyer i drømmer er et av de mest sammensatte symbolene som finnes, og de færreste ganger handler drømmen bokstavelig om et faktisk barn. Oftere handler den om noe helt annet som er i ferd med å ta form i livet ditt: en ny start, en sårbar side av deg selv, eller noe som trenger mer omsorg enn det får akkurat nå.

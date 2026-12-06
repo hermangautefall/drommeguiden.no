@@ -20,6 +20,10 @@ en_slug: water
 author: 'default'
 ---
 
+## Hva betyr det å drømme om vann?
+
+Vann er et av de mest tilbakevendende bildene i drømmer, og det kan tolkes på mange måter. Ofte tolkes det som et bilde på følelseslivet ditt, men svaret ligger sjelden i vannet selv. Det ligger i formen det tok og i hvor du sto i forhold til det, og vi begynner med hvorfor vann så ofte får denne rollen.
+
 ## Det eldste bildet vi har for følelser
 
 Vann er sannsynligvis det mest utbredte symbolet i drømmer overhodet, og det er ikke tilfeldig. Det finnes i alle kulturer, i alle klimaer og i alle tidsaldre, og det gjør noe ingen andre elementer gjør: det tar formen til det som holder det.

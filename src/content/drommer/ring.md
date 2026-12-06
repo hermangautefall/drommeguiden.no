@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om ring?
+
+Ringen er et av de eldste symbolene vi har på forpliktelse, tilhørighet og det som holder sammen. Når du har drømt om en ring, kan det tolkes som et bilde på et løfte, men ofte handler det om noe annet enn kjærligheten man først tenker på. Det begynner med selve formen.
+
 ## En sirkel uten ende
 
 Tegn en sirkel på et ark. Ingen begynnelse, ingen slutt — bare en linje som møter seg selv igjen. Det er denne enkle formen som gjør ringen til et av menneskehetens mest gjenkjennelige symboler, lenge før den ble et bevis på kjærlighet eller forlovelse. En sirkel uten avbrudd er et bilde på noe helt, noe som varer, noe som binder sammen. Når ringen dukker opp i en drøm, er det sjelden tilfeldig hvilken av disse betydningene som er i spill.

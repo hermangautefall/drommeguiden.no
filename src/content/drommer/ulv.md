@@ -21,6 +21,8 @@ relaterte_sovn:
   - ptsd-drommer
 ---
 
+## Hva betyr det å drømme om ulv?
+
 I eventyret om Rødhette er ulven forkledning og fare — «ulven i fåreklær»
 som lurer den uvitende jenta i skogen. I legenden om Roma er det derimot en
 ulvinne som ammer og redder tvillingene Romulus og Remus, og blir selve

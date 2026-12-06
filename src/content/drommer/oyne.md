@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om øyne?
+
+Øyne er noe vi leser hele livet: en venn som ser bort, et blikk som holdes et sekund for lenge. Når de dukker opp i en drøm, kan de tolkes som et bilde på hvordan du ser, og på hvordan du opplever å bli sett. Vi begynner med det som ofte er kjernen i slike drømmer, nemlig blikket som ser tilbake.
+
 ## Blikket som ser tilbake
 
 Se noen rett i øynene i en drøm, og noe forandrer seg med hele stemningen — det er sjelden nøytralt. Øyne i drømmer er ladede fordi de sitter midt i noe grunnleggende menneskelig: forskjellen mellom å se og å bli sett. Et par øyne som møter blikket ditt, øyne som forsvinner eller endrer seg, ditt eget speilbilde i et [speil](/drommer/speil/) som ser annerledes ut enn vanlig — alt dette samler seg rundt spørsmål om innsikt, sannhet og hvor synlig du selv føler deg for andre.

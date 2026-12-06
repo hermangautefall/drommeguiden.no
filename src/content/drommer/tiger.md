@@ -17,6 +17,10 @@ bilde: /bilder/symboler/tiger.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om tiger?
+
+En tiger i drømmen er vanskelig å overse. Den kan tolkes som rå kraft, lidenskap eller en advarsel, og hva den betyr for deg, henger mye sammen med hvordan du opplevde den. La oss begynne med det som skiller tigeren fra andre store dyr, og hva det kan si om drømmen din.
+
 ## Det ville som ikke lar seg temme
 
 Der [løven](/drommer/love/) er kongen, er tigeren det ville — utemmet, uforutsigbar og ladet med rå energi. Tigeren i drømmer bringer med seg en intensitet som er vanskelig å ignorere. Den er sjelden en rolig drøm. Noe er i bevegelse, noe krever oppmerksomhet.

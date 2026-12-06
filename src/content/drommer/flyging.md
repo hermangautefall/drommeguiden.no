@@ -21,6 +21,10 @@ relaterte_sovn:
   - sovnfaser
 ---
 
+## Hva betyr det å drømme om å fly?
+
+Å fly i drømme er en opplevelse mange husker med glede, lenge etter at de har våknet. Drømmen tolkes ofte som et uttrykk for letthet, frihet eller et ønske om å se livet fra en annen vinkel. La oss se nærmere på hvorfor denne drømmen setter slike spor.
+
 ## En av drømmenes mest behagelige opplevelser
 
 Få drømmer etterlater en så tydelig følelse som den å fly. Enten du svever rolig over et landskap eller suser gjennom skyene i stor fart, er dette en av de sjeldne drømmetypene de fleste husker som rent og skjært positive. Flygingsdrømmer er også blant de mest universelle vi har — mennesker i alle aldre og kulturer rapporterer om dem, og de dukker ofte opp nettopp i perioder som fortjener litt letthet.

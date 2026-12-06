@@ -20,6 +20,10 @@ relaterte_sovn:
   - hvorfor-drommer-vi
 ---
 
+## Hva betyr det å drømme om penger?
+
+Å drømme om penger kan handle om langt mer enn økonomi. Pengene tolkes ofte som et bilde på det du opplever at du er verdt, og på det du føler at du har eller mangler. Under ser vi nærmere på hvorfor drømmen sjelden handler om selve kronene.
+
 ## Det handler sjelden om kronene
 
 Du våkner og kjenner nesten etter i lommeboken. Fant du virkelig en bunke sedler i drømmen, eller var kontoen tom akkurat da du trengte den mest? Så fort du er våken, blir det som regel tydelig at det ikke er selve pengesedlene som betyr noe — det er det de sto for mens du sov.

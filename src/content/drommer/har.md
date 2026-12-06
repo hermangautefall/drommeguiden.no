@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om hår?
+
+Å ha drømt om hår kan tolkes som mer enn en drøm om utseende, for håret er både noe du former selv og noe alle rundt deg ser. Derfor handler slike drømmer ofte om identitet, kontroll og hvordan du ønsker å bli møtt. Det er verdt å starte med hvorfor akkurat håret bærer så mye.
+
 ## Det du bærer synlig for hele verden
 
 Ingen annen kroppsdel forandrer seg så raskt, og så synlig for omverdenen, som håret. Det vokser, det kan klippes bort på minutter, det kan farges, krølles eller rett og slett falle av — og fordi det er noe alle rundt deg ser med det samme, blir hår i drømmer sjelden bare et spørsmål om utseende. Det handler oftere om identitet: hvem du er, hvor mye kontroll du har over det, og hvordan du ønsker å bli møtt av andre.

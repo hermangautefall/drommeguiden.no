@@ -17,6 +17,10 @@ oppdatert: 2026-08-21
 author: 'default'
 ---
 
+## Hva betyr det å drømme om telefon?
+
+Telefonen dukker opp i drømmer som både et redskap og et symbol på kontakt med andre. Drømmen kan handle om noe du vil si, noen du savner, eller en frykt for å falle utenfor. Det er et nytt symbol i drømmehistorien, og nettopp det gjør det interessant å se på hvordan det har tatt plass.
+
 ## Et symbol som ikke fantes for hundre år siden
 
 For hundre år siden fantes det ingen telefondrømmer, av den enkle grunn at det knapt fantes telefoner å drømme om. I dag er telefonen trolig det aller første og det aller siste objektet de fleste av oss tar i hver dag — og drømmelivet har fulgt raskt etter. Dette sier noe viktig om hvordan drømmesymboler oppstår: de er ikke faste for evig, de følger det som faktisk fyller livene våre. Telefonen er blant de yngste symbolene i drømmeboken, men den har allerede rukket å bli et av de mest gjenkjennelige.

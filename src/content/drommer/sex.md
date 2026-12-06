@@ -20,6 +20,10 @@ relaterte_sovn:
   - sovnfaser
 ---
 
+## Hva betyr det å drømme om sex?
+
+Seksuelle drømmer er vanlige, og mange våkner med blandede følelser etter dem. De tolkes ofte som uttrykk for noe annet enn bokstavelig begjær, for eksempel nærhet, livsenergi eller en egenskap du kjenner igjen hos en annen. Her går vi gjennom hva slike drømmer kan handle om, og hvorfor de sjelden er så bokstavelige som de kan føles.
+
 ## Sjelden bokstavelig, nesten alltid symbolsk
 
 Seksuelle drømmer er blant de vanligste vi har, og blant dem som skaper mest forvirring når vi våkner — særlig hvis drømmepartneren var noen du aldri ville tenkt på slik i våken tilstand: en kollega, en gammel venn, en kjendis, eller noen det ville vært direkte upassende å ha følelser for. Det første som er verdt å vite, er at slike drømmer nesten aldri handler bokstavelig om hvem du har lyst på. De handler om noe langt mer sammensatt, og ofte om noe som ikke har noe med seksualitet å gjøre i det hele tatt.

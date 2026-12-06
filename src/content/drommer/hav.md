@@ -19,6 +19,10 @@ sv_slug: hav
 author: 'default'
 ---
 
+## Hva betyr det å drømme om havet?
+
+Havet er et av de største bildene i drømmenes språk, og det kan tolkes på mange måter. Ofte handler det om følelser som er for store eller for dype til å få plass i hverdagen. Det første du kan legge merke til, er hva du faktisk så da du sto ved vannet.
+
 ## Det du ser når du drømmer om havet
 
 Vann har lag, og havet er symbolet der lagene betyr mest. Det du legger merke til først i en havdrøm — fargen på vannet, om det er stille eller i bevegelse, hvor langt du kan se — er sjelden hele historien. Havet er interessant nettopp fordi det alltid har en overflate og et dyp samtidig, og drømmen din kan snakke gjennom begge deler på én gang. Et speilblankt hav forteller én historie. Det samme havet, sett fra under vannskorpen, kan fortelle en helt annen.

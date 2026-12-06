@@ -18,6 +18,8 @@ bilde: /bilder/symboler/katt.jpg
 author: 'default'
 ---
 
+## Hva betyr det å drømme om katt?
+
 Hvorfor etterlater noen kattedrømmer en varm, kosete følelse, mens andre gir
 en vag opplevelse av å ha blitt betraktet, vurdert, kanskje gjennomskuet?
 Svaret ligger sjelden i katten selv. Selv den tammeste huskatt beholder noe

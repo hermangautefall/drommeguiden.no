@@ -19,6 +19,10 @@ relaterte_sovn:
   - hvorfor-drommer-vi
 ---
 
+## Hva betyr det å drømme om hjertet?
+
+Å drømme om hjertet kan tolkes både som et bilde på følelseslivet og som en påminnelse om kroppen. I drømmer står hjertet gjerne for det som betyr mest for deg, ikke bare for organet. Utgangspunktet er hvorfor akkurat dette bildet er så ladet.
+
 ## Sentrum for alt som betyr noe
 
 Hjertet er kanskje det mest ladede organet i menneskelig symbolikk — setet for kjærligheten, motet og selve livets puls, alt i ett. I drømmeverdenen er hjertet sjelden bare en kroppsdel: det er et bilde på det som ligger dypest, det du egentlig føler bak alt det praktiske som fyller dagene dine. Noen ganger handler drømmen om kroppen selv, men oftest handler den om noe annet — din evne til å elske, ditt mot, eller hva du virkelig bryr deg om når alt kommer til alt.
