@@ -1,0 +1,129 @@
+---
+/**
+ * De tolv tegnglyfene som strektegninger, lagt én gang per side som en
+ * skjult <svg> med <symbol>. Alt annet peker hit med <use href="#tegn-...">.
+ *
+ * Hvorfor ikke bare tegnene ♈–♓ som tekst: macOS og iOS gir dem
+ * emojipresentasjon, så de kom ut som fargede klistremerker midt i en
+ * varm sandpalett. Vi kunne tvunget tekstformen med font-variant-emoji,
+ * men da bestemmer fortsatt systemfonten hvordan de ser ut — ulikt på
+ * Windows, Android og Mac. Her tegner vi dem selv, i samme strek som
+ * resten av nettstedet, og de arver farge fra currentColor.
+ *
+ * Én sprite i stedet for tolv filer: ingen ekstra forespørsler, og
+ * skriptet som bygger svaret kan bruke dem uten å laste noe.
+ *
+ * ID-ene følger `id` i src/lib/astrologi/tegn.ts.
+ */
+---
+
+<svg class="tegn-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Væren: to horn som møtes i en spiss og kruller seg utover. -->
+    <symbol id="tegn-vaeren" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 41C24 29 21 15 15 11.5 10 8.5 6 12.5 7 18.5c1 5 5 7 8 4.5" />
+      <path d="M24 41c0-12 3-26 9-29.5 5-3 9 1 8 7-1 5-5 7-8 4.5" />
+    </symbol>
+
+    <!-- Tyren: hornene som en skål over hodet. -->
+    <symbol id="tegn-tyren" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 10c0 12 7 19 16 19s16-7 16-19" />
+      <circle cx="24" cy="38" r="9" />
+    </symbol>
+
+    <!-- Tvillingene: romertallet to, med buer i stedet for seriffer. -->
+    <symbol id="tegn-tvillingene" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 9c6-3 20-3 26 0" />
+      <path d="M11 39c6 3 20 3 26 0" />
+      <path d="M17 8v32" />
+      <path d="M31 8v32" />
+    </symbol>
+
+    <!-- Krepsen: to sirkler med hale, den ene speilet. -->
+    <symbol id="tegn-krepsen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="14" cy="17" r="6" />
+      <path d="M20 15c7-3.5 14.5-1.5 19 4.5" />
+      <circle cx="34" cy="31" r="6" />
+      <path d="M28 33c-7 3.5-14.5 1.5-19-4.5" />
+    </symbol>
+
+    <!-- Løven: manken som en sløyfe ut av hodet. -->
+    <symbol id="tegn-loeven" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13" cy="33" r="5.5" />
+      <path d="M17.5 29.5C22 22 17 13 26 10c8-2.5 15 4.5 12.5 12.5C36.5 29 32 33.5 29 38.5" />
+    </symbol>
+
+    <!-- Jomfruen: tre stolper og en sløyfe som krysser tilbake. -->
+    <symbol id="tegn-jomfruen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 13v21" />
+      <path d="M11 15c0-5 6-5 6 0v19" />
+      <path d="M17 15c0-5 6-5 6 0v14" />
+      <path d="M23 29c0 8 6 11 12 8 5-3 6-10 1-13-5-3-10 1-8 6" />
+    </symbol>
+
+    <!-- Vekten: horisonten med solen halvveis over. -->
+    <symbol id="tegn-vekten" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 36h32" />
+      <path d="M8 26h8" />
+      <path d="M16 26a8 8 0 0 1 16 0" />
+      <path d="M32 26h8" />
+    </symbol>
+
+    <!-- Skorpionen: som jomfruen, men med brodd. -->
+    <symbol id="tegn-skorpionen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 14v20" />
+      <path d="M9 16c0-5 6-5 6 0v18" />
+      <path d="M15 16c0-5 6-5 6 0v18" />
+      <path d="M21 16c0-5 6-5 6 0v17l12-11" />
+      <path d="M32 22h7v7" />
+    </symbol>
+
+    <!-- Skytten: pilen med tverrstreken. -->
+    <symbol id="tegn-skytten" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 38 38 10" />
+      <path d="M26 10h12v12" />
+      <path d="m16 20 12 12" />
+    </symbol>
+
+    <!-- Steinbukken: geitens horn og fiskehalen. -->
+    <symbol id="tegn-steinbukken" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m8 14 8 19 7-19" />
+      <path d="M23 14c2-4 8-5 11-1 4 5 3 14-4 16-4 1-7-1-7-4 0-3 4-4 6-2" />
+    </symbol>
+
+    <!-- Vannmannen: to bølger, samme strek som resten av nettstedet. -->
+    <symbol id="tegn-vannmannen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 20c4-6 8-6 12 0s8 6 12 0c2-3 5-4 8-2" />
+      <path d="M8 32c4-6 8-6 12 0s8 6 12 0c2-3 5-4 8-2" />
+    </symbol>
+
+    <!-- Fiskene: to fisk som svømmer fra hverandre, bundet sammen. -->
+    <symbol id="tegn-fiskene" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 8C8 15 8 33 18 40" />
+      <path d="M30 8c10 7 10 25 0 32" />
+      <path d="M10 24h28" />
+    </symbol>
+
+    <!-- Sol og måne som markører i horoskophjulet. Ikke tegn, men samme
+         strek, så de står til dem. -->
+    <symbol id="merke-sol" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4">
+      <circle cx="24" cy="24" r="14" />
+      <circle cx="24" cy="24" r="3.4" fill="currentColor" stroke="none" />
+    </symbol>
+
+    <symbol id="merke-maane" viewBox="0 0 48 48" fill="currentColor" stroke="none">
+      <path d="M31 6a19 19 0 1 0 0 36 22 22 0 0 1 0-36z" />
+    </symbol>
+  </defs>
+</svg>
+
+<style>
+  /* Spriten skal ikke ta plass, men den kan ikke være display:none —
+     da slutter <use> å finne symbolene i enkelte nettlesere. */
+  .tegn-sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+  }
+</style>

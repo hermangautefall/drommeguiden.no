@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import BigThree from '../../components/BigThree.astro';
+import TegnGlyfer from '../../components/TegnGlyfer.astro';
 import { alternatesFor } from '../../lib/statiske-alternates';
 import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
 ---
@@ -12,6 +13,8 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
   canonicalUrl="https://drommeguiden.no/kalkulator/sol-mane-ascendant/"
   alternates={alternatesFor('bigThree')}
 >
+  <TegnGlyfer />
+
   <div class="kalk-side">
     <header class="kalk-topp">
       <span class="static-label">Kalkulator</span>
@@ -68,7 +71,9 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
       <div class="kalk-rutenett">
         {TEGN.map((t) => (
           <article class="kalk-tegnkort">
-            <span class="kalk-glyf" aria-hidden="true">{t.glyf}</span>
+            <svg class="kalk-glyf" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <use href={`#tegn-${t.id}`} />
+            </svg>
             <h3>{t.navn}</h3>
             <p class="kalk-datoer">{t.fra} – {t.til}</p>
             <p class="kalk-meta">
@@ -132,7 +137,13 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
     border: 1px solid var(--color-primary-border);
     border-radius: 12px;
   }
-  .kalk-glyf { display: block; font-size: 28px; color: var(--color-primary); line-height: 1.2; }
+  .kalk-glyf {
+    display: block;
+    width: 34px;
+    height: 34px;
+    margin: 0 auto 2px;
+    color: var(--color-primary);
+  }
   .kalk-tegnkort h3 {
     font-family: var(--font-heading);
     font-size: 19px;

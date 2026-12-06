@@ -250,17 +250,155 @@ const naa = new Date().getFullYear();
       svarEl.hidden = true;
     }
 
-    function kort(merkelapp: string, glyf: string, navn: string, under: string, lenke?: string) {
-      const a = document.createElement(lenke ? 'a' : 'div');
+    // SVG krever eget navnerom; document.createElement gir et HTML-element
+    // med samme navn, og det tegner ingenting.
+    const NS = 'http://www.w3.org/2000/svg';
+    function svgEl<K extends keyof SVGElementTagNameMap>(
+      navn: K, attr: Record<string, string | number> = {},
+    ): SVGElementTagNameMap[K] {
+      const e = document.createElementNS(NS, navn);
+      for (const [k, v] of Object.entries(attr)) e.setAttribute(k, String(v));
+      return e;
+    }
+
+    /** Tegnglyf fra spriten i <TegnGlyfer />, som siden legger inn én gang. */
+    function glyf(id: string, klasse: string) {
+      const g = svgEl('svg', { viewBox: '0 0 48 48', class: klasse, 'aria-hidden': 'true', focusable: 'false' });
+      g.appendChild(svgEl('use', { href: `#${id}` }));
+      return g;
+    }
+
+    function kort(merkelapp: string, tegnId: string | null, navn: string, under: string) {
+      const a = document.createElement('div');
       a.className = 'bt-kort';
-      if (lenke) (a as HTMLAnchorElement).href = lenke;
-      a.innerHTML = '';
       const m = document.createElement('span'); m.className = 'bt-kort-merke'; m.textContent = merkelapp;
-      const g = document.createElement('span'); g.className = 'bt-kort-glyf'; g.textContent = glyf; g.setAttribute('aria-hidden', 'true');
       const n = document.createElement('strong'); n.className = 'bt-kort-navn'; n.textContent = navn;
       const u = document.createElement('span'); u.className = 'bt-kort-under'; u.textContent = under;
-      a.append(m, g, n, u);
+      a.appendChild(m);
+      if (tegnId) {
+        a.appendChild(glyf(`tegn-${tegnId}`, 'bt-kort-glyf'));
+      } else {
+        // Uten klokkeslett har vi ingen ascendant å vise. En tom plass i
+        // samme størrelse holder de tre kortene like høye.
+        const tom = document.createElement('span');
+        tom.className = 'bt-kort-glyf bt-kort-glyf--tom';
+        tom.setAttribute('aria-hidden', 'true');
+        a.appendChild(tom);
+      }
+      a.append(n, u);
       return a;
+    }
+
+    /**
+     * Horoskophjulet.
+     *
+     * Hjulet dreies slik at ascendanten ligger rett mot venstre, slik et
+     * horoskop alltid tegnes: horisonten vannrett, øst til venstre. Da er
+     * linja gjennom midten ascendant–descendant-aksen, og tegnene løper
+     * mot klokka, som de gjør på himmelen.
+     *
+     * Uten klokkeslett finnes ingen ascendant å dreie etter. Da legges 0°
+     * Væren til venstre i stedet, og horisontlinja utelates — vi tegner
+     * ikke opp en akse vi ikke vet hvor går.
+     */
+    function hjul(h: ReturnType<typeof beregnHoroskop>) {
+      const C = 160;
+      const R_YTRE = 148, R_INDRE = 116, R_GLYF = 132, R_KROPP = 84;
+      const asc = h.ascendant ? h.ascendant.lengdegrad : 0;
+      const rad = (lon: number) => ((180 + lon - asc) * Math.PI) / 180;
+      const pkt = (lon: number, r: number): [number, number] =>
+        [C + r * Math.cos(rad(lon)), C - r * Math.sin(rad(lon))];
+
+      const svg = svgEl('svg', {
+        viewBox: '0 0 320 320', class: 'bt-hjul', role: 'img',
+        'aria-labelledby': 'bt-hjul-tittel',
+      });
+      const tittel = svgEl('title', { id: 'bt-hjul-tittel' });
+      tittel.textContent = h.ascendant
+        ? `Horoskophjul med Solen i ${h.sol.tegn.navn}, Månen i ${h.maane.tegn.navn} og ascendant i ${h.ascendant.tegn.navn}.`
+        : `Horoskophjul med Solen i ${h.sol.tegn.navn} og Månen i ${h.maane.tegn.navn}.`;
+      svg.appendChild(tittel);
+
+      // Feltene bak de tegnene som faktisk er i bruk. Kileformen gjør det
+      // mulig å se hvor man står før man har lest en eneste bokstav.
+      const brukte = new Set([h.sol.tegn.id, h.maane.tegn.id]);
+      if (h.ascendant) brukte.add(h.ascendant.tegn.id);
+      TEGN.forEach((t, i) => {
+        if (!brukte.has(t.id)) return;
+        const [x1, y1] = pkt(i * 30, R_YTRE);
+        const [x2, y2] = pkt(i * 30 + 30, R_YTRE);
+        const [x3, y3] = pkt(i * 30 + 30, R_INDRE);
+        const [x4, y4] = pkt(i * 30, R_INDRE);
+        svg.appendChild(svgEl('path', {
+          class: 'bt-hjul-felt',
+          d: `M${x1} ${y1}A${R_YTRE} ${R_YTRE} 0 0 0 ${x2} ${y2}`
+           + `L${x3} ${y3}A${R_INDRE} ${R_INDRE} 0 0 1 ${x4} ${y4}Z`,
+        }));
+      });
+
+      for (const r of [R_YTRE, R_INDRE, R_KROPP + 18]) {
+        svg.appendChild(svgEl('circle', { class: 'bt-hjul-ring', cx: C, cy: C, r }));
+      }
+
+      // Tiendedelsgrader er for tett; hver tiende grad gir nok rytme til at
+      // ringen leses som en skala og ikke som pynt.
+      for (let g = 0; g < 360; g += 10) {
+        const lang = g % 30 === 0;
+        const [ax, ay] = pkt(g, R_INDRE);
+        const [bx, by] = pkt(g, lang ? R_YTRE : R_INDRE + 6);
+        svg.appendChild(svgEl('line', {
+          class: lang ? 'bt-hjul-eike' : 'bt-hjul-hakk',
+          x1: ax, y1: ay, x2: bx, y2: by,
+        }));
+      }
+
+      TEGN.forEach((t, i) => {
+        const [x, y] = pkt(i * 30 + 15, R_GLYF);
+        svg.appendChild(svgEl('use', {
+          href: `#tegn-${t.id}`, class: 'bt-hjul-tegn',
+          x: x - 10, y: y - 10, width: 20, height: 20,
+        }));
+      });
+
+      if (h.ascendant) {
+        // Ascendanten ligger til venstre etter dreiningen, så aksen er
+        // vannrett per konstruksjon.
+        svg.appendChild(svgEl('line', {
+          class: 'bt-hjul-horisont',
+          x1: C - R_INDRE, y1: C, x2: C + R_INDRE, y2: C,
+        }));
+        const merke = svgEl('text', {
+          class: 'bt-hjul-ac', x: C - R_KROPP - 26, y: C - 8,
+        });
+        merke.textContent = 'AC';
+        svg.appendChild(merke);
+      }
+
+      // Sol og måne kan stå i samme grad. Da legges den andre innenfor den
+      // første i stedet for oppå.
+      const kropper: { id: string; lon: number }[] = [
+        { id: 'merke-sol', lon: h.sol.lengdegrad },
+        { id: 'merke-maane', lon: h.maane.lengdegrad },
+      ];
+      let forrige: number | null = null;
+      kropper
+        .slice()
+        .sort((a, b) => a.lon - b.lon)
+        .forEach((k) => {
+          const naer = forrige !== null && Math.abs(k.lon - forrige) < 16;
+          forrige = k.lon;
+          const r = naer ? R_KROPP - 26 : R_KROPP;
+          const [px, py] = pkt(k.lon, R_INDRE - 2);
+          const [qx, qy] = pkt(k.lon, r + 13);
+          svg.appendChild(svgEl('line', { class: 'bt-hjul-peker', x1: px, y1: py, x2: qx, y2: qy }));
+          const [x, y] = pkt(k.lon, r);
+          svg.appendChild(svgEl('use', {
+            href: `#${k.id}`, class: 'bt-hjul-kropp',
+            x: x - 11, y: y - 11, width: 22, height: 22,
+          }));
+        });
+
+      return svg;
     }
 
     function tegnSvar(h: ReturnType<typeof beregnHoroskop>, sted: Valgt, harTid: boolean) {
@@ -268,24 +406,36 @@ const naa = new Date().getFullYear();
 
       const topp = document.createElement('div');
       topp.className = 'bt-kort-rad';
-      topp.appendChild(kort('Soltegn', h.sol.tegn.glyf, h.sol.tegn.navn,
+      topp.appendChild(kort('Soltegn', h.sol.tegn.id, h.sol.tegn.navn,
         formaterGrad(h.sol.lengdegrad)));
 
       const mUnder = h.maane.skifteTil
         ? `til kl. ${h.maane.skifteKl}`
         : formaterGrad(h.maane.lengdegrad);
-      topp.appendChild(kort('Månetegn', h.maane.tegn.glyf, h.maane.tegn.navn, mUnder));
+      topp.appendChild(kort('Månetegn', h.maane.tegn.id, h.maane.tegn.navn, mUnder));
 
       if (h.ascendant) {
-        topp.appendChild(kort('Ascendant', h.ascendant.tegn.glyf, h.ascendant.tegn.navn,
+        topp.appendChild(kort('Ascendant', h.ascendant.tegn.id, h.ascendant.tegn.navn,
           formaterGrad(h.ascendant.lengdegrad)));
       } else {
-        const k = kort('Ascendant', '—', 'Trenger klokkeslett',
+        const k = kort('Ascendant', null, 'Trenger klokkeslett',
           'Ascendanten flytter seg ett tegn hver andre time');
         k.classList.add('bt-kort--tom');
         topp.appendChild(k);
       }
       svarEl.appendChild(topp);
+
+      // Hjulet får samme ramme som kortene over, ellers ser det ut som en
+      // illustrasjon som har havnet der ved et uhell.
+      const ramme = document.createElement('figure');
+      ramme.className = 'bt-hjul-ramme';
+      ramme.appendChild(hjul(h));
+      const tekst = document.createElement('figcaption');
+      tekst.textContent = h.ascendant
+        ? 'Ascendanten ligger mot venstre, slik horoskop alltid tegnes: horisonten vannrett, øst til venstre. Tegnene løper mot klokka.'
+        : 'Uten klokkeslett vet vi ikke hvor horisonten gikk, så hjulet er ikke dreid. Væren starter til venstre.';
+      ramme.appendChild(tekst);
+      svarEl.appendChild(ramme);
 
       // Månen flytter seg ~13° i døgnet. De dagene den bytter tegn sier vi
       // hvilket og når, i stedet for å nekte å svare.
@@ -490,7 +640,12 @@ const naa = new Date().getFullYear();
     text-transform: uppercase;
     color: var(--color-text-muted);
   }
-  .bt-svar :global(.bt-kort-glyf) { font-size: 36px; line-height: 1.1; color: var(--color-primary); }
+  .bt-svar :global(.bt-kort-glyf) {
+    display: block;
+    width: 42px;
+    height: 42px;
+    color: var(--color-primary);
+  }
   .bt-svar :global(.bt-kort-navn) {
     font-family: var(--font-heading);
     font-size: 25px;
@@ -507,6 +662,60 @@ const naa = new Date().getFullYear();
     color: var(--color-text-body);
     background: var(--color-bg-section);
     border-radius: 10px;
+  }
+
+  .bt-svar :global(.bt-hjul-ramme) {
+    margin: 22px 0 0;
+    padding: 18px 18px 20px;
+    background: var(--color-card);
+    border: 1px solid var(--color-primary-border);
+    border-radius: 16px;
+  }
+  .bt-svar :global(.bt-hjul-ramme figcaption) {
+    max-width: 440px;
+    margin: 14px auto 0;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+  }
+
+  /* Horoskophjulet. Hele figuren lages av skriptet, så reglene må gjennom
+     :global() for å treffe — se merknaden over forslagsradene. */
+  .bt-svar :global(.bt-hjul) {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    margin: 0 auto;
+  }
+  .bt-svar :global(.bt-hjul-ring) {
+    fill: none;
+    stroke: var(--color-primary-border);
+    stroke-width: 1;
+  }
+  .bt-svar :global(.bt-hjul-felt) { fill: var(--color-primary-light); stroke: none; }
+  .bt-svar :global(.bt-hjul-eike) { stroke: var(--color-primary-border); stroke-width: 1; }
+  .bt-svar :global(.bt-hjul-hakk) { stroke: var(--color-primary-border); stroke-width: 0.8; opacity: 0.55; }
+  .bt-svar :global(.bt-hjul-tegn) { color: var(--color-primary); }
+  .bt-svar :global(.bt-hjul-kropp) { color: var(--color-text-heading); }
+  .bt-svar :global(.bt-hjul-peker) {
+    stroke: var(--color-primary);
+    stroke-width: 1.2;
+    opacity: 0.5;
+  }
+  .bt-svar :global(.bt-hjul-horisont) {
+    stroke: var(--color-text-muted);
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+    opacity: 0.7;
+  }
+  .bt-svar :global(.bt-hjul-ac) {
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    fill: var(--color-text-muted);
   }
 
   .bt-svar :global(.bt-fot) {
