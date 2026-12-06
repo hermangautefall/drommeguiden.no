@@ -74,6 +74,7 @@ export const pathSegments = {
     vilkar: 'vilkar',
     cookies: 'cookies',
     journal: 'journal',
+    kalkulator: 'kalkulator',
     symboler: 'symboler',
   },
   sv: {
@@ -87,6 +88,7 @@ export const pathSegments = {
     vilkar: 'villkor',
     cookies: 'cookies',
     journal: 'journal',
+    kalkulator: 'kalkylator',
     symboler: 'symboler',
   },
   da: {
@@ -100,6 +102,7 @@ export const pathSegments = {
     vilkar: 'vilkar',
     cookies: 'cookies',
     journal: 'journal',
+    kalkulator: 'beregner',
     symboler: 'symboler',
   },
   de: {
@@ -113,6 +116,7 @@ export const pathSegments = {
     vilkar: 'nutzungsbedingungen',
     cookies: 'cookies',
     journal: 'traumtagebuch',
+    kalkulator: 'rechner',
     symboler: 'symbole',
   },
   en: {
@@ -126,6 +130,7 @@ export const pathSegments = {
     vilkar: 'terms',
     cookies: 'cookies',
     journal: 'journal',
+    kalkulator: 'calculator',
     symboler: 'symbols',
   },
 } as const;

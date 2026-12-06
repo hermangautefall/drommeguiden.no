@@ -196,6 +196,7 @@ function buildAllEntries(srcDir = 'src') {
     { nb: ['/personvern/', 'src/pages/personvern.astro'], sv: ['/sv/integritet/', 'src/pages/sv/integritet.astro'], da: ['/da/privatliv/', 'src/pages/da/privatliv.astro'], de: ['/de/datenschutz/', 'src/pages/de/datenschutz.astro'], en: ['/en/privacy/', 'src/pages/en/privacy.astro'] },
     { nb: ['/vilkar/', 'src/pages/vilkar.astro'], sv: ['/sv/villkor/', 'src/pages/sv/villkor.astro'], da: ['/da/vilkar/', 'src/pages/da/vilkar.astro'], de: ['/de/nutzungsbedingungen/', 'src/pages/de/nutzungsbedingungen.astro'], en: ['/en/terms/', 'src/pages/en/terms.astro'] },
     { nb: ['/cookies/', 'src/pages/cookies.astro'], sv: ['/sv/cookies/', 'src/pages/sv/cookies.astro'], da: ['/da/cookies/', 'src/pages/da/cookies.astro'], de: ['/de/cookies/', 'src/pages/de/cookies.astro'], en: ['/en/cookies/', 'src/pages/en/cookies.astro'] },
+    { nb: ['/kalkulator/sol-mane-ascendant/', 'src/pages/kalkulator/sol-mane-ascendant.astro'], sv: ['/sv/kalkylator/sol-mane-ascendent/', 'src/pages/sv/kalkylator/sol-mane-ascendent.astro'], da: ['/da/beregner/sol-maane-ascendant/', 'src/pages/da/beregner/sol-maane-ascendant.astro'], de: ['/de/rechner/sonne-mond-aszendent/', 'src/pages/de/rechner/sonne-mond-aszendent.astro'], en: ['/en/calculator/sun-moon-rising/', 'src/pages/en/calculator/sun-moon-rising.astro'] },
     { nb: ['/journal/', 'src/pages/journal.astro'], sv: ['/sv/journal/', 'src/pages/sv/journal.astro'], da: ['/da/journal/', 'src/pages/da/journal.astro'], de: ['/de/traumtagebuch/', 'src/pages/de/traumtagebuch.astro'], en: ['/en/journal/', 'src/pages/en/journal.astro'] },
   ];
 
@@ -225,10 +226,14 @@ function buildAllEntries(srcDir = 'src') {
     if (!finnes.nb) continue;
     const alternates = {};
     for (const l of SPRAAK) if (finnes[l]) alternates[l] = finnes[l].url;
+    const flere = Object.keys(alternates).length > 1;
     alternates['x-default'] = finnes.nb.url;
     for (const l of SPRAAK) {
       if (!finnes[l]) continue;
-      entries.push({ url: finnes[l].url, lang: l, lastmod: fileMtimeIso(finnes[l].src), alternates });
+      entries.push({
+        url: finnes[l].url, lang: l, lastmod: fileMtimeIso(finnes[l].src),
+        alternates: flere ? alternates : null,
+      });
     }
   }
 

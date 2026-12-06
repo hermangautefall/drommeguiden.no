@@ -1,0 +1,517 @@
+---
+/**
+ * Sol-, måne- og ascendantkalkulator.
+ *
+ * Alt skjer i nettleseren: nettstedet er statisk, så det finnes ingen server
+ * å regne på. Stedsdataene hentes som én bokstavskuff av gangen fra
+ * /data/steder/, og astronomien kommer fra astronomy-engine, som Astro
+ * bunter inn i sidens eget skript.
+ */
+
+const MAANEDER = ['januar', 'februar', 'mars', 'april', 'mai', 'juni',
+                  'juli', 'august', 'september', 'oktober', 'november', 'desember'];
+const naa = new Date().getFullYear();
+---
+
+<div class="bt" data-bt>
+  <form class="bt-skjema" data-bt-skjema novalidate>
+    <div class="bt-rad">
+      <div class="bt-felt bt-felt--dato">
+        <span class="bt-etikett" id="bt-dato-etikett">Når ble du født?</span>
+        <div class="bt-dato" role="group" aria-labelledby="bt-dato-etikett">
+          <select name="dag" aria-label="Dag" required>
+            <option value="">Dag</option>
+            {Array.from({ length: 31 }, (_, i) => <option value={i + 1}>{i + 1}</option>)}
+          </select>
+          <select name="maaned" aria-label="Måned" required>
+            <option value="">Måned</option>
+            {MAANEDER.map((m, i) => <option value={i + 1}>{m}</option>)}
+          </select>
+          <select name="aar" aria-label="År" required>
+            <option value="">År</option>
+            {Array.from({ length: naa - 1900 + 1 }, (_, i) => naa - i).map((y) => <option value={y}>{y}</option>)}
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="bt-rad">
+      <div class="bt-felt">
+        <label class="bt-etikett" for="bt-tid">Klokkeslett</label>
+        <input type="time" id="bt-tid" name="tid" class="bt-input" />
+        <label class="bt-sjekk">
+          <input type="checkbox" name="ukjentTid" data-bt-ukjent />
+          <span>Jeg vet ikke klokkeslettet</span>
+        </label>
+      </div>
+
+      <div class="bt-felt bt-felt--sted">
+        <label class="bt-etikett" for="bt-sted">Fødested</label>
+        <div class="bt-sok">
+          <input
+            type="text" id="bt-sted" class="bt-input" autocomplete="off"
+            placeholder="Begynn å skrive, f.eks. Hønefoss"
+            role="combobox" aria-expanded="false" aria-autocomplete="list"
+            aria-controls="bt-forslag" aria-describedby="bt-sted-hjelp"
+            data-bt-sted required
+          />
+          <button type="button" class="bt-tom" data-bt-tom hidden aria-label="Tøm fødested">×</button>
+          <ul class="bt-forslag" id="bt-forslag" role="listbox" aria-label="Forslag til fødested" hidden data-bt-forslag></ul>
+        </div>
+        <p class="bt-hjelp" id="bt-sted-hjelp" data-bt-valgt>Trengs for månetegn og ascendant.</p>
+      </div>
+    </div>
+
+    <button type="submit" class="bt-knapp">Finn mine tegn</button>
+    <p class="bt-feil" data-bt-feil role="alert" hidden></p>
+  </form>
+
+  <output class="bt-svar" data-bt-svar hidden></output>
+</div>
+
+<script>
+  import { beregnHoroskop, elementfordeling } from '../lib/astrologi/motor';
+  import { TEGN, formaterGrad, ELEMENT_NAVN } from '../lib/astrologi/tegn';
+
+  type Rad = [string, string, number, number, number, number];
+  interface Valgt { navn: string; region: string; land: string; lat: number; lng: number; tz: string }
+
+  const rot = document.querySelector<HTMLElement>('[data-bt]');
+  if (rot) start(rot);
+
+  function start(rot: HTMLElement) {
+    const skjema = rot.querySelector<HTMLFormElement>('[data-bt-skjema]')!;
+    const stedFelt = rot.querySelector<HTMLInputElement>('[data-bt-sted]')!;
+    const forslagEl = rot.querySelector<HTMLUListElement>('[data-bt-forslag]')!;
+    const tomKnapp = rot.querySelector<HTMLButtonElement>('[data-bt-tom]')!;
+    const hjelp = rot.querySelector<HTMLElement>('[data-bt-valgt]')!;
+    const ukjentTid = rot.querySelector<HTMLInputElement>('[data-bt-ukjent]')!;
+    const tidFelt = rot.querySelector<HTMLInputElement>('#bt-tid')!;
+    const feilEl = rot.querySelector<HTMLElement>('[data-bt-feil]')!;
+    const svarEl = rot.querySelector<HTMLElement>('[data-bt-svar]')!;
+
+    let valgt: Valgt | null = null;
+    let treff: Valgt[] = [];
+    let markert = -1;
+    let felles: { soner: string[]; regioner: string[] } | null = null;
+    const skuffer = new Map<string, Rad[]>();
+    const land = new Intl.DisplayNames(['nb'], { type: 'region' });
+
+    // «Tromsø» og «tromso» skal gi samme treff.
+    const norm = (s: string) =>
+      s.toLowerCase()
+        .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/å/g, 'a')
+        .replace(/ö/g, 'o').replace(/ä/g, 'a').replace(/ü/g, 'u').replace(/ß/g, 'ss')
+        .normalize('NFD').replace(/\p{Mn}/gu, '');
+
+    async function hentSkuff(bokstav: string): Promise<Rad[]> {
+      if (!skuffer.has(bokstav)) {
+        if (!felles) felles = await (await fetch('/data/steder/_felles.json')).json();
+        const r = await fetch(`/data/steder/${bokstav}.json`);
+        skuffer.set(bokstav, r.ok ? await r.json() : []);
+      }
+      return skuffer.get(bokstav)!;
+    }
+
+    async function sok(frag: string) {
+      const f = norm(frag.trim());
+      if (f.length < 2) return tegnForslag([]);
+      const b = /^[a-z]/.test(f) ? f[0] : '0';
+      const rader = await hentSkuff(b);
+      // Feltet kan ha endret seg mens skuffen lastet.
+      if (norm(stedFelt.value.trim()) !== f) return;
+
+      const passer = rader.filter((r) => norm(r[0]).startsWith(f));
+      // Rangeringen i filen er global folkemengde. På den norske utgaven skal
+      // Kristiansand komme før Krishnanagar, så norske steder løftes her —
+      // i søket, ikke i dataene, så samme datasett kan betjene alle språkene.
+      passer.sort((a, b2) => (a[1] === 'NO' ? 0 : 1) - (b2[1] === 'NO' ? 0 : 1));
+
+      treff = passer.slice(0, 6).map((r) => ({
+        navn: r[0],
+        region: r[2] >= 0 ? felles!.regioner[r[2]] : '',
+        land: land.of(r[1]) ?? r[1],
+        lat: r[4] / 100,
+        lng: r[5] / 100,
+        tz: felles!.soner[r[3]],
+      }));
+      tegnForslag(treff);
+    }
+
+    function tegnForslag(liste: Valgt[]) {
+      forslagEl.textContent = '';
+      markert = -1;
+      if (!liste.length) {
+        forslagEl.hidden = true;
+        stedFelt.setAttribute('aria-expanded', 'false');
+        return;
+      }
+      liste.forEach((s, i) => {
+        const li = document.createElement('li');
+        li.id = `bt-forslag-${i}`;
+        li.role = 'option';
+        li.className = 'bt-forslag-rad';
+        li.tabIndex = -1;
+        const sterk = document.createElement('strong');
+        sterk.textContent = s.navn;
+        li.appendChild(sterk);
+        // Oslo ligger i regionen Oslo. Da staar navnet to ganger paa rad.
+        const region = s.region && s.region !== s.navn ? s.region : '';
+        const resten = [region, s.land].filter(Boolean).join(', ');
+        if (resten) {
+          const span = document.createElement('span');
+          span.textContent = resten;
+          li.appendChild(span);
+        }
+        li.addEventListener('mousedown', (e) => { e.preventDefault(); velg(i); });
+        forslagEl.appendChild(li);
+      });
+      forslagEl.hidden = false;
+      stedFelt.setAttribute('aria-expanded', 'true');
+    }
+
+    function marker(n: number) {
+      const barn = [...forslagEl.children] as HTMLElement[];
+      barn.forEach((b, i) => b.classList.toggle('er-markert', i === n));
+      markert = n;
+      stedFelt.setAttribute('aria-activedescendant', n >= 0 ? `bt-forslag-${n}` : '');
+      barn[n]?.scrollIntoView({ block: 'nearest' });
+    }
+
+    function velg(i: number) {
+      valgt = treff[i];
+      const r = valgt.region && valgt.region !== valgt.navn ? valgt.region : '';
+      stedFelt.value = [valgt.navn, r, valgt.land].filter(Boolean).join(', ');
+      hjelp.textContent = `Tidssone: ${valgt.tz}`;
+      tomKnapp.hidden = false;
+      tegnForslag([]);
+    }
+
+    function nullstillSted() {
+      valgt = null;
+      hjelp.textContent = 'Trengs for månetegn og ascendant.';
+      tomKnapp.hidden = stedFelt.value === '';
+    }
+
+    let timer: number;
+    stedFelt.addEventListener('input', () => {
+      nullstillSted();
+      clearTimeout(timer);
+      timer = window.setTimeout(() => sok(stedFelt.value), 180);
+    });
+
+    stedFelt.addEventListener('keydown', (e) => {
+      if (forslagEl.hidden) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); marker(Math.min(markert + 1, treff.length - 1)); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); marker(Math.max(markert - 1, 0)); }
+      else if (e.key === 'Enter' && markert >= 0) { e.preventDefault(); velg(markert); }
+      else if (e.key === 'Escape') { tegnForslag([]); }
+    });
+
+    stedFelt.addEventListener('blur', () => setTimeout(() => tegnForslag([]), 120));
+    tomKnapp.addEventListener('click', () => {
+      stedFelt.value = ''; nullstillSted(); tegnForslag([]); stedFelt.focus();
+    });
+
+    ukjentTid.addEventListener('change', () => {
+      tidFelt.disabled = ukjentTid.checked;
+      if (ukjentTid.checked) tidFelt.value = '';
+    });
+
+    skjema.addEventListener('submit', (e) => {
+      e.preventDefault();
+      feilEl.hidden = true;
+      const d = new FormData(skjema);
+      const dag = Number(d.get('dag')), maaned = Number(d.get('maaned')), aar = Number(d.get('aar'));
+
+      if (!dag || !maaned || !aar) return vis_feil('Fyll inn hele fødselsdatoen.');
+      // 31. februar finnes ikke, og nedtrekkslistene tillater den.
+      const prove = new Date(aar, maaned - 1, dag);
+      if (prove.getDate() !== dag || prove.getMonth() !== maaned - 1) {
+        return vis_feil(`${dag}. ${skjema.querySelector<HTMLSelectElement>('[name=maaned]')!.selectedOptions[0].text} ${aar} finnes ikke.`);
+      }
+      if (!valgt) return vis_feil('Velg et fødested fra listen, så vi får riktig tidssone.');
+
+      const tid = String(d.get('tid') ?? '');
+      const harTid = !ukjentTid.checked && /^\d{2}:\d{2}$/.test(tid);
+
+      const h = beregnHoroskop({
+        aar, maaned, dag,
+        time: harTid ? Number(tid.slice(0, 2)) : undefined,
+        minutt: harTid ? Number(tid.slice(3, 5)) : undefined,
+        breddegrad: valgt.lat, lengdegrad: valgt.lng, tidssone: valgt.tz,
+      });
+      tegnSvar(h, valgt, harTid);
+    });
+
+    function vis_feil(tekst: string) {
+      feilEl.textContent = tekst;
+      feilEl.hidden = false;
+      svarEl.hidden = true;
+    }
+
+    function kort(merkelapp: string, glyf: string, navn: string, under: string, lenke?: string) {
+      const a = document.createElement(lenke ? 'a' : 'div');
+      a.className = 'bt-kort';
+      if (lenke) (a as HTMLAnchorElement).href = lenke;
+      a.innerHTML = '';
+      const m = document.createElement('span'); m.className = 'bt-kort-merke'; m.textContent = merkelapp;
+      const g = document.createElement('span'); g.className = 'bt-kort-glyf'; g.textContent = glyf; g.setAttribute('aria-hidden', 'true');
+      const n = document.createElement('strong'); n.className = 'bt-kort-navn'; n.textContent = navn;
+      const u = document.createElement('span'); u.className = 'bt-kort-under'; u.textContent = under;
+      a.append(m, g, n, u);
+      return a;
+    }
+
+    function tegnSvar(h: ReturnType<typeof beregnHoroskop>, sted: Valgt, harTid: boolean) {
+      svarEl.textContent = '';
+
+      const topp = document.createElement('div');
+      topp.className = 'bt-kort-rad';
+      topp.appendChild(kort('Soltegn', h.sol.tegn.glyf, h.sol.tegn.navn,
+        formaterGrad(h.sol.lengdegrad)));
+
+      const mUnder = h.maane.skifteTil
+        ? `til kl. ${h.maane.skifteKl}`
+        : formaterGrad(h.maane.lengdegrad);
+      topp.appendChild(kort('Månetegn', h.maane.tegn.glyf, h.maane.tegn.navn, mUnder));
+
+      if (h.ascendant) {
+        topp.appendChild(kort('Ascendant', h.ascendant.tegn.glyf, h.ascendant.tegn.navn,
+          formaterGrad(h.ascendant.lengdegrad)));
+      } else {
+        const k = kort('Ascendant', '—', 'Trenger klokkeslett',
+          'Ascendanten flytter seg ett tegn hver andre time');
+        k.classList.add('bt-kort--tom');
+        topp.appendChild(k);
+      }
+      svarEl.appendChild(topp);
+
+      // Månen flytter seg ~13° i døgnet. De dagene den bytter tegn sier vi
+      // hvilket og når, i stedet for å nekte å svare.
+      if (h.maane.skifteTil) {
+        const p = document.createElement('p');
+        p.className = 'bt-merknad';
+        p.textContent = `Månen gikk fra ${h.maane.tegn.navn} til ${h.maane.skifteTil.navn} kl. ${h.maane.skifteKl} den dagen. `
+          + 'Uten klokkeslett vet vi ikke hvilken side av skiftet du er født på.';
+        svarEl.appendChild(p);
+      } else if (!harTid) {
+        const p = document.createElement('p');
+        p.className = 'bt-merknad';
+        p.textContent = `Månen sto i ${h.maane.tegn.navn} hele døgnet, så klokkeslettet endrer ikke månetegnet ditt.`;
+        svarEl.appendChild(p);
+      }
+
+      const f = elementfordeling(h);
+      const deler = Object.entries(f).filter(([, n]) => n > 0)
+        .map(([e, n]) => `${n} × ${ELEMENT_NAVN[e as keyof typeof ELEMENT_NAVN].toLowerCase()}`);
+      const fot = document.createElement('p');
+      fot.className = 'bt-fot';
+      const off = h.offsetMinutter;
+      const tegnOff = (off < 0 ? '−' : '+') + String(Math.floor(Math.abs(off) / 60)).padStart(2, '0')
+        + ':' + String(Math.abs(off) % 60).padStart(2, '0');
+      fot.textContent = `Regnet ut for ${sted.navn} (${sted.tz}, UTC${tegnOff} den dagen). Fordeling: ${deler.join(', ')}.`;
+      svarEl.appendChild(fot);
+
+      svarEl.hidden = false;
+      svarEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+</script>
+
+<style>
+  .bt {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .bt-skjema {
+    background: var(--color-card);
+    border: 1px solid var(--color-primary-border);
+    border-radius: 16px;
+    padding: 28px;
+  }
+
+  .bt-rad {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  @media (min-width: 640px) {
+    .bt-rad:nth-of-type(2) { grid-template-columns: minmax(0, 200px) minmax(0, 1fr); }
+  }
+
+  .bt-etikett {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: var(--color-text-heading);
+    margin-bottom: 8px;
+  }
+
+  .bt-dato { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 10px; }
+
+  .bt-input,
+  .bt-dato select {
+    width: 100%;
+    padding: 11px 13px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: var(--color-text-body);
+    background: var(--color-bg-white);
+    border: 1px solid var(--color-primary-border);
+    border-radius: 8px;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .bt-input:focus, .bt-dato select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+  }
+  .bt-input:disabled { opacity: 0.5; }
+
+  .bt-sjekk {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--color-text-muted);
+    cursor: pointer;
+  }
+  .bt-sjekk input { accent-color: var(--color-primary); }
+
+  .bt-sok { position: relative; }
+  .bt-tom {
+    position: absolute;
+    right: 8px; top: 50%; transform: translateY(-50%);
+    width: 26px; height: 26px;
+    border: none; border-radius: 50%;
+    background: var(--color-primary-light);
+    color: var(--color-text-muted);
+    font-size: 17px; line-height: 1;
+    cursor: pointer;
+  }
+
+  .bt-forslag {
+    position: absolute;
+    z-index: 20;
+    left: 0; right: 0; top: calc(100% + 4px);
+    margin: 0; padding: 4px;
+    list-style: none;
+    background: var(--color-bg-white);
+    border: 1px solid var(--color-primary-border);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(26, 31, 58, 0.12);
+    max-height: 260px;
+    overflow-y: auto;
+  }
+  /* Radene i forslagslista og hele svaret lages av skriptet i nettleseren.
+     Astro merker bare elementer som finnes i malen med scope-attributtet
+     sitt, saa disse reglene maa gaa gjennom :global() for i det hele tatt
+     aa treffe. Forelderen staar i malen og avgrenser dem likevel. */
+  .bt-forslag :global(.bt-forslag-rad) {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 9px 11px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  .bt-forslag :global(.bt-forslag-rad strong) { font-weight: 600; font-size: 15px; color: var(--color-text-heading); }
+  .bt-forslag :global(.bt-forslag-rad span) { font-size: 13px; color: var(--color-text-muted); }
+  .bt-forslag :global(.bt-forslag-rad:hover),
+  .bt-forslag :global(.bt-forslag-rad.er-markert) { background: var(--color-primary-light); }
+
+  .bt-hjelp { margin: 7px 0 0; font-size: 13px; color: var(--color-text-muted); }
+
+  .bt-knapp {
+    width: 100%;
+    padding: 14px;
+    font-family: var(--font-nav);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-bg-cream);
+    background: var(--color-primary);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.18s ease, transform 0.18s ease;
+  }
+  .bt-knapp:hover { background: var(--color-clay-soft); }
+  .bt-knapp:active { transform: translateY(1px); }
+
+  .bt-feil {
+    margin: 14px 0 0;
+    padding: 11px 13px;
+    font-size: 14px;
+    color: var(--color-text-heading);
+    background: var(--color-primary-light);
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0 7px 7px 0;
+  }
+
+  .bt-svar { display: block; margin-top: 30px; }
+
+  .bt-svar :global(.bt-kort-rad) {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 620px) { .bt-svar :global(.bt-kort-rad) { grid-template-columns: repeat(3, 1fr); } }
+
+  .bt-svar :global(.bt-kort) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 24px 16px;
+    text-align: center;
+    text-decoration: none;
+    background: var(--color-card);
+    border: 1px solid var(--color-primary-border);
+    border-radius: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .bt-svar :global(a.bt-kort:hover) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(26, 31, 58, 0.07);
+    text-decoration: none;
+  }
+  .bt-svar :global(.bt-kort--tom) { opacity: 0.62; }
+
+  .bt-svar :global(.bt-kort-merke) {
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+  .bt-svar :global(.bt-kort-glyf) { font-size: 36px; line-height: 1.1; color: var(--color-primary); }
+  .bt-svar :global(.bt-kort-navn) {
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 400;
+    color: var(--color-text-heading);
+  }
+  .bt-svar :global(.bt-kort-under) { font-size: 13px; color: var(--color-text-muted); }
+
+  .bt-svar :global(.bt-merknad) {
+    margin: 18px 0 0;
+    padding: 13px 15px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--color-text-body);
+    background: var(--color-bg-section);
+    border-radius: 10px;
+  }
+
+  .bt-svar :global(.bt-fot) {
+    margin: 14px 0 0;
+    font-size: 12.5px;
+    color: var(--color-text-muted);
+  }
+</style>

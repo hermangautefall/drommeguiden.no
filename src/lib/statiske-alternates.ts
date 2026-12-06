@@ -28,6 +28,7 @@ const SIDEFILER: Record<string, Record<Lang, string>> = {
   sovnIndex:     { nb: 'src/pages/sovn/index.astro',      sv: 'src/pages/sv/somn/index.astro',     da: 'src/pages/da/sovn/index.astro',     de: 'src/pages/de/schlaf/index.astro', en: 'src/pages/en/sleep/index.astro' },
   guiderIndex:   { nb: 'src/pages/guider/index.astro',    sv: 'src/pages/sv/guider/index.astro',   da: 'src/pages/da/guider/index.astro',   de: 'src/pages/de/ratgeber/index.astro', en: 'src/pages/en/guides/index.astro' },
   kategoriIndex: { nb: 'src/pages/kategori/index.astro',  sv: 'src/pages/sv/kategori/index.astro', da: 'src/pages/da/kategori/index.astro', de: 'src/pages/de/kategorie/index.astro', en: 'src/pages/en/category/index.astro' },
+  bigThree:      { nb: 'src/pages/kalkulator/sol-mane-ascendant.astro', sv: 'src/pages/sv/kalkylator/sol-mane-ascendent.astro', da: 'src/pages/da/beregner/sol-maane-ascendant.astro', de: 'src/pages/de/rechner/sonne-mond-aszendent.astro', en: 'src/pages/en/calculator/sun-moon-rising.astro' },
   aTilAa:        { nb: 'src/pages/drommer/a-til-aa.astro', sv: 'src/pages/sv/drommar/a-till-o.astro', da: 'src/pages/da/dromme/a-til-aa.astro', de: 'src/pages/de/traeume/a-bis-z.astro', en: 'src/pages/en/dreams/a-to-z.astro' },
 };
 
@@ -60,6 +61,13 @@ const SEKSJON: Partial<Record<keyof typeof SIDEFILER, keyof typeof pathSegments.
 };
 
 /** A-til-AA har eget sistesegment per spraak og foelger ingen felles noekkel. */
+/** Big 3 har eget sistesegment per spraak, som A-til-AA. */
+const BIG_THREE: Record<Lang, string> = {
+  nb: '/kalkulator/sol-mane-ascendant/', sv: '/sv/kalkylator/sol-mane-ascendent/',
+  da: '/da/beregner/sol-maane-ascendant/', de: '/de/rechner/sonne-mond-aszendent/',
+  en: '/en/calculator/sun-moon-rising/',
+};
+
 const A_TIL_AA: Record<Lang, string> = {
   nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/',
   de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/',
@@ -74,7 +82,7 @@ export interface Alternate {
 
 export function alternatesFor(side: keyof typeof SIDEFILER): Alternate[] {
   const filer = SIDEFILER[side];
-  return supportedLangs
+  const sett = supportedLangs
     .filter((l) => existsSync(filer[l]))
     .filter((l) => {
       const seksjon = KREVER_INNHOLD[side];
@@ -85,8 +93,13 @@ export function alternatesFor(side: keyof typeof SIDEFILER): Alternate[] {
       url:
         side === 'forside'
           ? `${BASE}${homePath(l)}`
+          : side === 'bigThree'
+            ? `${BASE}${BIG_THREE[l]}`
           : side === 'aTilAa'
             ? `${BASE}${A_TIL_AA[l]}`
             : `${BASE}${pathFor(l, SEKSJON[side] ?? (side as keyof typeof pathSegments.nb))}`,
     }));
+  // En klynge med ett ledd er bare siden som peker paa seg selv. Den sier
+  // ingenting, og kalkulatoren finnes foreloepig bare paa norsk.
+  return sett.length > 1 ? sett : [];
 }
