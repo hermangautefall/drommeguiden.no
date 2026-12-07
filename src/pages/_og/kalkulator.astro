@@ -1,0 +1,156 @@
+---
+/**
+ * Mal for delingsbildet til Big 3-kalkulatoren.
+ *
+ * Siden finnes bare for å bli fotografert: den åpnes i nettleseren på
+ * nøyaktig 1200×630, skjermbildet beskjæres og lagres som
+ * public/bilder/kalkulator/og-big-three.png, og den PNG-en er det som
+ * faktisk serveres.
+ *
+ * Hvorfor ikke rendre SVG-en rett til PNG med sharp: Cormorant Garamond er
+ * en Google-font og ligger ikke på maskinen. librsvg ville falt tilbake til
+ * en helt annen skrift, og delingsbildet skal se ut som nettstedet.
+ *
+ * Mappenavnet starter med understrek, så Astro bygger den ikke ut.
+ */
+import { TEGN } from '../../lib/astrologi/tegn';
+import TegnGlyfer from '../../components/TegnGlyfer.astro';
+
+const C = 150, R_YTRE = 140, R_INDRE = 108, R_GLYF = 124;
+const pkt = (lon: number, r: number): [number, number] => {
+  const t = ((180 + lon) * Math.PI) / 180;
+  return [C + r * Math.cos(t), C - r * Math.sin(t)];
+};
+---
+
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Hanken+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <TegnGlyfer />
+    <div class="og">
+      <img class="og-bilde" src="/bilder/kalkulator/stjernehimmel.jpg" alt="" />
+      <div class="og-slor"></div>
+
+      <div class="og-tekst">
+        <span class="og-merke">Drømmeguiden</span>
+        <h1>Sol, måne og ascendant</h1>
+        <p>Finn ditt Big 3 — regnet ut fra planetenes faktiske posisjoner, ikke fra en tabell over datoer.</p>
+        <span class="og-url">drommeguiden.no</span>
+      </div>
+
+      <svg class="og-hjul" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <circle cx={C} cy={C} r={R_YTRE} />
+        <circle cx={C} cy={C} r={R_INDRE} />
+        <circle cx={C} cy={C} r={64} />
+        {TEGN.map((_, i) => {
+          const [ax, ay] = pkt(i * 30, R_INDRE);
+          const [bx, by] = pkt(i * 30, R_YTRE);
+          return <line x1={ax} y1={ay} x2={bx} y2={by} />;
+        })}
+        {TEGN.map((t, i) => {
+          const [x, y] = pkt(i * 30 + 15, R_GLYF);
+          return <use href={`#tegn-${t.id}`} x={x - 11} y={y - 11} width="22" height="22" />;
+        })}
+        <use href="#merke-sol" x={C - 66} y={C - 46} width="30" height="30" />
+        <use href="#merke-maane" x={C + 34} y={C + 14} width="30" height="30" />
+      </svg>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --krem: #f5f1ea;
+    --gull: #c9a25a;
+    --natt: #0f1328;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--natt); }
+
+  .og {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: var(--natt);
+  }
+  .og-bilde {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .og-slor {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(100deg, rgba(15, 19, 40, 0.95) 38%, rgba(15, 19, 40, 0.55) 68%, rgba(15, 19, 40, 0.5) 100%);
+  }
+
+  .og-tekst {
+    position: absolute;
+    left: 72px;
+    top: 0;
+    height: 100%;
+    width: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+  }
+  .og-merke {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gull);
+  }
+  .og-tekst h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 74px;
+    font-weight: 400;
+    line-height: 1.04;
+    color: var(--krem);
+  }
+  .og-tekst p {
+    max-width: 520px;
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 23px;
+    line-height: 1.5;
+    color: rgba(245, 241, 234, 0.76);
+  }
+  .og-url {
+    margin-top: 10px;
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: rgba(245, 241, 234, 0.55);
+  }
+
+  .og-hjul {
+    position: absolute;
+    right: 52px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 430px;
+    height: 430px;
+  }
+  .og-hjul circle,
+  .og-hjul line {
+    fill: none;
+    stroke: rgba(201, 162, 90, 0.5);
+    stroke-width: 1;
+  }
+  .og-hjul use { color: var(--gull); }
+</style>
