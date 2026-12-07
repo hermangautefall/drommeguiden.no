@@ -144,13 +144,18 @@ const T = {
 const t = T[lang];
 
 /**
- * Landet hvis steder løftes øverst i søket.
+ * Landene hvis steder løftes i søket.
  *
  * «Kri» skal gi Kristiansand før Krishnanagar på den norske utgaven og
- * Kristianstad først på den svenske. Engelsk har ingen opplagt hjemmebane,
- * og får ingen — der rår folketallet alene.
+ * Kristianstad først på den svenske. Tysk dekker tre land: Wien og Zürich
+ * skal ikke ligge under tyske grender.
+ *
+ * Engelsk har ingen hjemmebane og får ingen. Den utgaven er global, og et
+ * løft til Storbritannia ville skjøvet amerikanske byer nedover.
  */
-const HJEMLAND: Record<Lang, string> = { nb: 'NO', sv: 'SE', da: 'DK', de: 'DE', en: '' };
+const HJEMLAND: Record<Lang, string[]> = {
+  nb: ['NO'], sv: ['SE'], da: ['DK'], de: ['DE', 'AT', 'CH'], en: [],
+};
 
 // Månedsnavnene kommer fra Intl, ikke fra fem håndskrevne lister.
 const MAANED_LOCALE: Record<Lang, string> = {
@@ -170,7 +175,7 @@ const naa = new Date().getFullYear();
   data-tegn={JSON.stringify(tegnNavn(lang))}
   data-elementer={JSON.stringify(ELEMENT_NAVN[lang])}
   data-locale={MAANED_LOCALE[lang]}
-  data-hjemland={HJEMLAND[lang]}
+  data-hjemland={HJEMLAND[lang].join(',')}
 >
   <form class="bt-skjema" data-bt-skjema novalidate>
     <div class="bt-rad">
@@ -231,7 +236,9 @@ const naa = new Date().getFullYear();
   import { beregnHoroskop, elementfordeling } from '../lib/astrologi/motor';
   import { TEGN, formaterGrad } from '../lib/astrologi/tegn';
 
-  type Rad = [string, string, number, number, number, number];
+  // navn, land, regionindeks, soneindeks, lat×100, lng×100, soekealiaser,
+  // størrelsesklasse (sifferet i tierpotensen til folketallet)
+  type Rad = [string, string, number, number, number, number, string, number];
   interface Valgt { navn: string; region: string; land: string; lat: number; lng: number; tz: string }
 
   const rot = document.querySelector<HTMLElement>('[data-bt]');
@@ -254,7 +261,7 @@ const naa = new Date().getFullYear();
     const NAVN = JSON.parse(rot.dataset.tegn!) as Record<string, string>;
     const ELEMENTER = JSON.parse(rot.dataset.elementer!) as Record<string, string>;
     const LOCALE = rot.dataset.locale || 'nb-NO';
-    const HJEMLAND = rot.dataset.hjemland || '';
+    const HJEMLAND = new Set((rot.dataset.hjemland || '').split(',').filter(Boolean));
     const navnFor = (id: string) => NAVN[id] ?? id;
     /** «Maanen gikk fra {fra} til {til}» med verdiene satt inn. */
     const sett = (mal: string, verdier: Record<string, string>) =>
@@ -268,40 +275,85 @@ const naa = new Date().getFullYear();
     const land = new Intl.DisplayNames([LOCALE], { type: 'region' });
 
     // «Tromsø» og «tromso» skal gi samme treff.
+    // Må være tegn for tegn den samme som normaliser() i
+    // _prosjekt/verktoy/bygg-bydata.py. Nøklene i datasettet er laget der;
+    // skiller de to seg, slutter søket å finne noe.
+    //
+    // Doble a-er faller sammen fordi «Aalesund» er måten mange skriver
+    // Ålesund uten æ, ø og å. Det fører også Århus og Aarhus til samme
+    // nøkkel, så begge stavemåtene gir treff på begge byene.
     const norm = (s: string) =>
       s.toLowerCase()
         .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/å/g, 'a')
         .replace(/ö/g, 'o').replace(/ä/g, 'a').replace(/ü/g, 'u').replace(/ß/g, 'ss')
-        .normalize('NFD').replace(/\p{Mn}/gu, '');
+        .normalize('NFD').replace(/\p{Mn}/gu, '')
+        .replace(/a{2,}/g, 'a');
 
-    async function hentSkuff(bokstav: string): Promise<Rad[]> {
-      if (!skuffer.has(bokstav)) {
+    /**
+      * Skuffnoekkelen: de to foerste bokstavene i det normaliserte navnet.
+      *
+      * Det var én bokstav til datasettet vokste fra 48 000 til 242 000
+      * steder. Da ble den stoerste skuffen for tung aa laste paa et
+      * tastetrykk. Soeket krever uansett to tegn, saa to bokstaver passer
+      * noeyaktig med hvordan det allerede virker.
+      */
+    function skuffFor(f: string) {
+      if (!f || !/^[a-z]/.test(f)) return '0';
+      return /^[a-z]$/.test(f[1] ?? '') ? f.slice(0, 2) : f[0] + '_';
+    }
+
+    async function hentSkuff(noekkel: string): Promise<Rad[]> {
+      if (!skuffer.has(noekkel)) {
         if (!felles) felles = await (await fetch('/data/steder/_felles.json')).json();
-        const r = await fetch(`/data/steder/${bokstav}.json`);
-        skuffer.set(bokstav, r.ok ? await r.json() : []);
+        const r = await fetch(`/data/steder/${noekkel}.json`);
+        skuffer.set(noekkel, r.ok ? await r.json() : []);
       }
-      return skuffer.get(bokstav)!;
+      return skuffer.get(noekkel)!;
     }
 
     async function sok(frag: string) {
       const f = norm(frag.trim());
       if (f.length < 2) return tegnForslag([]);
-      const b = /^[a-z]/.test(f) ? f[0] : '0';
-      const rader = await hentSkuff(b);
+      const rader = await hentSkuff(skuffFor(f));
       // Feltet kan ha endret seg mens skuffen lastet.
       if (norm(stedFelt.value.trim()) !== f) return;
 
-      const passer = rader.filter((r) => norm(r[0]).startsWith(f));
-      // Rangeringen i filen er global folkemengde. På den norske utgaven skal
-      // Kristiansand komme før Krishnanagar, og på den svenske Kristianstad,
-      // så hjemlandets steder løftes her — i søket, ikke i dataene, så samme
-      // datasett kan betjene alle fem språkene. Engelsk har ingen hjemmebane
-      // og får ingen; der rår folketallet alene.
-      if (HJEMLAND) {
-        passer.sort((a, b2) => (a[1] === HJEMLAND ? 0 : 1) - (b2[1] === HJEMLAND ? 0 : 1));
-      }
+      // GeoNames kaller München «Munich» og Göteborg «Gothenburg». Stedet
+      // vises med navnet sitt paa landets eget spraak, og det engelske
+      // ligger i aliaskolonnen — saa begge veier gir treff.
+      //
+      // Plassen i skuffen tas vare på: filen ligger i rangert rekkefølge,
+      // så indeksen er et mål på hvor stort stedet er. Det er det eneste
+      // målet vi har — folketallet selv ligger ikke i datasettet, og skal
+      // ikke dit, for det ville doblet det på et tastetrykk.
+      const passer: { r: Rad; plass: number }[] = [];
+      rader.forEach((r, i) => {
+        if (norm(r[0]).startsWith(f)
+            || (r[6] && r[6].split('|').some((a) => norm(a).startsWith(f))))
+          passer.push({ r, plass: i + 1 });
+      });
 
-      treff = passer.slice(0, 6).map((r) => ({
+      // På den norske utgaven skal Kristiansand komme før Krishnanagar, og
+      // på den svenske Kristianstad, så hjemlandets steder løftes her — i
+      // søket, ikke i dataene, så samme datasett kan betjene alle fem
+      // språkene. Engelsk har ingen hjemmebane og løfter ingenting; der
+      // avgjør størrelsen alene.
+      //
+      // Regelen: å ligge i leserens eget land er verdt to tierpotenser
+      // folketall. Kristiansand på 65 000 slår Krishnanagar på 150 000,
+      // siden klasse 4 pluss to blir 6 mot 5. Men Berlin på 3,4 millioner
+      // slår grenda Berle i Vestland, og Århus i Danmark slår de to
+      // folketomme grendene i Norge som også heter Århus — løftet er en
+      // tommel på vekten, ikke en overstyring.
+      //
+      // Plassen i skuffen skiller innenfor samme klasse. Den kan ikke gjøre
+      // jobben alene: skuffen «ar» er bare 1121 rader lang, så Århus lå på
+      // plass 11 og grendene på 396 og 411. Avstanden i rang sier ingenting
+      // om avstanden i folketall, og det er folketallet dette handler om.
+      const vekt = (x: { r: Rad }) => x.r[7] + (HJEMLAND.has(x.r[1]) ? 2 : 0);
+      passer.sort((a, b2) => vekt(b2) - vekt(a) || a.plass - b2.plass);
+
+      treff = passer.slice(0, 6).map(({ r }) => ({
         navn: r[0],
         region: r[2] >= 0 ? felles!.regioner[r[2]] : '',
         land: land.of(r[1]) ?? r[1],
