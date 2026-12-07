@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import BigThree from '../../components/BigThree.astro';
 import TegnGlyfer from '../../components/TegnGlyfer.astro';
+import BildeKreditt from '../../components/BildeKreditt.astro';
 import { alternatesFor } from '../../lib/statiske-alternates';
 import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
 ---
@@ -16,15 +17,27 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
   <TegnGlyfer />
 
   <div class="kalk-side">
-    <header class="kalk-topp">
-      <span class="static-label">Kalkulator</span>
-      <h1 class="static-title">Sol, måne og ascendant</h1>
-      <p class="kalk-ingress">
-        De tre plasseringene folk kaller Big 3. Soltegnet er det de fleste kjenner,
-        men det er bare det ene av tre. Fyll inn fødselsdato, klokkeslett og fødested,
-        så regnes de ut fra planetenes faktiske posisjoner akkurat da — ikke fra en
-        tabell over datoer.
-      </p>
+    <header class="kalk-hero">
+      <img
+        class="kalk-hero-bilde"
+        src="/bilder/kalkulator/stjernehimmel.jpg"
+        alt="Stjernehimmel med Orion over silhuetten av noen greiner"
+        width="1880" height="700" loading="eager" fetchpriority="high"
+      />
+      <div class="kalk-hero-slor" aria-hidden="true"></div>
+      <div class="kalk-hero-tekst">
+        <span class="kalk-merkelapp">Kalkulator</span>
+        <h1>Sol, måne og ascendant</h1>
+        <p>
+          De tre plasseringene folk kaller Big 3. Soltegnet er det de fleste kjenner,
+          men det er bare det ene av tre. Fyll inn fødselsdato, klokkeslett og fødested,
+          så regnes de ut fra planetenes faktiske posisjoner akkurat da — ikke fra en
+          tabell over datoer.
+        </p>
+      </div>
+      <div class="kalk-hero-kreditt">
+        <BildeKreditt filnavn="kalkulator/stjernehimmel.jpg" />
+      </div>
     </header>
 
     <BigThree />
@@ -101,14 +114,83 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
 
 <style>
   .kalk-side { max-width: 900px; margin: 0 auto; }
-  .kalk-topp { text-align: center; margin-bottom: 36px; }
-  .kalk-ingress {
-    max-width: 620px;
-    margin: 14px auto 0;
-    font-size: 17px;
-    line-height: 1.65;
-    color: var(--color-text-muted);
+
+  /* Et avrundet band i stedet for en kant-til-kant-hero: resten av siden er
+     bygget av kort, og en hero som brøt ut av spalten ville sett ut som en
+     feil, ikke som et valg. */
+  .kalk-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 32px;
+    background: var(--color-bg-dark);
   }
+  .kalk-hero-bilde {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .kalk-hero-slor {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(15, 19, 40, 0.93) 0%,
+      rgba(15, 19, 40, 0.72) 45%,
+      rgba(15, 19, 40, 0.42) 100%
+    );
+  }
+  .kalk-hero-tekst {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    /* Bunnmargen holder av plass til fotokreditten, som ligger absolutt
+       plassert nede til høyre. På smal skjerm fyller ingressen hele bredden
+       og la seg ellers rett oppå den. */
+    padding: 56px 24px 46px;
+  }
+  @media (min-width: 720px) {
+    .kalk-hero-tekst { padding: 84px 44px 44px; }
+  }
+  .kalk-merkelapp {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    /* Ikke --color-primary-light: den er en 9 % bakgrunnstone, ikke en
+       tekstfarge, og merkelappen ble usynlig mot det mørke bildet. */
+    color: var(--color-gold);
+  }
+  .kalk-hero-tekst h1 {
+    margin: 8px 0 0;
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--color-bg-cream);
+  }
+  @media (min-width: 720px) {
+    .kalk-hero-tekst h1 { font-size: 46px; }
+  }
+  .kalk-hero-tekst p {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.65;
+    color: rgba(242, 237, 230, 0.82);
+  }
+  .kalk-hero-kreditt {
+    position: absolute;
+    right: 14px;
+    bottom: 8px;
+    z-index: 3;
+    opacity: 0.55;
+  }
+  .kalk-hero-kreditt :global(a) { color: rgba(242, 237, 230, 0.9); }
+  .kalk-hero-kreditt :global(p) { color: rgba(242, 237, 230, 0.75); }
 
   .kalk-tekst { margin: 56px auto 0; max-width: 680px; }
 

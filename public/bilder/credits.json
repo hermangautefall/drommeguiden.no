@@ -1284,5 +1284,11 @@
   "symboler/falle.jpg": {
     "fotograf": "eberhard grossgasteiger",
     "bilde_url": "https://www.pexels.com/photo/down-angle-photography-of-red-clouds-and-blue-sky-844297/"
+  },
+  "kalkulator/stjernehimmel.jpg": {
+    "fotograf": "Ivan Mudruk",
+    "fotograf_url": "https://www.pexels.com/@imudruk/",
+    "bilde_url": "https://www.pexels.com/photo/starry-sky-during-night-time-11565997/",
+    "pexels_id": 11565997
   }
 }
