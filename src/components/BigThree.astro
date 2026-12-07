@@ -8,27 +8,185 @@
  * bunter inn i sidens eget skript.
  */
 
-const MAANEDER = ['januar', 'februar', 'mars', 'april', 'mai', 'juni',
-                  'juli', 'august', 'september', 'oktober', 'november', 'desember'];
+import { defaultLang, type Lang } from '../i18n/config';
+import { tegnNavn, ELEMENT_NAVN } from '../lib/astrologi/tekst';
+
+interface Props {
+  lang?: Lang;
+}
+const { lang = defaultLang } = Astro.props;
+
+/**
+ * Språket komponenten snakker.
+ *
+ * Skriptet er ett og det samme for alle fem; tekstene sendes inn gjennom
+ * et data-attributt, slik Drømmejournalen gjør det. Alternativet var fem
+ * kopier av en fil på fem hundre linjer.
+ */
+const T = {
+  nb: {
+    naar: 'Når ble du født?', dag: 'Dag', maaned: 'Måned', aar: 'År',
+    klokkeslett: 'Klokkeslett', ukjentTid: 'Jeg vet ikke klokkeslettet',
+    fodested: 'Fødested', stedPlaceholder: 'Begynn å skrive, f.eks. Hønefoss',
+    tomSted: 'Tøm fødested', forslag: 'Forslag til fødested',
+    stedHjelp: 'Trengs for månetegn og ascendant.', tidssone: 'Tidssone',
+    knapp: 'Finn mine tegn',
+    datoMal: '{dag}. {maaned} {aar}',
+    feilDato: 'Fyll inn hele fødselsdatoen.',
+    feilFinnesIkke: '{dato} finnes ikke.',
+    feilSted: 'Velg et fødested fra listen, så vi får riktig tidssone.',
+    soltegn: 'Soltegn', manetegn: 'Månetegn', ascendant: 'Ascendant',
+    tilKl: 'til kl. {kl}',
+    trengerTid: 'Trenger klokkeslett',
+    trengerTidUnder: 'Ascendanten flytter seg ett tegn hver andre time',
+    hjulAlt: 'Horoskophjul med Solen i {sol}, Månen i {mane} og ascendant i {asc}.',
+    hjulAltUtenAsc: 'Horoskophjul med Solen i {sol} og Månen i {mane}.',
+    hjulTekst: 'Ascendanten ligger mot venstre, slik horoskop alltid tegnes: horisonten vannrett, øst til venstre. Tegnene løper mot klokka.',
+    hjulTekstUtenAsc: 'Uten klokkeslett vet vi ikke hvor horisonten gikk, så hjulet er ikke dreid. Væren starter til venstre.',
+    maneSkifte: 'Månen gikk fra {fra} til {til} kl. {kl} den dagen. Uten klokkeslett vet vi ikke hvilken side av skiftet du er født på.',
+    maneStille: 'Månen sto i {tegn} hele døgnet, så klokkeslettet endrer ikke månetegnet ditt.',
+    fot: 'Regnet ut for {sted} ({sone}, UTC{offset} den dagen). Fordeling: {fordeling}.',
+  },
+  sv: {
+    naar: 'När föddes du?', dag: 'Dag', maaned: 'Månad', aar: 'År',
+    klokkeslett: 'Klockslag', ukjentTid: 'Jag vet inte klockslaget',
+    fodested: 'Födelseort', stedPlaceholder: 'Börja skriva, t.ex. Jönköping',
+    tomSted: 'Rensa födelseort', forslag: 'Förslag på födelseort',
+    stedHjelp: 'Behövs för måntecken och ascendent.', tidssone: 'Tidszon',
+    knapp: 'Hitta mina tecken',
+    datoMal: '{dag} {maaned} {aar}',
+    feilDato: 'Fyll i hela födelsedatumet.',
+    feilFinnesIkke: '{dato} finns inte.',
+    feilSted: 'Välj en födelseort i listan, så får vi rätt tidszon.',
+    soltegn: 'Soltecken', manetegn: 'Måntecken', ascendant: 'Ascendent',
+    tilKl: 'till kl. {kl}',
+    trengerTid: 'Behöver klockslag',
+    trengerTidUnder: 'Ascendenten flyttar sig ett tecken varannan timme',
+    hjulAlt: 'Horoskophjul med Solen i {sol}, Månen i {mane} och ascendent i {asc}.',
+    hjulAltUtenAsc: 'Horoskophjul med Solen i {sol} och Månen i {mane}.',
+    hjulTekst: 'Ascendenten ligger åt vänster, så som horoskop alltid ritas: horisonten vågrät, öster till vänster. Tecknen löper motsols.',
+    hjulTekstUtenAsc: 'Utan klockslag vet vi inte var horisonten gick, så hjulet är inte vridet. Väduren börjar till vänster.',
+    maneSkifte: 'Månen gick från {fra} till {til} kl. {kl} den dagen. Utan klockslag vet vi inte vilken sida av bytet du är född på.',
+    maneStille: 'Månen stod i {tegn} hela dygnet, så klockslaget ändrar inte ditt måntecken.',
+    fot: 'Uträknat för {sted} ({sone}, UTC{offset} den dagen). Fördelning: {fordeling}.',
+  },
+  da: {
+    naar: 'Hvornår blev du født?', dag: 'Dag', maaned: 'Måned', aar: 'År',
+    klokkeslett: 'Klokkeslæt', ukjentTid: 'Jeg kender ikke klokkeslættet',
+    fodested: 'Fødested', stedPlaceholder: 'Begynd at skrive, f.eks. Hillerød',
+    tomSted: 'Ryd fødested', forslag: 'Forslag til fødested',
+    stedHjelp: 'Bruges til månetegn og ascendant.', tidssone: 'Tidszone',
+    knapp: 'Find mine tegn',
+    datoMal: '{dag}. {maaned} {aar}',
+    feilDato: 'Udfyld hele fødselsdatoen.',
+    feilFinnesIkke: '{dato} findes ikke.',
+    feilSted: 'Vælg et fødested fra listen, så vi får den rigtige tidszone.',
+    soltegn: 'Soltegn', manetegn: 'Månetegn', ascendant: 'Ascendant',
+    tilKl: 'til kl. {kl}',
+    trengerTid: 'Kræver klokkeslæt',
+    trengerTidUnder: 'Ascendanten flytter sig ét tegn hver anden time',
+    hjulAlt: 'Horoskophjul med Solen i {sol}, Månen i {mane} og ascendant i {asc}.',
+    hjulAltUtenAsc: 'Horoskophjul med Solen i {sol} og Månen i {mane}.',
+    hjulTekst: 'Ascendanten ligger mod venstre, sådan som horoskoper altid tegnes: horisonten vandret, øst til venstre. Tegnene løber mod uret.',
+    hjulTekstUtenAsc: 'Uden klokkeslæt ved vi ikke, hvor horisonten gik, så hjulet er ikke drejet. Vædderen starter til venstre.',
+    maneSkifte: 'Månen gik fra {fra} til {til} kl. {kl} den dag. Uden klokkeslæt ved vi ikke, hvilken side af skiftet du er født på.',
+    maneStille: 'Månen stod i {tegn} hele døgnet, så klokkeslættet ændrer ikke dit månetegn.',
+    fot: 'Beregnet for {sted} ({sone}, UTC{offset} den dag). Fordeling: {fordeling}.',
+  },
+  de: {
+    naar: 'Wann wurdest du geboren?', dag: 'Tag', maaned: 'Monat', aar: 'Jahr',
+    klokkeslett: 'Uhrzeit', ukjentTid: 'Ich kenne die Uhrzeit nicht',
+    fodested: 'Geburtsort', stedPlaceholder: 'Tippe los, z. B. Regensburg',
+    tomSted: 'Geburtsort löschen', forslag: 'Vorschläge für den Geburtsort',
+    stedHjelp: 'Wird für Mondzeichen und Aszendent gebraucht.', tidssone: 'Zeitzone',
+    knapp: 'Meine Zeichen finden',
+    datoMal: '{dag}. {maaned} {aar}',
+    feilDato: 'Bitte das vollständige Geburtsdatum eintragen.',
+    feilFinnesIkke: 'Den {dato} gibt es nicht.',
+    feilSted: 'Wähle einen Geburtsort aus der Liste, damit die Zeitzone stimmt.',
+    soltegn: 'Sonnenzeichen', manetegn: 'Mondzeichen', ascendant: 'Aszendent',
+    tilKl: 'bis {kl} Uhr',
+    trengerTid: 'Braucht eine Uhrzeit',
+    trengerTidUnder: 'Der Aszendent wechselt alle zwei Stunden das Zeichen',
+    hjulAlt: 'Horoskoprad mit der Sonne in {sol}, dem Mond in {mane} und dem Aszendenten in {asc}.',
+    hjulAltUtenAsc: 'Horoskoprad mit der Sonne in {sol} und dem Mond in {mane}.',
+    hjulTekst: 'Der Aszendent steht links, so wie Horoskope immer gezeichnet werden: der Horizont waagerecht, Osten links. Die Zeichen laufen gegen den Uhrzeigersinn.',
+    hjulTekstUtenAsc: 'Ohne Uhrzeit wissen wir nicht, wo der Horizont verlief, also ist das Rad nicht gedreht. Widder beginnt links.',
+    maneSkifte: 'Der Mond wechselte an diesem Tag um {kl} Uhr von {fra} nach {til}. Ohne Uhrzeit wissen wir nicht, auf welcher Seite des Wechsels du geboren bist.',
+    maneStille: 'Der Mond stand den ganzen Tag in {tegn}, die Uhrzeit ändert dein Mondzeichen also nicht.',
+    fot: 'Berechnet für {sted} ({sone}, an diesem Tag UTC{offset}). Verteilung: {fordeling}.',
+  },
+  en: {
+    naar: 'When were you born?', dag: 'Day', maaned: 'Month', aar: 'Year',
+    klokkeslett: 'Time of birth', ukjentTid: "I don't know the time",
+    fodested: 'Place of birth', stedPlaceholder: 'Start typing, e.g. Nottingham',
+    tomSted: 'Clear place of birth', forslag: 'Place of birth suggestions',
+    stedHjelp: 'Needed for your moon sign and rising sign.', tidssone: 'Time zone',
+    knapp: 'Find my signs',
+    datoMal: '{dag} {maaned} {aar}',
+    feilDato: 'Please fill in the whole date of birth.',
+    feilFinnesIkke: '{dato} does not exist.',
+    feilSted: 'Pick a place from the list, so we get the right time zone.',
+    soltegn: 'Sun sign', manetegn: 'Moon sign', ascendant: 'Rising sign',
+    tilKl: 'until {kl}',
+    trengerTid: 'Needs a time',
+    trengerTidUnder: 'The rising sign changes every two hours',
+    hjulAlt: 'Chart wheel with the Sun in {sol}, the Moon in {mane} and {asc} rising.',
+    hjulAltUtenAsc: 'Chart wheel with the Sun in {sol} and the Moon in {mane}.',
+    hjulTekst: 'The rising sign sits on the left, the way charts are always drawn: the horizon level, east to the left. The signs run anticlockwise.',
+    hjulTekstUtenAsc: 'Without a time we cannot know where the horizon lay, so the wheel is not rotated. Aries starts on the left.',
+    maneSkifte: 'The Moon moved from {fra} into {til} at {kl} that day. Without a time we cannot tell which side of the change you were born on.',
+    maneStille: 'The Moon stayed in {tegn} all day, so the time does not change your moon sign.',
+    fot: 'Worked out for {sted} ({sone}, UTC{offset} that day). Balance: {fordeling}.',
+  },
+} as const;
+
+const t = T[lang];
+
+/**
+ * Landet hvis steder løftes øverst i søket.
+ *
+ * «Kri» skal gi Kristiansand før Krishnanagar på den norske utgaven og
+ * Kristianstad først på den svenske. Engelsk har ingen opplagt hjemmebane,
+ * og får ingen — der rår folketallet alene.
+ */
+const HJEMLAND: Record<Lang, string> = { nb: 'NO', sv: 'SE', da: 'DK', de: 'DE', en: '' };
+
+// Månedsnavnene kommer fra Intl, ikke fra fem håndskrevne lister.
+const MAANED_LOCALE: Record<Lang, string> = {
+  nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB',
+};
+const maanedNavn = new Intl.DateTimeFormat(MAANED_LOCALE[lang], { month: 'long' });
+const MAANEDER = Array.from({ length: 12 }, (_, i) =>
+  maanedNavn.format(new Date(Date.UTC(2001, i, 1))));
+
 const naa = new Date().getFullYear();
 ---
 
-<div class="bt" data-bt>
+<div
+  class="bt"
+  data-bt
+  data-tekst={JSON.stringify(t)}
+  data-tegn={JSON.stringify(tegnNavn(lang))}
+  data-elementer={JSON.stringify(ELEMENT_NAVN[lang])}
+  data-locale={MAANED_LOCALE[lang]}
+  data-hjemland={HJEMLAND[lang]}
+>
   <form class="bt-skjema" data-bt-skjema novalidate>
     <div class="bt-rad">
       <div class="bt-felt bt-felt--dato">
-        <span class="bt-etikett" id="bt-dato-etikett">Når ble du født?</span>
+        <span class="bt-etikett" id="bt-dato-etikett">{t.naar}</span>
         <div class="bt-dato" role="group" aria-labelledby="bt-dato-etikett">
-          <select name="dag" aria-label="Dag" required>
-            <option value="">Dag</option>
+          <select name="dag" aria-label={t.dag} required>
+            <option value="">{t.dag}</option>
             {Array.from({ length: 31 }, (_, i) => <option value={i + 1}>{i + 1}</option>)}
           </select>
-          <select name="maaned" aria-label="Måned" required>
-            <option value="">Måned</option>
+          <select name="maaned" aria-label={t.maaned} required>
+            <option value="">{t.maaned}</option>
             {MAANEDER.map((m, i) => <option value={i + 1}>{m}</option>)}
           </select>
-          <select name="aar" aria-label="År" required>
-            <option value="">År</option>
+          <select name="aar" aria-label={t.aar} required>
+            <option value="">{t.aar}</option>
             {Array.from({ length: naa - 1900 + 1 }, (_, i) => naa - i).map((y) => <option value={y}>{y}</option>)}
           </select>
         </div>
@@ -37,32 +195,32 @@ const naa = new Date().getFullYear();
 
     <div class="bt-rad">
       <div class="bt-felt">
-        <label class="bt-etikett" for="bt-tid">Klokkeslett</label>
+        <label class="bt-etikett" for="bt-tid">{t.klokkeslett}</label>
         <input type="time" id="bt-tid" name="tid" class="bt-input" />
         <label class="bt-sjekk">
           <input type="checkbox" name="ukjentTid" data-bt-ukjent />
-          <span>Jeg vet ikke klokkeslettet</span>
+          <span>{t.ukjentTid}</span>
         </label>
       </div>
 
       <div class="bt-felt bt-felt--sted">
-        <label class="bt-etikett" for="bt-sted">Fødested</label>
+        <label class="bt-etikett" for="bt-sted">{t.fodested}</label>
         <div class="bt-sok">
           <input
             type="text" id="bt-sted" class="bt-input" autocomplete="off"
-            placeholder="Begynn å skrive, f.eks. Hønefoss"
+            placeholder={t.stedPlaceholder}
             role="combobox" aria-expanded="false" aria-autocomplete="list"
             aria-controls="bt-forslag" aria-describedby="bt-sted-hjelp"
             data-bt-sted required
           />
-          <button type="button" class="bt-tom" data-bt-tom hidden aria-label="Tøm fødested">×</button>
-          <ul class="bt-forslag" id="bt-forslag" role="listbox" aria-label="Forslag til fødested" hidden data-bt-forslag></ul>
+          <button type="button" class="bt-tom" data-bt-tom hidden aria-label={t.tomSted}>×</button>
+          <ul class="bt-forslag" id="bt-forslag" role="listbox" aria-label={t.forslag} hidden data-bt-forslag></ul>
         </div>
-        <p class="bt-hjelp" id="bt-sted-hjelp" data-bt-valgt>Trengs for månetegn og ascendant.</p>
+        <p class="bt-hjelp" id="bt-sted-hjelp" data-bt-valgt>{t.stedHjelp}</p>
       </div>
     </div>
 
-    <button type="submit" class="bt-knapp">Finn mine tegn</button>
+    <button type="submit" class="bt-knapp">{t.knapp}</button>
     <p class="bt-feil" data-bt-feil role="alert" hidden></p>
   </form>
 
@@ -71,7 +229,7 @@ const naa = new Date().getFullYear();
 
 <script>
   import { beregnHoroskop, elementfordeling } from '../lib/astrologi/motor';
-  import { TEGN, formaterGrad, ELEMENT_NAVN } from '../lib/astrologi/tegn';
+  import { TEGN, formaterGrad } from '../lib/astrologi/tegn';
 
   type Rad = [string, string, number, number, number, number];
   interface Valgt { navn: string; region: string; land: string; lat: number; lng: number; tz: string }
@@ -90,12 +248,24 @@ const naa = new Date().getFullYear();
     const feilEl = rot.querySelector<HTMLElement>('[data-bt-feil]')!;
     const svarEl = rot.querySelector<HTMLElement>('[data-bt-svar]')!;
 
+    // Tekstene og tegnnavnene kommer fra sidens data-attributter, ikke fra
+    // skriptet — da holder det med ett skript for alle fem spraakene.
+    const T = JSON.parse(rot.dataset.tekst!) as Record<string, string>;
+    const NAVN = JSON.parse(rot.dataset.tegn!) as Record<string, string>;
+    const ELEMENTER = JSON.parse(rot.dataset.elementer!) as Record<string, string>;
+    const LOCALE = rot.dataset.locale || 'nb-NO';
+    const HJEMLAND = rot.dataset.hjemland || '';
+    const navnFor = (id: string) => NAVN[id] ?? id;
+    /** «Maanen gikk fra {fra} til {til}» med verdiene satt inn. */
+    const sett = (mal: string, verdier: Record<string, string>) =>
+      mal.replace(/\{(\w+)\}/g, (_, k) => verdier[k] ?? '');
+
     let valgt: Valgt | null = null;
     let treff: Valgt[] = [];
     let markert = -1;
     let felles: { soner: string[]; regioner: string[] } | null = null;
     const skuffer = new Map<string, Rad[]>();
-    const land = new Intl.DisplayNames(['nb'], { type: 'region' });
+    const land = new Intl.DisplayNames([LOCALE], { type: 'region' });
 
     // «Tromsø» og «tromso» skal gi samme treff.
     const norm = (s: string) =>
@@ -123,9 +293,13 @@ const naa = new Date().getFullYear();
 
       const passer = rader.filter((r) => norm(r[0]).startsWith(f));
       // Rangeringen i filen er global folkemengde. På den norske utgaven skal
-      // Kristiansand komme før Krishnanagar, så norske steder løftes her —
-      // i søket, ikke i dataene, så samme datasett kan betjene alle språkene.
-      passer.sort((a, b2) => (a[1] === 'NO' ? 0 : 1) - (b2[1] === 'NO' ? 0 : 1));
+      // Kristiansand komme før Krishnanagar, og på den svenske Kristianstad,
+      // så hjemlandets steder løftes her — i søket, ikke i dataene, så samme
+      // datasett kan betjene alle fem språkene. Engelsk har ingen hjemmebane
+      // og får ingen; der rår folketallet alene.
+      if (HJEMLAND) {
+        passer.sort((a, b2) => (a[1] === HJEMLAND ? 0 : 1) - (b2[1] === HJEMLAND ? 0 : 1));
+      }
 
       treff = passer.slice(0, 6).map((r) => ({
         navn: r[0],
@@ -182,14 +356,14 @@ const naa = new Date().getFullYear();
       valgt = treff[i];
       const r = valgt.region && valgt.region !== valgt.navn ? valgt.region : '';
       stedFelt.value = [valgt.navn, r, valgt.land].filter(Boolean).join(', ');
-      hjelp.textContent = `Tidssone: ${valgt.tz}`;
+      hjelp.textContent = `${T.tidssone}: ${valgt.tz}`;
       tomKnapp.hidden = false;
       tegnForslag([]);
     }
 
     function nullstillSted() {
       valgt = null;
-      hjelp.textContent = 'Trengs for månetegn og ascendant.';
+      hjelp.textContent = T.stedHjelp;
       tomKnapp.hidden = stedFelt.value === '';
     }
 
@@ -224,13 +398,15 @@ const naa = new Date().getFullYear();
       const d = new FormData(skjema);
       const dag = Number(d.get('dag')), maaned = Number(d.get('maaned')), aar = Number(d.get('aar'));
 
-      if (!dag || !maaned || !aar) return vis_feil('Fyll inn hele fødselsdatoen.');
+      if (!dag || !maaned || !aar) return vis_feil(T.feilDato);
       // 31. februar finnes ikke, og nedtrekkslistene tillater den.
       const prove = new Date(aar, maaned - 1, dag);
       if (prove.getDate() !== dag || prove.getMonth() !== maaned - 1) {
-        return vis_feil(`${dag}. ${skjema.querySelector<HTMLSelectElement>('[name=maaned]')!.selectedOptions[0].text} ${aar} finnes ikke.`);
+        const maanedOrd = skjema.querySelector<HTMLSelectElement>('[name=maaned]')!.selectedOptions[0].text;
+        const dato = sett(T.datoMal, { dag: String(dag), maaned: maanedOrd, aar: String(aar) });
+        return vis_feil(sett(T.feilFinnesIkke, { dato }));
       }
-      if (!valgt) return vis_feil('Velg et fødested fra listen, så vi får riktig tidssone.');
+      if (!valgt) return vis_feil(T.feilSted);
 
       const tid = String(d.get('tid') ?? '');
       const harTid = !ukjentTid.checked && /^\d{2}:\d{2}$/.test(tid);
@@ -239,7 +415,7 @@ const naa = new Date().getFullYear();
         aar, maaned, dag,
         time: harTid ? Number(tid.slice(0, 2)) : undefined,
         minutt: harTid ? Number(tid.slice(3, 5)) : undefined,
-        breddegrad: valgt.lat, lengdegrad: valgt.lng, tidssone: valgt.tz,
+        breddegrad: valgt.lat, lengdegrad: valgt.lng, tidssone: valgt.tz, locale: LOCALE,
       });
       tegnSvar(h, valgt, harTid);
     });
@@ -315,8 +491,8 @@ const naa = new Date().getFullYear();
       });
       const tittel = svgEl('title', { id: 'bt-hjul-tittel' });
       tittel.textContent = h.ascendant
-        ? `Horoskophjul med Solen i ${h.sol.tegn.navn}, Månen i ${h.maane.tegn.navn} og ascendant i ${h.ascendant.tegn.navn}.`
-        : `Horoskophjul med Solen i ${h.sol.tegn.navn} og Månen i ${h.maane.tegn.navn}.`;
+        ? sett(T.hjulAlt, { sol: navnFor(h.sol.tegn.id), mane: navnFor(h.maane.tegn.id), asc: navnFor(h.ascendant.tegn.id) })
+        : sett(T.hjulAltUtenAsc, { sol: navnFor(h.sol.tegn.id), mane: navnFor(h.maane.tegn.id) });
       svg.appendChild(tittel);
 
       // Feltene bak de tegnene som faktisk er i bruk. Kileformen gjør det
@@ -370,6 +546,8 @@ const naa = new Date().getFullYear();
         const merke = svgEl('text', {
           class: 'bt-hjul-ac', x: C - R_KROPP - 26, y: C - 8,
         });
+        // «AC» er den internasjonale forkortelsen for ascendanten og står
+        // uoversatt i horoskoper på alle fem språk.
         merke.textContent = 'AC';
         svg.appendChild(merke);
       }
@@ -406,20 +584,19 @@ const naa = new Date().getFullYear();
 
       const topp = document.createElement('div');
       topp.className = 'bt-kort-rad';
-      topp.appendChild(kort('Soltegn', h.sol.tegn.id, h.sol.tegn.navn,
+      topp.appendChild(kort(T.soltegn, h.sol.tegn.id, navnFor(h.sol.tegn.id),
         formaterGrad(h.sol.lengdegrad)));
 
       const mUnder = h.maane.skifteTil
-        ? `til kl. ${h.maane.skifteKl}`
+        ? sett(T.tilKl, { kl: h.maane.skifteKl! })
         : formaterGrad(h.maane.lengdegrad);
-      topp.appendChild(kort('Månetegn', h.maane.tegn.id, h.maane.tegn.navn, mUnder));
+      topp.appendChild(kort(T.manetegn, h.maane.tegn.id, navnFor(h.maane.tegn.id), mUnder));
 
       if (h.ascendant) {
-        topp.appendChild(kort('Ascendant', h.ascendant.tegn.id, h.ascendant.tegn.navn,
+        topp.appendChild(kort(T.ascendant, h.ascendant.tegn.id, navnFor(h.ascendant.tegn.id),
           formaterGrad(h.ascendant.lengdegrad)));
       } else {
-        const k = kort('Ascendant', null, 'Trenger klokkeslett',
-          'Ascendanten flytter seg ett tegn hver andre time');
+        const k = kort(T.ascendant, null, T.trengerTid, T.trengerTidUnder);
         k.classList.add('bt-kort--tom');
         topp.appendChild(k);
       }
@@ -431,9 +608,7 @@ const naa = new Date().getFullYear();
       ramme.className = 'bt-hjul-ramme';
       ramme.appendChild(hjul(h));
       const tekst = document.createElement('figcaption');
-      tekst.textContent = h.ascendant
-        ? 'Ascendanten ligger mot venstre, slik horoskop alltid tegnes: horisonten vannrett, øst til venstre. Tegnene løper mot klokka.'
-        : 'Uten klokkeslett vet vi ikke hvor horisonten gikk, så hjulet er ikke dreid. Væren starter til venstre.';
+      tekst.textContent = h.ascendant ? T.hjulTekst : T.hjulTekstUtenAsc;
       ramme.appendChild(tekst);
       svarEl.appendChild(ramme);
 
@@ -442,25 +617,30 @@ const naa = new Date().getFullYear();
       if (h.maane.skifteTil) {
         const p = document.createElement('p');
         p.className = 'bt-merknad';
-        p.textContent = `Månen gikk fra ${h.maane.tegn.navn} til ${h.maane.skifteTil.navn} kl. ${h.maane.skifteKl} den dagen. `
-          + 'Uten klokkeslett vet vi ikke hvilken side av skiftet du er født på.';
+        p.textContent = sett(T.maneSkifte, {
+          fra: navnFor(h.maane.tegn.id),
+          til: navnFor(h.maane.skifteTil.id),
+          kl: h.maane.skifteKl!,
+        });
         svarEl.appendChild(p);
       } else if (!harTid) {
         const p = document.createElement('p');
         p.className = 'bt-merknad';
-        p.textContent = `Månen sto i ${h.maane.tegn.navn} hele døgnet, så klokkeslettet endrer ikke månetegnet ditt.`;
+        p.textContent = sett(T.maneStille, { tegn: navnFor(h.maane.tegn.id) });
         svarEl.appendChild(p);
       }
 
       const f = elementfordeling(h);
       const deler = Object.entries(f).filter(([, n]) => n > 0)
-        .map(([e, n]) => `${n} × ${ELEMENT_NAVN[e as keyof typeof ELEMENT_NAVN].toLowerCase()}`);
+        .map(([e, n]) => `${n} × ${(ELEMENTER[e] ?? e).toLowerCase()}`);
       const fot = document.createElement('p');
       fot.className = 'bt-fot';
       const off = h.offsetMinutter;
       const tegnOff = (off < 0 ? '−' : '+') + String(Math.floor(Math.abs(off) / 60)).padStart(2, '0')
         + ':' + String(Math.abs(off) % 60).padStart(2, '0');
-      fot.textContent = `Regnet ut for ${sted.navn} (${sted.tz}, UTC${tegnOff} den dagen). Fordeling: ${deler.join(', ')}.`;
+      fot.textContent = sett(T.fot, {
+        sted: sted.navn, sone: sted.tz, offset: tegnOff, fordeling: deler.join(', '),
+      });
       svarEl.appendChild(fot);
 
       svarEl.hidden = false;

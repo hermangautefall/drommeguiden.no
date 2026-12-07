@@ -24,6 +24,12 @@ export interface Fodselsdata {
   lengdegrad: number;
   /** IANA-sone, f.eks. 'Europe/Oslo'. Følger med bydataene. */
   tidssone: string;
+  /**
+   * Locale for klokkeslettet i månens tegnskifte. Alle fem språk på
+   * nettstedet skriver 22:10 likt, så dette endrer ingenting i dag — men
+   * motoren skal ikke anta norsk.
+   */
+  locale?: string;
 }
 
 export interface Plassering {
@@ -112,7 +118,7 @@ function ascendantLengdegrad(utc: Date, breddegrad: number, lengdegrad: number):
 
 /** Finner klokkeslettet Månen bytter tegn, hvis den gjør det det døgnet. */
 function maaneSkifte(
-  aar: number, maaned: number, dag: number, tidssone: string,
+  aar: number, maaned: number, dag: number, tidssone: string, locale: string,
 ): { tegn: Tegn; kl: string } | undefined {
   const start = tilUTC(aar, maaned, dag, 0, 0, tidssone).utc;
   const slutt = tilUTC(aar, maaned, dag, 23, 59, tidssone).utc;
@@ -127,7 +133,7 @@ function maaneSkifte(
     if (tegnForGrad(maaneLengdegrad(new Date(midt))).id === ved.id) lav = midt;
     else hoey = midt;
   }
-  const kl = new Intl.DateTimeFormat('nb-NO', {
+  const kl = new Intl.DateTimeFormat(locale, {
     timeZone: tidssone, hour: '2-digit', minute: '2-digit', hour12: false,
   }).format(new Date(hoey));
   return { tegn: til, kl };
@@ -149,7 +155,7 @@ export function beregnHoroskop(d: Fodselsdata): Horoskop {
 
   const maane: MaaneSvar = { tegn: tegnForGrad(maaneLon), lengdegrad: maaneLon };
   if (!harKlokkeslett) {
-    const skifte = maaneSkifte(d.aar, d.maaned, d.dag, d.tidssone);
+    const skifte = maaneSkifte(d.aar, d.maaned, d.dag, d.tidssone, d.locale ?? 'nb-NO');
     if (skifte) {
       maane.skifteTil = skifte.tegn;
       maane.skifteKl = skifte.kl;

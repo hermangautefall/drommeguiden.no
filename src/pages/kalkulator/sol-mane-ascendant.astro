@@ -4,7 +4,11 @@ import BigThree from '../../components/BigThree.astro';
 import TegnGlyfer from '../../components/TegnGlyfer.astro';
 import BildeKreditt from '../../components/BildeKreditt.astro';
 import { alternatesFor } from '../../lib/statiske-alternates';
-import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
+import { TEGN } from '../../lib/astrologi/tegn';
+import { TEGN_NAVN, PLANET_NAVN, ELEMENT_NAVN, KVALITET_NAVN, datoSpenn }
+  from '../../lib/astrologi/tekst';
+
+const lang = 'nb' as const;
 ---
 
 <Base
@@ -43,7 +47,7 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
       </div>
     </header>
 
-    <BigThree />
+    <BigThree lang={lang} />
 
     <section class="prose kalk-tekst">
       <h2>Hvorfor datotabeller bommer</h2>
@@ -90,12 +94,12 @@ import { TEGN, ELEMENT_NAVN, KVALITET_NAVN } from '../../lib/astrologi/tegn';
             <svg class="kalk-glyf" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
               <use href={`#tegn-${t.id}`} />
             </svg>
-            <h3>{t.navn}</h3>
-            <p class="kalk-datoer">{t.fra} – {t.til}</p>
+            <h3>{TEGN_NAVN[lang][t.id]}</h3>
+            <p class="kalk-datoer">{datoSpenn(lang, t)}</p>
             <p class="kalk-meta">
-              <span>{ELEMENT_NAVN[t.element]}</span>
-              <span>{KVALITET_NAVN[t.kvalitet]}</span>
-              <span>{t.hersker}</span>
+              <span>{ELEMENT_NAVN[lang][t.element]}</span>
+              <span>{KVALITET_NAVN[lang][t.kvalitet]}</span>
+              <span>{PLANET_NAVN[lang][t.hersker]}</span>
             </p>
           </article>
         ))}
