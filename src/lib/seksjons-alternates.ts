@@ -12,16 +12,22 @@ import { pathFor } from '../i18n/utils';
  * norsk, svensk eller engelsk side paa dem. Sidene fantes, men var usynlige
  * for Google utenom sitemap.
  *
- * Her slaas motparten opp paa `nb_slug` i stedet, slik symbolsidene gjoer.
- * Det er den eneste koblingen som faktisk finnes i alle filer, og et nytt
- * spraak kommer med av seg selv saa snart den foerste artikkelen er skrevet.
+ * Her slaas motparten opp paa `nb_slug` i stedet. Det er den eneste koblingen
+ * som faktisk finnes i alle filer, og et nytt spraak kommer med av seg selv
+ * saa snart den foerste artikkelen er skrevet.
+ *
+ * Symbolsidene hadde samme feil i en annen form: de fem sidefilene bygde hvert
+ * sitt sett for haand, og hver av dem kjente bare nb, en og sitt eget spraak.
+ * Den foerste tyske symbolsiden ble derfor ikke pekt paa fra noen av de andre.
+ * De bruker denne funksjonen naa de ogsaa.
  */
 const SAMLING: Record<Seksjon, Record<Lang, string>> = {
   sovn:   { nb: 'sovn',   sv: 'sovn-sv',   da: 'sovn-da',   de: 'sovn-de',   en: 'sovn-en' },
   guider: { nb: 'guider', sv: 'guider-sv', da: 'guider-da', de: 'guider-de', en: 'guider-en' },
+  symboler: { nb: 'symboler', sv: 'symboler-sv', da: 'symboler-da', de: 'symboler-de', en: 'symboler-en' },
 };
 
-export type Seksjon = 'sovn' | 'guider';
+export type Seksjon = 'sovn' | 'guider' | 'symboler';
 
 export interface Alternate {
   lang: Lang;
