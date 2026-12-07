@@ -1,0 +1,253 @@
+---
+/**
+ * Hele kalkulatorsiden — hero, skjema, brødtekst og tegnoversikt.
+ *
+ * Fem sider som er like bortsett fra ordene ville blitt fem kopier av to
+ * hundre linjer CSS. Markupen står her én gang; teksten kommer fra
+ * side-tekst.ts, og hver språkside er fire linjer.
+ */
+import Base from '../layouts/Base.astro';
+import BigThree from './BigThree.astro';
+import TegnGlyfer from './TegnGlyfer.astro';
+import BildeKreditt from './BildeKreditt.astro';
+import { alternatesFor } from '../lib/statiske-alternates';
+import { TEGN } from '../lib/astrologi/tegn';
+import { TEGN_NAVN, PLANET_NAVN, ELEMENT_NAVN, KVALITET_NAVN, datoSpenn }
+  from '../lib/astrologi/tekst';
+import { SIDE_TEKST } from '../lib/astrologi/side-tekst';
+import type { Lang } from '../i18n/config';
+
+interface Props {
+  lang: Lang;
+  /** Full URL til denne språkversjonen. */
+  canonical: string;
+  /** Delingsbilde for språket. */
+  ogImage: string;
+}
+const { lang, canonical, ogImage } = Astro.props;
+const s = SIDE_TEKST[lang];
+
+// Kredittlinja har to lenker midt i en setning som ikke kan deles likt på
+// fem språk. Malen bærer {geonames} og {cc}, og de byttes ut her.
+const kreditt = s.kreditt
+  .replace('{geonames}', `<a href="https://www.geonames.org/" rel="noopener">${s.geonamesLenke}</a>`)
+  .replace('{cc}', `<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">${s.ccLenke}</a>`);
+---
+
+<Base
+  lang={lang}
+  tittel={s.tittel}
+  beskrivelse={s.beskrivelse}
+  canonicalUrl={canonical}
+  alternates={alternatesFor('bigThree')}
+  ogImage={ogImage}
+  ogImageWidth={1200}
+  ogImageHeight={630}
+>
+  <TegnGlyfer />
+
+  <div class="kalk-side">
+    <header class="kalk-hero">
+      <img
+        class="kalk-hero-bilde"
+        src="/bilder/kalkulator/stjernehimmel.jpg"
+        alt={s.bildeAlt}
+        width="1880" height="700" loading="eager" fetchpriority="high"
+      />
+      <div class="kalk-hero-slor" aria-hidden="true"></div>
+      <div class="kalk-hero-tekst">
+        <span class="kalk-merkelapp">{s.merkelapp}</span>
+        <h1>{s.overskrift}</h1>
+        <p>{s.ingress}</p>
+      </div>
+      <div class="kalk-hero-kreditt">
+        <BildeKreditt filnavn="kalkulator/stjernehimmel.jpg" />
+      </div>
+    </header>
+
+    <BigThree lang={lang} />
+
+    <section class="prose kalk-tekst">
+      <h2>{s.h2Datotabeller}</h2>
+      {s.datotabeller.map((a) => <p>{a}</p>)}
+
+      <h2>{s.h2Betyr}</h2>
+      <p set:html={s.betyr} />
+
+      <h2>{s.h2UtenTid}</h2>
+      {s.utenTid.map((a) => <p>{a}</p>)}
+    </section>
+
+    <section class="kalk-tegn">
+      <h2 class="kalk-h2">{s.h2Tegn}</h2>
+      <div class="kalk-rutenett">
+        {TEGN.map((t) => (
+          <article class="kalk-tegnkort">
+            <svg class="kalk-glyf" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <use href={`#tegn-${t.id}`} />
+            </svg>
+            <h3>{TEGN_NAVN[lang][t.id]}</h3>
+            <p class="kalk-datoer">{datoSpenn(lang, t)}</p>
+            <p class="kalk-meta">
+              <span>{ELEMENT_NAVN[lang][t.element]}</span>
+              <span>{KVALITET_NAVN[lang][t.kvalitet]}</span>
+              <span>{PLANET_NAVN[lang][t.hersker]}</span>
+            </p>
+          </article>
+        ))}
+      </div>
+      <p class="kalk-forbehold">{s.forbehold}</p>
+    </section>
+
+    <p class="kalk-kreditt" set:html={kreditt} />
+  </div>
+</Base>
+
+<style>
+  .kalk-side { max-width: 900px; margin: 0 auto; }
+
+  /* Et avrundet band i stedet for en kant-til-kant-hero: resten av siden er
+     bygget av kort, og en hero som brøt ut av spalten ville sett ut som en
+     feil, ikke som et valg. */
+  .kalk-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 32px;
+    background: var(--color-bg-dark);
+  }
+  .kalk-hero-bilde {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .kalk-hero-slor {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(15, 19, 40, 0.93) 0%,
+      rgba(15, 19, 40, 0.72) 45%,
+      rgba(15, 19, 40, 0.42) 100%
+    );
+  }
+  .kalk-hero-tekst {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    /* Bunnmargen holder av plass til fotokreditten, som ligger absolutt
+       plassert nede til høyre. På smal skjerm fyller ingressen hele bredden
+       og la seg ellers rett oppå den. */
+    padding: 56px 24px 46px;
+  }
+  @media (min-width: 720px) {
+    .kalk-hero-tekst { padding: 84px 44px 44px; }
+  }
+  .kalk-merkelapp {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    /* Ikke --color-primary-light: den er en 9 % bakgrunnstone, ikke en
+       tekstfarge, og merkelappen ble usynlig mot det mørke bildet. */
+    color: var(--color-gold);
+  }
+  .kalk-hero-tekst h1 {
+    margin: 8px 0 0;
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--color-bg-cream);
+  }
+  @media (min-width: 720px) {
+    .kalk-hero-tekst h1 { font-size: 46px; }
+  }
+  .kalk-hero-tekst p {
+    margin: 14px 0 0;
+    font-size: 16px;
+    line-height: 1.65;
+    color: rgba(242, 237, 230, 0.82);
+  }
+  .kalk-hero-kreditt {
+    position: absolute;
+    right: 14px;
+    bottom: 8px;
+    z-index: 3;
+    opacity: 0.55;
+  }
+  .kalk-hero-kreditt :global(a) { color: rgba(242, 237, 230, 0.9); }
+  .kalk-hero-kreditt :global(p) { color: rgba(242, 237, 230, 0.75); }
+
+  .kalk-tekst { margin: 56px auto 0; max-width: 680px; }
+
+  .kalk-tegn { margin-top: 64px; }
+  .kalk-h2 {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    color: var(--color-text-heading);
+    margin-bottom: 26px;
+  }
+
+  .kalk-rutenett {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (min-width: 560px) { .kalk-rutenett { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 860px) { .kalk-rutenett { grid-template-columns: repeat(4, 1fr); } }
+
+  .kalk-tegnkort {
+    padding: 18px 14px;
+    text-align: center;
+    background: var(--color-card);
+    border: 1px solid var(--color-primary-border);
+    border-radius: 12px;
+  }
+  .kalk-glyf {
+    display: block;
+    width: 34px;
+    height: 34px;
+    margin: 0 auto 2px;
+    color: var(--color-primary);
+  }
+  .kalk-tegnkort h3 {
+    font-family: var(--font-heading);
+    font-size: 19px;
+    font-weight: 400;
+    margin: 6px 0 2px;
+    border: none;
+    padding: 0;
+    color: var(--color-text-heading);
+  }
+  .kalk-datoer { margin: 0 0 8px; font-size: 12.5px; color: var(--color-text-muted); }
+  .kalk-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 8px;
+    margin: 0;
+    font-family: var(--font-nav);
+    font-size: 11px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+
+  .kalk-forbehold,
+  .kalk-kreditt {
+    margin: 18px auto 0;
+    max-width: 640px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+  }
+  .kalk-kreditt { margin-top: 56px; }
+</style>

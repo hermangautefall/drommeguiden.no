@@ -15,6 +15,16 @@
  */
 import { TEGN } from '../../lib/astrologi/tegn';
 import TegnGlyfer from '../../components/TegnGlyfer.astro';
+import { SIDE_TEKST } from '../../lib/astrologi/side-tekst';
+import { supportedLangs, languages, type Lang } from '../../i18n/config';
+
+export function getStaticPaths() {
+  return supportedLangs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const s = SIDE_TEKST[lang];
+const merke = languages[lang].brand;
 
 const C = 150, R_YTRE = 140, R_INDRE = 108, R_GLYF = 124;
 const pkt = (lon: number, r: number): [number, number] => {
@@ -23,7 +33,7 @@ const pkt = (lon: number, r: number): [number, number] => {
 };
 ---
 
-<html lang="nb">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,9 +50,9 @@ const pkt = (lon: number, r: number): [number, number] => {
       <div class="og-slor"></div>
 
       <div class="og-tekst">
-        <span class="og-merke">Drømmeguiden</span>
-        <h1>Sol, måne og ascendant</h1>
-        <p>Finn ditt Big 3 — regnet ut fra planetenes faktiske posisjoner, ikke fra en tabell over datoer.</p>
+        <span class="og-merke">{merke}</span>
+        <h1>{s.overskrift}</h1>
+        <p>{s.ogUnder}</p>
         <span class="og-url">drommeguiden.no</span>
       </div>
 
