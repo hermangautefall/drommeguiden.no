@@ -211,7 +211,13 @@ const crumbs = [
           </aside>
         )}
 
-        <AffiliateSlot annonse="yusleep" format="bottom" lang={lang} />
+        {/* Ikke paa sensitive artikler. Et soevntilskudd rett under en
+            notis om krisehjelp leser som om siden selger noe til en som
+            nettopp har mistet noen. Samme regel som remark-affiliate.mjs
+            allerede foelger for annonsen inne i broedteksten. */}
+        {!sensitivt && (
+          <AffiliateSlot annonse="yusleep" format="bottom" lang={lang} />
+        )}
 
         <TilDrommetydning slugs={relaterte_drommer || []} lang={lang} />
       </div>
