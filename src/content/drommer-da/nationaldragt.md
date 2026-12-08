@@ -62,7 +62,7 @@ Bunaden er ét af de få nationale symboler, der ikke er omstridt i Norge — de
 
 Jungs Persona — den sociale maske — handler om klædedragt i overført betydning: det, man viser frem, den rolle, man tager på sig. Nationaldragten er en af de mest eksplicitte former for Persona, der findes: den siger tydeligt, hvem du er, hvor du er fra, og hvad du repræsenterer.
 
-> 💡 **Læs også:** Bunaden hænger tæt sammen med 17. maj, som ikke har noget dansk sidestykke. Mere om den slags særnorske motiver i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Bunaden hænger tæt sammen med 17. maj, som ikke har noget dansk sidestykke. Mere om den slags særnorske motiver i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

@@ -80,7 +80,7 @@ Carl Jung beskrev det, han kaldte Skyggen — de aspekter af psyken, vi ikke ved
 
 Asbjørnsen og Moe samlede eventyrtroldene, men de hentede dem fra en levende mundtlig tradition, der strakte sig tilbage til norrøn tid. Jotnerne — de urgamle kæmper — er troldens forfædre: dem der eksisterede, før guderne skabte orden, dem der repræsenterer kaos og råkraft i dens reneste form.
 
-> 💡 **Læs også:** Trolden er folketroens navn på noget, psykologien senere gav andre ord. Mere om dette i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Trolden er folketroens navn på noget, psykologien senere gav andre ord. Mere om dette i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

@@ -60,7 +60,7 @@ I samisk sjamanisme er rensdyret et af de vigtigste kraftdyr — noaiden (sjaman
 
 For det norske storsamfund er rensdyret et symbol på noget ægte og ikke-kommercialiseret ved Norge — noget, der virkelig hører hjemme i skoven og på vidden, på en måde byerne og E6 ikke gør. At drømme om rensdyr er at drømme om noget af det mest oprindelige ved det norske.
 
-> 💡 **Læs også:** Renen indgår i en levende samisk sammenhæng. Den og de andre nordlige symboler er samlet i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Renen indgår i en levende samisk sammenhæng. Den og de andre nordlige symboler er samlet i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

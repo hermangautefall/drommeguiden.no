@@ -29,7 +29,7 @@ Melatonin er et hormon, der produceres af pinealkirtlen (koglekirtlen) i hjernen
 
 Melatonin fortæller kroppen, at det er nat — ikke at den skal sove. Det er en subtil, men vigtig forskel. Hormonet signalerer til kroppens biologiske ur, at det er tid til at forberede sig på søvn: kernetemperaturen sænkes, kortisolniveauet falder, og søvnigheden tiltager gradvist. Men det er ikke melatonin i sig selv, der skaber søvnen — det er den kaskade af biologiske processer, som melatonin sætter i gang.
 
-I Norge er melatonin tilgængeligt uden recept, men var længe receptpligtigt. Det afspejler en medicinskfaglig forsigtighed, som er værd at tage alvorligt: melatonin er sikkert, når det bruges rigtigt, men mange bruger det forkert.
+I Danmark behandles melatonin som lægemiddel og ikke som kosttilskud; Lægemiddelstyrelsen har begrundet det med, at der er tale om et hormon. Præparater som Circadin, Melatal og Slenyto udleveres mod recept. Melatonin, der sælges som kosttilskud i udlandet, bliver behandlet som medicin, når det kommer hertil, og Lægemiddelstyrelsen har ført konkrete melatoninprodukter op på listen over lægemidler, som er ulovlige at sælge i Danmark. Det afspejler en medicinskfaglig forsigtighed, som er værd at tage alvorligt: melatonin er sikkert, når det bruges rigtigt, men mange bruger det forkert.
 
 ## Hvad melatonin faktisk hjælper mod
 
@@ -83,7 +83,7 @@ Læs videre: Søvnfaser forklaret — Søvnproblemer og insomni — Søvnhygiejn
 
 ## Kilder
 
-- Norsk Legemiddelhåndbok — ["L5.1.5.1 Melatonin"](https://www.legemiddelhandboka.no/L5.1.5.1/Melatonin)
-- Helsebiblioteket (Pediatriveilederen) — ["15.11 Behandling av søvnsykdommer — medikamentelle tiltak"](https://www.helsebiblioteket.no/innhold/retningslinjer/pediatri/generell-veileder-i-pediatri/15.sovnsykdommer/15.11-behandling-av-sovnsykdommer-medikamentelle-tiltak)
-- Felleskatalogen — ["Melatonin Orion Pharma"](https://www.felleskatalogen.no/medisin/melatonin-orion-pharma-orion-722413)
+- Lægemiddelstyrelsen — ["Liste over lægemidler, som er ulovlige at sælge i Danmark"](https://laegemiddelstyrelsen.dk/da/godkendelse/laegemidler-eller-ej/liste-over-laegemidler,-som-er-ulovlige-at-saelge-i-danmark/)
+- Lægemiddelstyrelsen — ["Sådan må du indføre medicin til Danmark"](https://laegemiddelstyrelsen.dk/da/apoteker/medicin-indfoert-fra-udlandet/)
+- Medicin.dk — ["Circadin"](https://pro.medicin.dk/Medicin/Praeparater/4241) og ["Udleveringsbestemmelser"](https://pro.medicin.dk/Specielleemner/Emner/318103)
 - Journal of Pineal Research (Cruz‑Sanabria et al., 2024) — ["Optimizing the Time and Dose of Melatonin as a Sleep‑Promoting Drug: A Systematic Review of Randomized Controlled Trials and Dose–Response Meta‑Analysis"](https://onlinelibrary.wiley.com/doi/10.1111/jpi.12985)

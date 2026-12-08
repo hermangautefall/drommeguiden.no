@@ -69,7 +69,7 @@ Fjorden er for norsk selvforståelse det, Nilen er for Egypten, eller Themsen fo
 
 I norrøn tid var fjorden hjem og vej på én gang — der, hvor langskibene lå, hvor handelen foregik, hvor floderne mødte havet, hvor livet pulserede. Fjorden er ikke et fremmed element i den norske psyke; det er hverdagen gennem tusind år.
 
-> 💡 **Læs også:** Fjorden er måske det mest særnorske symbol af alle. Guiden om norske drømmesymboler tager de øvrige op.
+> 💡 **Læs også:** Fjorden er måske det mest særnorske symbol af alle. Guiden om nordiske drømmesymboler tager de øvrige op.
 
 ## Kilder og videre læsning
 

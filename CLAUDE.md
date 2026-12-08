@@ -9,7 +9,7 @@ noen endringer i prosjektet.
 
 **drommeguiden.no** er en norsk drømmtydningsside med mål om å bli den ledende
 ressursen for norske søk på drømmesymboler og drømmtolkning. Siden er bygget for
-organisk SEO-trafikk og monetiseres med display-annonser (Ezoic/Mediavine).
+organisk SEO-trafikk og monetiseres med Google AdSense.
 
 Siden har tre innholdstyper:
 1. **Symbolsider** — én side per drømmesymbol (mål: 2000–5000 sider)
@@ -172,13 +172,29 @@ Rediger `src/layouts/Symbol.astro` og `src/components/` — ikke enkeltfiler
 
 ---
 
-## Annonser (Ezoic)
+## Annonser (Google AdSense)
 
-Ezoic-scriptet legges i `<head>` i `src/layouts/Base.astro`.
-Annonse-plasseringer som fungerer best for denne siden:
-- Etter TL;DR-boksen (høyt på siden, god synlighet)
-- Midt i brødteksten etter 3. avsnitt
-- Etter "Relaterte symboler"-seksjonen
+Kontoen er `ca-pub-6512975307570989`. Scriptet ligger i `<head>` i
+`src/layouts/Base.astro` og er Auto ads — Google plasserer annonsene selv.
+Det er dette som faktisk gir inntekt i dag.
+
+Ezoic brukes ikke. Nettstedet har aldri hatt et Ezoic-script i drift, bare
+en utkommentert placeholder, som er fjernet.
+
+Siden har i tillegg manuelle slotter som **ikke virker ennå**, og det er
+verdt å vite før du tror en annonse mangler:
+
+- `AdSlot format="sidebar"` i `Symbol.astro` og `SymbolBetydning.astro`
+  rendrer et `<ins>`-element, men `slotId` er `'placeholder'`. Da utelates
+  push-skriptet med vilje, og AdSense fyller aldri boksen.
+- `src/lib/remark-ad-slots.mjs` skulle injisert en in-content-slot etter
+  første H2 i søvnartiklene, men pluginen er aldri registrert i
+  `astro.config.mjs`. Den kjører ikke. Kommentarer i `AdSlot.astro` og
+  `ad-slot-html.ts` omtaler den som om den gjør det.
+
+Skal de manuelle slottene tas i bruk, trengs ekte slot-ID-er fra AdSense,
+og pluginen må registreres. Begge deler er beslutninger om inntekt, ikke
+opprydding — spør eieren først.
 
 ---
 

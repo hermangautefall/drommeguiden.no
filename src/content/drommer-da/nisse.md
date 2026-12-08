@@ -59,7 +59,7 @@ Nissen er i nordisk tradition et af de mest langlivede folkereligiøse elementer
 
 Jung ville have set nissen som en manifestation af Selvets beskyttende funktion — den lille figur, der holder huset (selvet) i orden indefra.
 
-> 💡 **Læs også:** Nissen er folketroens vogterfigur. Guiden om norske drømmesymboler forklarer, hvordan den slags skikkelser fik deres plads i drømmene.
+> 💡 **Læs også:** Nissen er folketroens vogterfigur. Guiden om nordiske drømmesymboler forklarer, hvordan den slags skikkelser fik deres plads i drømmene.
 
 ## Kilder og videre læsning
 

@@ -62,7 +62,7 @@ Norge har omkring 28 bevarede stavkirker — de fleste fra 1100- og 1200-tallet.
 
 Borgund stavkirke, Heddal stavkirke, Urnes stavkirke — disse er ikke bare arkitektur. De er symboler på, at en kultur kan bære på to traditioner på én gang, uden at den ene udsletter den anden. Det er en psykologisk lektie i sig selv: integration frem for udryddelse.
 
-> 💡 **Læs også:** Stavkirken hører til en lille gruppe symboler, som ingen international drømmebog dækker — de er samlet i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Stavkirken hører til en lille gruppe symboler, som ingen international drømmebog dækker — de er samlet i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

@@ -65,7 +65,7 @@ For nordmænd er lavinen ikke et abstrakt billede — det er en reel og nær far
 
 Men den bærer også på noget dybere: den urgamle erfaring af, at bjergene giver, og bjergene tager. At naturen er smuk og brutal på samme tid. At det hvide kan dræbe. Når isen og sneen slipper taget, er der ingen vej tilbage.
 
-> 💡 **Læs også:** Lavinen er et nordligt motiv med en helt konkret baggrund. Mere om dette i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Lavinen er et nordligt motiv med en helt konkret baggrund. Mere om dette i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

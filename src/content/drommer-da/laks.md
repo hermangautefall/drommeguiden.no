@@ -66,7 +66,7 @@ Laksens rejse hjem til det sted, den selv blev født, kan tolkes som et billede 
 
 I mange nordlige kulturer har laksen også været en kilde til overflod og livsvigtig næring — et symbol, der kan tolkes som, at noget, du har arbejdet hårdt for, endelig er inden for rækkevidde.
 
-> 💡 **Læs også:** Laksens vej tilbage til floden er et af naturens tydeligste hjemkomstbilleder. Flere af den slags i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Laksens vej tilbage til floden er et af naturens tydeligste hjemkomstbilleder. Flere af den slags i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

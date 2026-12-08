@@ -74,7 +74,7 @@ For moderne nordmænd er nordlyset dybt forankret i identitet og nostalgi — se
 
 Carl Jung ville have set nordlyset som en numinøs oplevelse — det overvældende, hellige og ukontrollerbare møde med noget, der er større end jeget. En sådan drøm er et tegn på, at psyken er i kontakt med noget arketypisk og dybt.
 
-> 💡 **Læs også:** Nordlyset deler plads med en håndfuld andre nordlige motiver i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Nordlyset deler plads med en håndfuld andre nordlige motiver i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 

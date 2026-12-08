@@ -69,7 +69,7 @@ Sommerhuset er i norsk kulturhistorie noget andet end i de fleste andre kulturer
 
 Drømmens sommerhus bærer på al denne kulturelle rigdom — og er dermed et drømmesymbol, som ingen andre kulturer kan have på helt samme måde.
 
-> 💡 **Læs også:** Sommerhuset er stedet, nordmænd tager hen for at blive færre. Mere om den slags særnorske motiver i guiden om norske drømmesymboler.
+> 💡 **Læs også:** Sommerhuset er stedet, nordmænd tager hen for at blive færre. Mere om den slags særnorske motiver i guiden om nordiske drømmesymboler.
 
 ## Kilder og videre læsning
 
