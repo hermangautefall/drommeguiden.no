@@ -11,6 +11,14 @@
 // Lenkene har rel="sponsored" — Google Search Essentials krever at betalte
 // lenker merkes. Uten det ville hver eneste artikkel baaret en umerket
 // affiliate-lenke.
+//
+// Artikler med `sensitivt: true` i frontmatter faar ingen banner. Soulmate-
+// annonsen lover aa tegne portrettet av din fremtidige sjelevenn, og den sto
+// rett under overskriften «Was bedeutet es, von seinem verstorbenen Partner
+// zu traeumen?». De 42 sensitive artiklene per spraak handler om doed, sorg,
+// selvmord, vold og sykdom — det er ikke sider aa selge sjelevenner paa.
+// Bunnannonsen i layouten og AdSense-feltene staar som foer, saa sidene
+// tjener fortsatt penger.
 
 import { affiliateHtml } from './affiliate-html.mjs';
 
@@ -24,6 +32,7 @@ export default function remarkAffiliate() {
     const filePath = String(file?.path || file?.history?.[0] || '');
     const regel = REGLER.find((r) => r.mnst.test(filePath));
     if (!regel) return;
+    if (file?.data?.astro?.frontmatter?.sensitivt === true) return;
 
     const lang = /-sv[/\\]/.test(filePath) ? 'sv' : /-da[/\\]/.test(filePath) ? 'da' : /-de[/\\]/.test(filePath) ? 'de' : /-en[/\\]/.test(filePath) ? 'en' : 'nb';
 

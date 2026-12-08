@@ -13,7 +13,7 @@ function escapeHtml(s) {
 }
 
 function buildHtml(lang) {
-  const label = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', en: 'Advertisement' }[lang] ?? 'Annonse';
+  const label = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement' }[lang] ?? 'Annonse';
   const slotId = 'placeholder';
   const dataAdFormat = 'auto';
   // Push-skriptet utelates når slotId === 'placeholder' (ingen AdSense-
