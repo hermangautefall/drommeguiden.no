@@ -26,6 +26,7 @@ import { pathFor, homePath } from '../i18n/utils';
 import { useTranslations } from '../i18n/ui';
 import { getAuthor } from '../data/authors';
 import { resolveOgImage } from '../lib/og-image';
+import { sensitivtNotis } from '../lib/sensitivt';
 
 interface AlternateLink {
   lang: Lang;
@@ -84,16 +85,7 @@ const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
 
-const sensitivtTekstByLang: Record<Lang, string> = {
-  nb: 'Drømmetolkning er refleksjon, ikke diagnose. Hvis innholdet i drømmen eller artikkelen vekker sterke følelser, snakk med noen du stoler på eller kontakt Mental Helse på 116 123.',
-  sv: 'Drömtolkning är reflektion, inte diagnos. Om innehållet i drömmen eller artikeln väcker starka känslor, prata med någon du litar på eller kontakta Mind Självmordslinjen på 90101.',
-  da: 'Drømmetydning er refleksion, ikke diagnose. Hvis indholdet i drømmen eller artiklen vækker stærke følelser, så tal med en du stoler på, eller kontakt Livslinien på 70 201 201.',
-  de: 'Traumdeutung ist Nachdenken, keine Diagnose. Wenn der Inhalt des Traums oder dieses Artikels starke Gefühle auslöst, sprich mit jemandem, dem du vertraust, oder wende dich an die Telefonseelsorge unter 0800 111 0 111.',
-  en: 'Dream interpretation is reflection, not diagnosis. If the content of the dream or this article brings up strong feelings, talk to someone you trust or reach out to a helpline where you live.',
-};
-const sensitivtTekst = sensitivtTekstByLang[lang] ?? sensitivtTekstByLang.nb;
-const sensitivtLabelByLang: Record<Lang, string> = { nb: 'Til ettertanke', sv: 'Att tänka på', da: 'Til eftertanke', de: 'Zum Nachdenken', en: 'Something to consider' };
-const sensitivtLabel = sensitivtLabelByLang[lang] ?? sensitivtLabelByLang.nb;
+const notis = sensitivtNotis(lang);
 
 const labelsByLang: Record<Lang, { hjem: string; symboler: string; breadcrumb: string }> = {
   nb: { hjem: 'Hjem', symboler: 'Symboler', breadcrumb: 'Brødsmuler' },
@@ -211,9 +203,11 @@ const crumbs = [
         <HelpfulnessVote slug={slug} lang={lang} />
 
         {sensitivt && (
-          <aside class="symbol-disclaimer" role="note" aria-label={sensitivtLabel}>
-            <span class="symbol-disclaimer-label">{sensitivtLabel}</span>
-            <p>{sensitivtTekst}</p>
+          <aside class="symbol-disclaimer" role="note" aria-label={notis.label}>
+            <span class="symbol-disclaimer-label">{notis.label}</span>
+            <p>{notis.foer}{notis.lenke && (
+              <a href={notis.lenke.url} target="_blank" rel="noopener">{notis.lenke.tekst}</a>
+            )}{notis.etter}</p>
           </aside>
         )}
 
@@ -522,6 +516,12 @@ const crumbs = [
     font-size: 14px;
     line-height: 1.6;
     color: var(--color-text-body);
+  }
+  /* Bare engelsk har lenke her — katalogen over hjelpetelefoner. */
+  .symbol-disclaimer a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
 
   /* ========== CONTENT AREA ========== */
