@@ -3,6 +3,7 @@ import { languages, defaultLang, type Lang } from '../i18n/config';
 import { useTranslations } from '../i18n/ui';
 import { pathFor, homePath } from '../i18n/utils';
 import { seksjonerMedInnhold } from '../lib/sections';
+import { kalkulatorerFor } from '../lib/kalkulatorer';
 
 interface AlternateLink {
   lang: Lang;
@@ -28,6 +29,10 @@ const navKontakt = pathFor(lang, 'kontakt');
 
 // Ikke lenk til seksjoner som er tomme på dette språket
 const seksjoner = seksjonerMedInnhold(lang);
+
+// Kalkulatorene som finnes på dette språket. Menyen vises ikke hvis listen
+// er tom, slik at et språk uten kalkulator ikke får en tom nedtrekksmeny.
+const kalkulatorer = kalkulatorerFor(lang);
 
 // Language switcher: where each alternate language points
 const langLinks = (Object.keys(languages) as Lang[]).map(l => {
@@ -60,13 +65,31 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
       {seksjoner.guider && <a href={navGuider} class="nav-link">{t('nav.guider')}</a>}
       {seksjoner.sovn && <a href={navSovn} class="nav-link">{t('nav.sovn')}</a>}
       <a href={navJournal} class="nav-link">{t('nav.journal')}</a>
+      {kalkulatorer.length > 0 && (
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-link nav-dropdown-btn" data-dropdown-btn aria-haspopup="true" aria-expanded="false">
+            {t('nav.kalkulatorer')}
+            <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+              <path d="M2 4l3 3 3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="nav-menu" role="menu">
+            {kalkulatorer.map(k => (
+              <a href={k.href} class="nav-menu-item" role="menuitem">
+                <span class="nav-menu-navn">{k.navn}</span>
+                {k.undertekst && <span class="nav-menu-under">{k.undertekst}</span>}
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
 
     <!-- Desktop right side: language switcher + CTA -->
     <div class="header-right">
       <!-- Language switcher -->
-      <div class="lang-switcher" id="lang-switcher">
-        <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label={t('lang.bytt')}>
+      <div class="lang-switcher" id="lang-switcher" data-dropdown>
+        <button class="lang-btn" data-dropdown-btn aria-haspopup="true" aria-expanded="false" aria-label={t('lang.bytt')}>
           <span class="lang-flag" aria-hidden="true">{langConfig.flag}</span>
           <span class="lang-code">{langConfig.shortLabel}</span>
           <svg class="lang-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
@@ -130,6 +153,15 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
     {seksjoner.guider && <a href={navGuider} class="mobile-nav-link">{t('nav.guider')}</a>}
     {seksjoner.sovn && <a href={navSovn} class="mobile-nav-link">{t('nav.sovn')}</a>}
     <a href={navJournal} class="mobile-nav-link">{t('nav.journal')}</a>
+    {kalkulatorer.length > 0 && (
+      <>
+        <div class="mobile-divider"></div>
+        <span class="mobile-nav-overskrift">{t('nav.kalkulatorer')}</span>
+        {kalkulatorer.map(k => (
+          <a href={k.href} class="mobile-nav-link">{k.navn}</a>
+        ))}
+      </>
+    )}
     <div class="mobile-divider"></div>
     <a href={navOmOss} class="mobile-nav-link mobile-nav-link-small">{t('nav.omOss')}</a>
     <a href={navKontakt} class="mobile-nav-link mobile-nav-link-small">{t('nav.kontakt')}</a>
@@ -224,6 +256,81 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
     color: var(--color-text-heading);
     background: rgba(123, 111, 160, 0.07);
     text-decoration: none;
+  }
+
+  /* Kalkulatormeny i navigasjonen.
+     Samme mekanikk som språkvelgeren — .open settes av skriptet nederst —
+     men menyen henger under venstre kant, siden knappen står til venstre. */
+  .nav-dropdown {
+    position: relative;
+  }
+  .nav-dropdown-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  .nav-chevron {
+    opacity: 0.6;
+    transition: transform 0.2s ease;
+  }
+  .nav-dropdown.open .nav-chevron {
+    transform: rotate(180deg);
+  }
+  .nav-dropdown.open .nav-dropdown-btn {
+    color: var(--color-text-heading);
+    background: rgba(123, 111, 160, 0.07);
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 240px;
+    background: rgba(245, 240, 236, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(123, 111, 160, 0.12);
+    border-radius: 12px;
+    padding: 6px;
+    box-shadow: 0 8px 24px rgba(26, 31, 58, 0.08), 0 16px 48px rgba(26, 31, 58, 0.06);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition: all 0.2s ease;
+    z-index: 50;
+  }
+  .nav-dropdown.open .nav-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-menu-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .nav-menu-item:hover {
+    background: rgba(123, 111, 160, 0.07);
+    text-decoration: none;
+  }
+  .nav-menu-navn {
+    font-family: var(--font-nav);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-heading);
+  }
+  .nav-menu-under {
+    font-family: var(--font-nav);
+    font-size: 12.5px;
+    color: var(--color-text-muted);
   }
 
   /* Right side: lang switcher + CTA */
@@ -346,10 +453,17 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
   }
 
   /* Hamburger */
+  /* background og border maa staa her. Tailwinds preflight, som nullstiller
+     <button>, kommer inn via styles/global.css — og den importeres i en scopet
+     <style> i Base.astro, saa reseten naar aldri komponentene. Uten disse to
+     linjene arver knappen nettleserens graa knappeflate. */
   .hamburger-btn {
     display: flex;
     align-items: center;
     justify-content: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
     color: var(--color-text-heading);
     padding: 8px;
     border-radius: 8px;
@@ -393,7 +507,12 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
     height: 64px;
   }
 
+  /* Samme sak, og verre her: krysset er lyst og stod paa den graa flaten, saa
+     lukkeknappen i mobilmenyen var i praksis usynlig. */
   .mobile-close {
+    background: transparent;
+    border: none;
+    cursor: pointer;
     color: rgba(242, 237, 230, 0.5);
     padding: 8px;
     border-radius: 8px;
@@ -425,6 +544,17 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
     color: var(--color-accent);
     background: rgba(255, 255, 255, 0.05);
     text-decoration: none;
+  }
+
+  .mobile-nav-overskrift {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(242, 237, 230, 0.45);
+    padding: 4px 0 2px;
   }
 
   .mobile-nav-link-small {
@@ -510,27 +640,34 @@ const langLinks = (Object.keys(languages) as Lang[]).map(l => {
     closeMenu();
   });
 
-  // Language switcher dropdown
-  const langSwitcher = document.getElementById('lang-switcher');
-  const langBtn = langSwitcher?.querySelector('.lang-btn');
+  // Nedtrekksmenyer: spraakvelgeren og kalkulatormenyen.
+  // Begge aapnes av at .open settes paa [data-dropdown]; CSS-en gjoer resten.
+  // Da kalkulatormenyen kom til, ville et skript nummer to betydd at de to
+  // kunne staa aapne samtidig og legge seg over hverandre.
+  const dropdowns = Array.from(document.querySelectorAll<HTMLElement>('[data-dropdown]'));
 
-  langBtn?.addEventListener('click', (e) => {
-    e.stopPropagation();
-    const isOpen = langSwitcher?.classList.toggle('open');
-    langBtn.setAttribute('aria-expanded', String(isOpen));
-  });
+  function lukk(d: HTMLElement) {
+    d.classList.remove('open');
+    d.querySelector('[data-dropdown-btn]')?.setAttribute('aria-expanded', 'false');
+  }
+
+  for (const d of dropdowns) {
+    const btn = d.querySelector('[data-dropdown-btn]');
+    btn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const apen = d.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(apen));
+      if (apen) dropdowns.filter((a) => a !== d).forEach(lukk);
+    });
+  }
 
   document.addEventListener('click', (e) => {
-    if (langSwitcher && !langSwitcher.contains(e.target as Node)) {
-      langSwitcher.classList.remove('open');
-      langBtn?.setAttribute('aria-expanded', 'false');
+    for (const d of dropdowns) {
+      if (!d.contains(e.target as Node)) lukk(d);
     }
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      langSwitcher?.classList.remove('open');
-      langBtn?.setAttribute('aria-expanded', 'false');
-    }
+    if (e.key === 'Escape') dropdowns.forEach(lukk);
   });
 </script>

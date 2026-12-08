@@ -3,6 +3,7 @@ import { languages, defaultLang, type Lang } from '../i18n/config';
 import { useTranslations } from '../i18n/ui';
 import { pathFor, homePath } from '../i18n/utils';
 import { seksjonerMedInnhold, finnesSlugger } from '../lib/sections';
+import { kalkulatorerFor } from '../lib/kalkulatorer';
 
 interface Props {
   lang?: Lang;
@@ -55,6 +56,9 @@ const seksjoner = seksjonerMedInnhold(lang);
 
 const azHrefByLang: Record<Lang, string> = { nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/', de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/' };
 const azLabelByLang: Record<Lang, string> = { nb: 'A til Å', sv: 'A till Ö', da: 'A til Å', de: 'A bis Z', en: 'A to Z' };
+
+// Kalkulatorene på dette språket. Kolonnen faller bort hvis listen er tom.
+const kalkulatorer = kalkulatorerFor(lang);
 ---
 
 <footer class="site-footer">
@@ -97,6 +101,17 @@ const azLabelByLang: Record<Lang, string> = { nb: 'A til Å', sv: 'A till Ö', d
             ))}
           </ul>
         </div>
+
+        {kalkulatorer.length > 0 && (
+          <div class="footer-col">
+            <h3 class="footer-col-title">{t('nav.kalkulatorer')}</h3>
+            <ul class="footer-links">
+              {kalkulatorer.map(k => (
+                <li><a href={k.href}>{k.navn}</a></li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div class="footer-col">
           <h3 class="footer-col-title">{t('footer.info')}</h3>
@@ -187,10 +202,14 @@ const azLabelByLang: Record<Lang, string> = { nb: 'A til Å', sv: 'A till Ö', d
   }
 
   /* Columns */
+  /* Fire kolonner siden kalkulatorene kom til, mot tre foer.
+     Antallet staar eksplisitt: rutenettet er et flex-element uten fast bredde,
+     og auto-fit har da ingenting aa regne mot — den loeste seg til én kolonne
+     og la hele footeren i én lang stabel. */
   .footer-columns {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 32px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px 24px;
   }
   @media (max-width: 480px) {
     .footer-columns {

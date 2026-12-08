@@ -11,6 +11,7 @@ export const ui = {
     'nav.personvern': 'Personvern',
     'nav.vilkar': 'Vilkår',
     'nav.journal': 'Drømmejournal',
+    'nav.kalkulatorer': 'Kalkulatorer',
 
     'cta.utforskSymboler': 'Utforsk symboler',
     'cta.lesMer': 'Les mer',
@@ -65,6 +66,7 @@ export const ui = {
     'nav.personvern': 'Integritet',
     'nav.vilkar': 'Villkor',
     'nav.journal': 'Drömjournal',
+    'nav.kalkulatorer': 'Kalkylatorer',
 
     'cta.utforskSymboler': 'Utforska symboler',
     'cta.lesMer': 'Läs mer',
@@ -119,6 +121,7 @@ export const ui = {
     'nav.personvern': 'Privatliv',
     'nav.vilkar': 'Vilkår',
     'nav.journal': 'Drømmejournal',
+    'nav.kalkulatorer': 'Beregnere',
 
     'cta.utforskSymboler': 'Udforsk symboler',
     'cta.lesMer': 'Læs mere',
@@ -173,6 +176,7 @@ export const ui = {
     'nav.personvern': 'Datenschutz',
     'nav.vilkar': 'Nutzungsbedingungen',
     'nav.journal': 'Traumtagebuch',
+    'nav.kalkulatorer': 'Rechner',
 
     'cta.utforskSymboler': 'Symbole erkunden',
     'cta.lesMer': 'Mehr lesen',
@@ -228,6 +232,7 @@ export const ui = {
     'nav.personvern': 'Privacy',
     'nav.vilkar': 'Terms',
     'nav.journal': 'Dream journal',
+    'nav.kalkulatorer': 'Calculators',
 
     'cta.utforskSymboler': 'Explore symbols',
     'cta.lesMer': 'Read more',

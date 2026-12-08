@@ -2,6 +2,7 @@ import { existsSync } from 'node:fs';
 import { supportedLangs, type Lang, pathSegments } from '../i18n/config';
 import { pathFor, homePath } from '../i18n/utils';
 import { seksjonerMedInnhold, type Seksjoner } from './sections';
+import { stiFor } from './kalkulatorer';
 
 /**
  * Fullt sett hreflang-alternativer for en statisk side.
@@ -61,12 +62,11 @@ const SEKSJON: Partial<Record<keyof typeof SIDEFILER, keyof typeof pathSegments.
 };
 
 /** A-til-AA har eget sistesegment per spraak og foelger ingen felles noekkel. */
-/** Big 3 har eget sistesegment per spraak, som A-til-AA. */
-const BIG_THREE: Record<Lang, string> = {
-  nb: '/kalkulator/sol-mane-ascendant/', sv: '/sv/kalkylator/sol-mane-ascendent/',
-  da: '/da/beregner/sol-maane-ascendant/', de: '/de/rechner/sonne-mond-aszendent/',
-  en: '/en/calculator/sun-moon-rising/',
-};
+/**
+ * Big 3 har ogsaa eget sistesegment per spraak, men stiene staar i
+ * lib/kalkulatorer.ts. Menyene leser det samme registeret, saa en kalkulator
+ * som flytter, flytter ett sted.
+ */
 
 const A_TIL_AA: Record<Lang, string> = {
   nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/',
@@ -94,7 +94,7 @@ export function alternatesFor(side: keyof typeof SIDEFILER): Alternate[] {
         side === 'forside'
           ? `${BASE}${homePath(l)}`
           : side === 'bigThree'
-            ? `${BASE}${BIG_THREE[l]}`
+            ? `${BASE}${stiFor('bigThree', l) ?? ''}`
           : side === 'aTilAa'
             ? `${BASE}${A_TIL_AA[l]}`
             : `${BASE}${pathFor(l, SEKSJON[side] ?? (side as keyof typeof pathSegments.nb))}`,
