@@ -1,0 +1,186 @@
+---
+/**
+ * Mal for nettstedets generelle delingsbilde — det som brukes når en side
+ * ikke sender inn sitt eget.
+ *
+ * Som malen for kalkulatorbildet finnes siden bare for å bli fotografert:
+ * den åpnes på nøyaktig 1200×630, skjermbildet skaleres ned og lagres som
+ * public/og-<lang>.png, og den PNG-en er det Base.astro serverer.
+ *
+ * Fontene er grunnen til omveien. Cormorant Garamond og Hanken Grotesk er
+ * Google-fonter og ligger ikke på maskinen, så en SVG rendret med sharp
+ * ville fått en helt annen skrift. Et delingsbilde skal se ut som nettstedet.
+ *
+ * De tre bildene som fantes fra før var tegnet for hånd, uten mal: og-no og
+ * og-sv i én stil, og-en i en nyere og renere en. Denne malen følger den
+ * engelske. Tysk og dansk er laget herfra; de tre gamle ligger urørt, siden
+ * de allerede er hentet og mellomlagret av delingstjenestene.
+ *
+ * Mappenavnet starter med understrek, så Astro bygger den ikke ut.
+ */
+import { supportedLangs, languages, type Lang } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return supportedLangs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const merke = languages[lang].brand;
+
+/**
+ * Undertittelen står bare på delingsbildet, i kortform. Footerens tagline er
+ * en hel setning og ville brukket over to linjer her.
+ */
+const UNDERTITTEL: Record<Lang, string> = {
+  nb: 'Drømmesymboler & drømmetolkning',
+  sv: 'Drömsymboler & drömtydning',
+  da: 'Drømmesymboler & drømmetydning',
+  de: 'Traumsymbole & Traumdeutung',
+  en: 'Dream symbols & dream interpretation',
+};
+
+// Stjernene står fast, ikke tilfeldig: to kjøringer av skriptet skal gi
+// samme bilde, ellers ser en ny generering ut som en endring.
+const STJERNER = [
+  { x: 178, y: 104, r: 1.6, o: 0.5 },
+  { x: 702, y: 92, r: 1.2, o: 0.38 },
+  { x: 975, y: 182, r: 1.5, o: 0.42 },
+  { x: 143, y: 318, r: 1.3, o: 0.34 },
+  { x: 281, y: 432, r: 1.1, o: 0.3 },
+  { x: 1061, y: 476, r: 1.4, o: 0.36 },
+  { x: 425, y: 547, r: 1.5, o: 0.4 },
+  { x: 853, y: 561, r: 1.2, o: 0.32 },
+  { x: 604, y: 70, r: 1.0, o: 0.26 },
+  { x: 1128, y: 338, r: 1.1, o: 0.28 },
+];
+---
+
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Hanken+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="og">
+      <div class="og-glod"></div>
+
+      <svg class="og-stjerner" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+        {STJERNER.map((s) => (
+          <circle cx={s.x} cy={s.y} r={s.r} fill="#f5f1ea" opacity={s.o} />
+        ))}
+      </svg>
+
+      <div class="og-mane">
+        <div class="og-krater og-krater-1"></div>
+        <div class="og-krater og-krater-2"></div>
+        <div class="og-krater og-krater-3"></div>
+        <div class="og-krater og-krater-4"></div>
+      </div>
+
+      <div class="og-tekst">
+        <h1>{merke}</h1>
+        <p>{UNDERTITTEL[lang]}</p>
+        <span class="og-strek"></span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #171b35; }
+
+  .og {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    /* Mørk nattblå som faller mot nesten svart i hjørnene, slik det
+       engelske bildet gjør. */
+    background:
+      radial-gradient(118% 92% at 50% 36%, #2a3058 0%, #1d2242 38%, #141830 68%, #0d1024 100%);
+  }
+
+  /* Måneskinnet. Ligger under månen og lyser opp feltet rundt den. */
+  .og-glod {
+    position: absolute;
+    left: 50%;
+    top: 214px;
+    width: 620px;
+    height: 620px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(226, 228, 245, 0.30) 0%, rgba(206, 211, 240, 0.12) 34%, rgba(160, 170, 220, 0) 68%);
+  }
+
+  .og-stjerner {
+    position: absolute;
+    inset: 0;
+    width: 1200px;
+    height: 630px;
+  }
+
+  .og-mane {
+    position: absolute;
+    left: 50%;
+    top: 214px;
+    width: 142px;
+    height: 142px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    /* Lyskilden sitter oppe til venstre, som på det engelske bildet. */
+    background: radial-gradient(circle at 36% 32%, #f7f4e6 0%, #efeada 46%, #ddd6c0 78%, #cdc5ac 100%);
+    box-shadow: 0 0 54px 16px rgba(228, 230, 246, 0.20);
+  }
+
+  /* Kratrene er flate og svake. Blir de mørke, ser månen skitten ut. */
+  .og-krater {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(146, 139, 118, 0.26);
+  }
+  .og-krater-1 { width: 17px; height: 17px; left: 30px; top: 42px; }
+  .og-krater-2 { width: 11px; height: 11px; left: 74px; top: 66px; }
+  .og-krater-3 { width: 8px;  height: 8px;  left: 56px; top: 92px; }
+  .og-krater-4 { width: 6px;  height: 6px;  left: 92px; top: 38px; opacity: 0.7; }
+
+  .og-tekst {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 352px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .og-tekst h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 86px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.5px;
+    color: #f5f1ea;
+    white-space: nowrap;
+  }
+  .og-tekst p {
+    margin-top: 22px;
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+    color: rgba(221, 224, 240, 0.62);
+    white-space: nowrap;
+  }
+  /* Terrakottastreken er den samme aksentfargen som nettstedet bruker. */
+  .og-strek {
+    margin-top: 26px;
+    width: 120px;
+    height: 2px;
+    background: #b56a4b;
+    border-radius: 2px;
+  }
+</style>
