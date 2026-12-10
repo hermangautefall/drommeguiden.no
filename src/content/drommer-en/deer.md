@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a deer — what does it mean?"
+tittel: "Deer in dreams: gentleness, alertness and being seen"
 slug: deer
 kategori: animals
-kortbeskrivelse: "Dreamed about a deer? The deer symbolizes vulnerability, pride, and an old spiritual longing — here's what the gaze, the antlers, and the chase can mean."
+kortbeskrivelse: "Dreaming of a deer often points to gentleness, caution or something easily startled in you. What a running, still or injured deer can each mean."
 relaterte:
   - forest
   - wolf
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "A spiritual search or intuitive guidance is available to you"
   - "Elegance and pride under pressure"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hjort.jpg
 nb_slug: hjort
 sv_slug: hjort
@@ -24,6 +24,10 @@ author: 'default'
 The deer freezes mid-motion the instant it notices you — one full second with an ear cocked toward the sound, before it either holds its ground or vanishes in a single long bound between the trees. It's vulnerable and skittish, yet carries its antlers with pride. It's fast and light on its feet, but it also carries the roots of some of the world's oldest myths and legends. Dreaming about a deer is usually a soft and beautiful dream — one of the few where being gentle feels, in itself, like something worthy.
 
 Deer dreams tend to arrive during periods when something tender is asking for attention, when you're in the middle of a spiritual or existential process, or when questions of grace under pressure are active.
+
+## Deer in dreams: running, standing still and injured
+
+A deer that runs is usually read as something in you that startles easily — a reaction to being approached before you are ready. A deer standing still and looking back is the opposite image: alertness without flight, often connected to feeling seen and allowing it. An injured deer tends to carry the most weight; people often connect it to gentleness in themselves, or in someone close, that has been handled roughly. Deer rarely appear as threats in dreams, which is part of why they linger. The feeling they leave is tenderness rather than fear.
 
 ## Vulnerability, pride, and the sacred in the deer
 

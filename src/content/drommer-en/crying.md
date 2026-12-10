@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of crying — what does it mean?"
+tittel: "Crying in a dream: grief, relief and release"
 slug: crying
 kategori: events
-kortbeskrivelse: "Dreamed about crying? Tears in dreams are rarely just sadness — here are the most common interpretations of what it means to cry in your dreams."
+kortbeskrivelse: "Dreaming of crying is rarely just sadness. What tears in a dream can say about grief you haven't finished, relief, and feelings you hold in by day."
 relaterte:
   - dying
   - deceased-person
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "A grief, loss, or longing you haven't fully processed"
   - "Relief — something difficult is finally letting go"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/grate.jpg
 nb_slug: grate
 sv_slug: grata
@@ -24,6 +24,10 @@ author: 'default'
 Crying in a dream is one of the more intense dreams we can have, and one of the ones that lingers longest — many people wake with actual tears on their cheeks, or with a heaviness in the chest that stays long after waking. Dreams like this are rarely meaningless, and they're rarely just a reflection of sadness.
 
 Tears in dreams are the psyche's strongest image for emotional release — and they deserve to be met with openness rather than dismissed as "just a dream."
+
+## Crying in a dream: the three versions people ask about
+
+If you dreamt you were crying and woke unsure why, the most common reading is release: something held in by day finding its way out at night. If the crying was tied to grief — a person, a relationship, a loss you have not finished — the dream is often the mind continuing work it cannot do while you are awake. And if you woke with real tears on your face, that is ordinary; the body sometimes follows the dream. None of these mean the sadness is predicted or permanent. They describe what the feeling is doing, not what will happen next.
 
 ## Common crying dreams and what they mean
 

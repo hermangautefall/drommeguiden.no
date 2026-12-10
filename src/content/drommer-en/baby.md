@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a baby — what does it mean?"
+tittel: "Babies in dreams: new beginnings, worry and care"
 slug: baby
 kategori: people
-kortbeskrivelse: "Dreamed of a baby? It rarely means what you think. A baby in a dream can symbolise new beginnings, growth or vulnerability — explore what it says."
+kortbeskrivelse: "Dreaming of a baby rarely predicts pregnancy. What it can say about something new in your life, vulnerability, and what needs looking after."
 relaterte:
   - wedding
   - house
@@ -13,7 +13,7 @@ tolkninger_kort:
   - "The dream is often read as an expression of vulnerability and a need for care"
   - "Babies in dreams can point to personal growth and new sides of yourself"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/baby.jpg
 nb_slug: baby
 sv_slug: baby
@@ -27,6 +27,10 @@ Babies represent some of the most fundamental things in human life — new begin
 Many people find that baby dreams stir up strong feelings — joy, unease, tenderness or fear. Those feelings are an important part of the interpretation. A baby in a dream is a powerful symbol that can carry many layers of meaning, depending on the context and what you're going through right now.
 
 ---
+
+## Babies in dreams: the three versions people ask about
+
+A healthy baby is most often read as something new in your life that is still fragile — a plan, a relationship, a version of yourself that has only just started. A crying baby you cannot comfort usually points at the worry that comes with that: being responsible for something you are not sure you can manage. Forgetting or losing a baby is the version that frightens people most, and it rarely means harm. It tends to describe neglect of something of your own, not of a child. Pregnancy is seldom what these dreams are about.
 
 ## Something new taking shape
 

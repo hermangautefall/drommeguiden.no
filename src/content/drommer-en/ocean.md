@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of the ocean — what does it mean?"
+tittel: "The ocean in dreams: calm water, waves and deep fear"
 slug: ocean
 kategori: water
-kortbeskrivelse: "Have you dreamed about the ocean? The ocean in dreams often symbolizes emotion, the unconscious mind, and life's great currents. Explore the interpretations."
+kortbeskrivelse: "Dreaming of the ocean can mean calm, overwhelm or the unknown. What clear water, big waves and standing at the shore may each be telling you."
 relaterte:
   - drowning
   - falling
@@ -11,7 +11,7 @@ tolkninger_kort:
   - "A calm ocean is often read as inner peace and emotional balance."
   - "A stormy ocean can point to unease, overwhelming emotions, or conflict."
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hav.jpg
 nb_slug: hav
 sv_slug: hav
@@ -25,6 +25,10 @@ The ocean is one of the most powerful and recurring symbols in the dream world. 
 Many people who dream of the ocean say the dream felt more vivid than usual — as if the body could genuinely feel the salt and the wind. That's not a coincidence. The ocean speaks to something deep inside us.
 
 ---
+
+## The ocean in dreams: calm water, waves and the deep
+
+Calm, clear water is usually read as emotional steadiness, or a period settled enough to see the bottom. Large waves point the other way: feelings arriving faster than you can meet them, often connected to something you already know is coming. Standing at the shore without going in is its own image — being near something large and not yet ready for it. What the ocean rarely means is literal travel or water. It is the scale of the feeling the dream is reaching for, not the sea itself.
 
 ## The surface: what is visible
 

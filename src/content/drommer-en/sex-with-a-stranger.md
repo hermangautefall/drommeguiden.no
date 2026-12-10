@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of sex with a stranger — what does it mean?"
+tittel: "Sex with a stranger in a dream: what it can mean"
 slug: sex-with-a-stranger
 kategori: spiritual
-kortbeskrivelse: "Dreamed about sex with a stranger? The unknown person in the dream's intimacy is almost always a part of yourself — an undiscovered side seeking contact."
+kortbeskrivelse: "Dreaming of sex with an unknown person is common and rarely about desire for them. What the stranger can represent, and why the dream feels vivid."
 relaterte:
   - stranger
   - naked
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Jung's anima or animus — the inner representative of the other gender"
   - "A longing for the new, the unknown, and the unexplored in your life"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/fremmed-sex.jpg
 nb_slug: fremmed-sex
 sv_slug: frammande-sex

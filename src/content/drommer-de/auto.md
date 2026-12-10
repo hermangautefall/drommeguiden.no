@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einem Auto — wer sitzt eigentlich am Steuer?"
+tittel: "Auto im Traum: fahren, neues Auto und Kontrollverlust"
 slug: auto
 nb_slug: bil
 de_slug: auto
 kategori: ereignisse
-kortbeskrivelse: "Hast du von einem Auto geträumt? In Träumen geht es fast nie um Verkehr — sondern um Richtung, Kontrolle und die Entscheidungen, vor denen du gerade stehst."
+kortbeskrivelse: "Ein Auto im Traum steht oft für die Richtung des eigenen Lebens. Was Selbstfahren, ein neues Auto und versagende Bremsen über Kontrolle sagen."
 relaterte:
   - fallen
   - pferd
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Ein Gefühl von Kontrolle — oder dessen Fehlen — steht im Mittelpunkt"
   - "Du befindest dich mitten in einem Übergang oder einer Reise in deinem Leben"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/bil.jpg
 author: 'default'
 ---

@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a kiss — what does it mean?"
+tittel: "Kissing in a dream: strangers, exes and people you know"
 slug: kiss
 kategori: people
-kortbeskrivelse: "Dreamed of kissing someone? Kisses in dreams are about connection, approval and contact — and who you kiss says more than the kiss itself."
+kortbeskrivelse: "Dreaming of kissing someone rarely means what it looks like. What a kiss from a stranger, an ex or a friend can say about closeness and longing."
 relaterte:
   - partner
   - ex
@@ -11,7 +11,7 @@ tolkninger_kort:
   - "Approval of something you want confirmed — by others or by yourself"
   - "A transition or agreement — kisses have historically marked commitment and covenant"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/kyss.jpg
 nb_slug: kyss
 sv_slug: kyss

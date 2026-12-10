@@ -1,10 +1,10 @@
 ---
-tittel: "Träume vom Haus — was sagt es über dich aus?"
+tittel: "Haus im Traum: Räume, Zustand und was sie verraten"
 slug: haus
 nb_slug: hus
 de_slug: haus
 kategori: orte
-kortbeskrivelse: "Hast du von einem Haus geträumt? In Träumen steht ein Haus oft für dich selbst — deine Psyche und dein Innenleben. Hier die häufigsten Deutungen."
+kortbeskrivelse: "Ein Haus im Traum wird oft als Bild für dich selbst gelesen. Was einzelne Räume, der Zustand des Hauses und ein Haus voller Menschen bedeuten können."
 relaterte:
   - feuer
   - hund
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Du entdeckst neue Seiten an dir oder ungenutzte Möglichkeiten"
   - "Etwas in deinem Innenleben braucht Pflege oder Aufmerksamkeit"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hus.jpg
 author: 'default'
 ---
@@ -24,6 +24,10 @@ author: 'default'
 Das Haus ist eines der reichsten und vielschichtigsten Symbole der Traumwelt. Die meisten Traumforscher sind sich einig, dass ein Haus im Traum oft die Träumerin oder den Träumer selbst darstellt — deine Psyche, dein Gefühlsleben, deine inneren Räume. Verschiedene Teile des Hauses können unterschiedliche Seiten von dir spiegeln, und der Zustand des Hauses sagt oft etwas Wichtiges darüber aus, wie es dir gerade geht. Hast du von einem Haus geträumt und dich gefragt, was das bedeuten könnte? Hier sind die häufigsten Deutungen.
 
 ---
+
+## Haus im Traum: Räume, Zustand und volle Häuser
+
+Einzelne Räume werden meist als Bereiche des eigenen Lebens gelesen: der Keller für das, was man selten ansieht, der Dachboden für Erinnerung, unbekannte Zimmer für Möglichkeiten, von denen man noch nichts wusste. Der Zustand des Hauses trägt die Stimmung — Verfall, Renovierung oder Leere sagen oft mehr als der Grundriss. Ein Haus voller Menschen ist die dritte häufige Variante und wird meist weniger als Geselligkeit gelesen denn als Frage nach Raum: wie viel davon man gerade für sich selbst hat. Das Haus steht in der Traumdeutung fast immer für die träumende Person selbst.
 
 ## Der Keller, der Dachboden und die Räume dazwischen
 

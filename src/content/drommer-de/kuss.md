@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einem Kuss — Nähe oder Zurückweisung?"
+tittel: "Kuss im Traum: von Bekannten, Unbekannten oder dem Ex"
 slug: kuss
 nb_slug: kyss
 de_slug: kuss
 kategori: menschen
-kortbeskrivelse: "Hast du davon geträumt, jemanden zu küssen? Küsse im Traum drehen sich um Verbindung, Zustimmung und Nähe — und wer du küsst, sagt mehr als der Kuss selbst."
+kortbeskrivelse: "Ein Kuss im Traum meint selten das, wonach er aussieht. Was ein Kuss von einer bekannten Person, einem Fremden oder dem Ex über Nähe sagen kann."
 relaterte:
   - partnerin-oder-partner
   - ex-partner
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Zustimmung zu etwas, das du bestätigt haben willst — von anderen oder von dir selbst"
   - "Ein Übergang oder ein Versprechen — Küsse haben historisch Bindung und Bund besiegelt"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/kyss.jpg
 author: 'default'
 ---

@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of cats — what does it mean?"
+tittel: "Cats in dreams: black cats, strays and what they mean"
 slug: cat
 kategori: animals
-kortbeskrivelse: "Dreaming of a cat? It often symbolizes intuition, freedom, and the unknown — though a black cat can mean something different. Here's a closer look."
+kortbeskrivelse: "Dreaming of a cat often points to intuition, independence or something you can't read. What a black cat, a stray and a friendly cat can each mean."
 relaterte:
   - dog
   - spider
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Cats are often seen as a symbol of intuition and the mysterious side of the mind."
   - "A cat can represent someone in your life who is hard to read."
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/katt.jpg
 nb_slug: katt
 author: 'default'

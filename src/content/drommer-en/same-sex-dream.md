@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of same-sex intimacy — what does it mean?"
+tittel: "Same-sex dreams: what they do and don't say about you"
 slug: same-sex-dream
 kategori: spiritual
-kortbeskrivelse: "Dreamed about sex with someone of the same sex? It's one of the most common dreams across every orientation, and rarely says anything about you."
+kortbeskrivelse: "A same-sex dream is common and is not a verdict on your orientation. What these dreams can reflect about closeness, identity and parts of yourself."
 relaterte:
   - sex
   - naked
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Jung's anima or animus — qualities of the other sex meeting within you"
   - "A wish for closer emotional connection with your own sex — not necessarily sexual"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/homofil-drom.jpg
 nb_slug: homofil-drom
 sv_slug: homosexuell-drom
@@ -24,6 +24,10 @@ author: 'default'
 For someone who doesn't identify as gay or bisexual, this might be the sexual dream that stirs up the most unease. And it's also one of the most common dreams, regardless of sexual orientation.
 
 Let's say it plainly from the start: a dream like this doesn't change your sexual identity, doesn't reveal hidden desires you weren't aware of, and isn't something to feel ashamed about. Sexuality in dreams is a language for something that, at its core, usually isn't about sex at all.
+
+## Same-sex dreams: the three questions people ask most
+
+The first is whether the dream means you are gay or bisexual. On its own, it does not. Dreams borrow people and bodies to say something about closeness, admiration or a part of yourself, and sexual content in a dream is not a statement of orientation. The second is why it felt so real. Vividness tracks emotional charge, not truth. The third is what to do with it, and the honest answer is usually nothing — unless the dream has put words to something you already recognised. If it has, that recognition came from you, not from the dream.
 
 ## Integration and self-acceptance
 

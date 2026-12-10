@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming about your boss — what does it mean?"
+tittel: "Dreaming about your boss: authority, fear and approval"
 slug: boss
 kategori: people
-kortbeskrivelse: "Dreamed about your boss? These dreams are rarely just about work — here are the most common interpretations of what it means to dream about your boss."
+kortbeskrivelse: "Dreaming about your boss is rarely about work alone. What it can say about authority, being judged, and approval you may be seeking elsewhere."
 relaterte:
   - father
   - exam
@@ -11,7 +11,7 @@ tolkninger_kort:
   - "Your work situation is holding something unresolved"
   - "Your inner critic has taken your boss's face"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/sjef.jpg
 nb_slug: sjef
 sv_slug: chef
@@ -23,6 +23,10 @@ author: 'default'
 Dreams about your boss are extremely common — and they tend to surface during periods of work pressure, important decisions, or when something at work hasn't been resolved. But these dreams are rarely just about the workplace. They use the boss figure as a symbol for something bigger: authority, judgement, and your own relationship to achievement and self-image.
 
 The boss you dream about is just as much an inner figure as an external person.
+
+## Dreaming about your boss: the three versions people ask about
+
+Being criticised or judged by your boss is the most common, and it rarely stays inside work. It usually tracks a wider sense of being measured, sometimes by someone who is not your manager at all. A friendly or approving boss points the other way, towards wanting recognition, and it can feel oddly exposing to wake from. The third version is the boss appearing where they do not belong — your home, your family. That one is usually less about them than about authority following you into places that should be your own.
 
 ## Your relationship with authority
 

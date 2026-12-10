@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of dogs — what does it mean?"
+tittel: "Dogs in dreams: loyalty, biting and being chased"
 slug: dog
 kategori: animals
-kortbeskrivelse: "Dreamed of a dog? Dogs symbolise loyalty, friendship and protection — but an aggressive dog points somewhere else entirely. Read the interpretations."
+kortbeskrivelse: "Dreaming of a dog often points to loyalty, protection or a threat close to home. What a biting, a barking and a friendly dog can each mean for you."
 relaterte:
   - cat
   - spider
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "An aggressive dog may signal a threat or conflict in a close relationship."
   - "Dogs can represent your instincts and the intuitive part of yourself."
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hund.jpg
 nb_slug: hund
 sv_slug: hund
@@ -26,6 +26,10 @@ Dogs have walked alongside people for thousands of years, and the bond between u
 Dogs in dreams can represent many things — from the most positive aspects of human relationships to more primal instincts and feelings we keep at arm's length. The key to interpretation lies in how the dog behaved, how you felt in the dream, and what is happening in your life right now.
 
 ---
+
+## Dogs in dreams: biting, barking and the friendly dog
+
+A dog that bites is the version people search for most, and it usually points to a threat that feels close rather than distant — someone trusted, or a situation that turned. Barking without biting is often read as warning: something in you registering a problem before you have put words to it. A friendly dog is the simplest of the three and tends to mean what it looks like — loyalty, company, protection. Because dogs are so familiar, these dreams borrow from your own history. A dog you feared as a child means something different from one you loved.
 
 ## The guard dog instinct
 

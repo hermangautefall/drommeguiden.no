@@ -28,6 +28,7 @@ Dette er endret:
 | 11 | Ny 5.0: grunnlinjen settes på nytt | Bot-sperren fjerner 14 % av brukerne midt i planen |
 | 12 | 5.1 sjekker hva Google faktisk viser | Google skriver ofte om titler |
 | 13 | Testgruppen velges blant ikke-sensitive sider | Ni av 15 tyske toppsider er `sensitivt`. Regel 9 ville latt tysk stå igjen med tre målbare sider per arm. |
+| 14 | Ny kolonne `fremmedsprak_i_sok_pct`, og fase 5 leser delt på den | Hindi- og indonesisksøk står for mesteparten av visningene på sju engelske testsider |
 
 ---
 
@@ -229,9 +230,24 @@ visninger_etter,klikk_etter,klikkrate_etter,plassering_etter
 - `arm` er `A`, `B` eller `kontroll`.
 - `sensitivt` er `ja` eller `nei`, hentet fra frontmatter.
 - `tittel_vist_i_serp` fylles i fase 5 og sier om Google faktisk viser tittelen du skrev.
+- `fremmedsprak_i_sok_pct` **lagt til 10. desember.** Andelen av sidens toppsøk
+  som ikke er på sidens eget språk. Se neste avsnitt.
 - «etter»-kolonnene står tomme nå og fylles i fase 5.
 
 Fyll inn «før»-tallene for de siste 28 dagene før endringen. Legg også inn alle andre engelske og tyske symbolsider med `gruppe=kontroll` og de samme «før»-tallene, slik at testen kan leses av mot kontrollgruppen.
+
+**En stor del av den engelske trafikken søker ikke på engelsk.** Dette kom fram
+da søkene per side ble hentet 10. desember. Hindi- og indonesiskspråklige søk står
+for mesteparten av visningene på flere av de engelske sidene — `/en/dreams/dog/`
+og `/en/dreams/money/` er 100 %, `/en/dreams/ocean/` 97 %, `/en/dreams/rain/` 95 %.
+India er 10,6 % av alle visninger på nettstedet, med 0,31 % klikkrate mot Sveriges
+3,35 %. En engelsk tittel kan ikke flytte klikkraten på et hindi-søk.
+
+Testen skal ikke stoppes for dette — de sju sidene over 50 % fordeler seg 3 mot 4
+på armene, så ingen arm favoriseres. Men **fase 5 må lese resultatet delt på
+`fremmedsprak_i_sok_pct`**, ikke bare samlet. Ellers trekker disse sidene snittet
+ned og får en virksom tittelendring til å se virkningsløs ut. Full dokumentasjon i
+`_prosjekt/analyse/fase2-testgruppe-2026-12.md`.
 
 **Plassering er ikke valgfri.** Klikkrate henger tettere sammen med plassering enn med tittel. Uten `plassering_for` og `plassering_etter` kan ikke resultatet tolkes, bare observeres.
 

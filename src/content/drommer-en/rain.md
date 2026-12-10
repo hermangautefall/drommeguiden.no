@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of rain — what does it mean?"
+tittel: "Rain in dreams: cleansing, sadness and heavy downpours"
 slug: rain
 kategori: water
-kortbeskrivelse: "Dreaming of rain often points to feelings, cleansing, and inner renewal. Explore the most common interpretations and discover what your dream might mean."
+kortbeskrivelse: "Dreaming of rain can mean release, grief or a fresh start. What light rain, a heavy downpour and standing out in the rain may each be telling you."
 relaterte:
   - storm
   - ocean
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Sadness, melancholy, or suppressed feelings are rising to the surface"
   - "Renewal, growth, and new beginnings are waiting"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/regn.jpg
 nb_slug: regn
 sv_slug: regn

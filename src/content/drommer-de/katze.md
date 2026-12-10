@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einer Katze — was verrät ihr Verhalten?"
+tittel: "Katze im Traum: schwarz, aggressiv oder zutraulich"
 slug: katze
 nb_slug: katt
 de_slug: katze
 kategori: tiere
-kortbeskrivelse: "Hast du von einer Katze geträumt? Sie symbolisiert Intuition, Freiheit und das Unbekannte — eine schwarze Katze bedeutet jedoch etwas anderes. Die Deutungen."
+kortbeskrivelse: "Eine Katze im Traum steht oft für Eigensinn, Intuition oder etwas Undurchschaubares. Was eine schwarze, aggressive und zutrauliche Katze bedeuten."
 relaterte:
   - hund
   - spinne
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Katzen werden oft als Symbol für Intuition und die geheimnisvolle Seite des Verstandes gesehen."
   - "Eine Katze kann jemanden in deinem Leben darstellen, den du schwer einschätzen kannst."
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/katt.jpg
 author: 'default'
 ---
@@ -26,6 +26,10 @@ Katzen faszinieren Menschen seit Jahrtausenden — von den heiligen Katzen des a
 Wenn eine Katze in deinem Traum erscheint, kann sie eine große Bandbreite möglicher Bedeutungen tragen. Sie kann für deine eigene Unabhängigkeit stehen, für deine Intuition, für weibliche Energie oder für eine Beziehung, in der du dir über die Motive der anderen Person unsicher bist. Wie immer geben der Kontext und die Gefühle im Traum die besten Hinweise auf die richtige Deutung.
 
 ---
+
+## Katze im Traum: schwarz, aggressiv, zutraulich
+
+Die schwarze Katze ist die bekannteste Variante und zugleich die am stärksten missverstandene. In Teilen Europas gilt sie als Unglück, in anderen als Schutz — die Deutung hängt stärker davon ab, womit man aufgewachsen ist, als von einem festen Symbol. Eine aggressive oder kratzende Katze wird meist als etwas gelesen, das sich nicht zähmen lässt, manchmal in einer anderen Person, häufiger in einem selbst. Eine zutrauliche Katze, die Nähe sucht, steht oft für Intuition, der man gerade wieder traut. Katzen gelten in der Traumdeutung als Bild für das Eigensinnige, das sich nicht erklären lässt.
 
 ## Das unlesbare Wesen: was die Katze widerspiegelt
 

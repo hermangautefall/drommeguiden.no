@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a baby boy or girl — what does it mean?"
+tittel: "Dreaming of a baby boy or girl: what it can mean"
 slug: baby-gender
 kategori: people
-kortbeskrivelse: "Dreamed about a baby and wondered whether the sex means something? A baby boy and a baby girl in dreams mirror different sides of something new arriving."
+kortbeskrivelse: "Dreaming of a baby boy or girl is common, and rarely a prediction. What the gender in the dream can reflect, whether or not you are pregnant."
 relaterte:
   - pregnant
   - birth
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "A baby girl mirrors feminine, intuitive new energy — something inward and creative"
   - "The baby's sex points to which side of yourself is coming into being"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/baby-gutt.jpg
 nb_slug: baby-gutt
 sv_slug: baby-pojke

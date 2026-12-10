@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of menstruation — what does it mean?"
+tittel: "Menstruation in dreams: blood, periods and renewal"
 slug: menstruation
 kategori: body
-kortbeskrivelse: "Dreamed about menstruation? These dreams are more common than people think — and they're about cycles, renewal, and the body's wisdom, not about loss."
+kortbeskrivelse: "Dreaming of menstruation can point to renewal, release or something ending — what menstrual blood, periods and the spiritual reading may mean."
 relaterte:
   - blood
   - pregnant
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Creative power and vitality — menstruation as the rhythm of life itself"
   - "A natural ending that makes room for something new — a clearing, and a fresh start"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/menstruasjon.jpg
 nb_slug: menstruasjon
 sv_slug: menstruation

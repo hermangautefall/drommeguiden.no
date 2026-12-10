@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a pig — what does it mean?"
+tittel: "Pigs in dreams: abundance, appetite and what they signal"
 slug: pig
 kategori: animals
-kortbeskrivelse: "Dreamed about a pig? Pigs in dreams symbolise abundance, intelligence, and what we hide — here's what the dream might mean for you right now."
+kortbeskrivelse: "Dreaming of a pig can point to abundance, appetite or something you judge in yourself. What a clean, a dirty and a wild pig may each suggest."
 relaterte:
   - money
   - naked
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Intelligence and curiosity that goes unrecognised"
   - "Something you're hiding or ashamed of is coming into view"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/gris.jpg
 nb_slug: gris
 sv_slug: gris
@@ -24,6 +24,10 @@ author: 'default'
 In the Chinese zodiac, the pig is the sign of abundance and prosperity, while in everyday English the word carries associations of mess or excess. The pig carries this same tension straight into dream symbolism: something abundant, vital, and quietly shameful all at once.
 
 Interestingly, the pig is one of the most intelligent and curious animals we keep — a trait that rarely gets acknowledged in its popular symbolism.
+
+## Pigs in dreams: clean, dirty and wild
+
+A well-fed, calm pig is most often read as abundance — enough of something, sometimes more than enough. A dirty pig or a pigsty usually points somewhere less comfortable: a habit, an appetite or a situation you judge in yourself more harshly than you would in anyone else. A wild pig or boar changes the register again, towards something that will not be managed or contained. Pigs carry very different meanings across cultures, from luck to disgrace, so what the animal meant to you growing up matters more here than any fixed interpretation.
 
 ## Abundance, intelligence, and cultural shame
 

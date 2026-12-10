@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einer Toilette — Loslassen oder Kontrollverlust?"
+tittel: "Toilette im Traum: verstopft, schmutzig oder ohne Wände"
 slug: toilette
 nb_slug: toalett
 de_slug: toilette
 kategori: orte
-kortbeskrivelse: "Hast du von einer Toilette geträumt? Toilettenträume sind häufig und handeln oft vom Loslassen oder vom Verlust der Kontrolle — hier, was sie bedeuten können."
+kortbeskrivelse: "Von einer Toilette zu träumen steht oft für Loslassen oder fehlende Privatsphäre. Was eine überlaufende, schmutzige oder offene Toilette bedeuten kann."
 relaterte:
   - haus
   - nackt-sein
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Privatsphäre und Grenzen — etwas Privates wird bloßgestellt"
   - "Ein körperliches Signal — dein Körper versucht, dich zu erreichen"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/toalett.jpg
 author: 'default'
 ---

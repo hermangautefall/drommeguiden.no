@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming about a rat — what does it mean?"
+tittel: "Rats in dreams: fear, betrayal and hidden worry"
 slug: rat
 kategori: animals
-kortbeskrivelse: "Dreamed about a rat? Rats in dreams are about fear, decay, and hidden threats — here are the most common interpretations of what it means."
+kortbeskrivelse: "Dreaming of rats often points to a worry you have not named, or someone you do not trust. What one rat, many rats and a rat bite can each mean."
 relaterte:
   - mouse
   - house
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Something you experience as dirty, dishonest, or rotten"
   - "A fear of illness, contagion, or something negative spreading"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/rotte.jpg
 nb_slug: rotte
 sv_slug: ratta
@@ -22,6 +22,10 @@ author: 'default'
 ## What does it mean to dream about a rat?
 
 Few animals trigger quite as immediate a sense of disgust as a rat showing up in a dream — the small grey shape that moves along the edge of your vision and disappears before you can properly react. It carries connotations of decay, [illness](/en/dreams/illness/), betrayal, and whatever hides in the dark. Almost no one dreams about rats with any pleasure. These dreams tend to stick, and they nearly always carry a message worth paying attention to.
+
+## Rats in dreams: one rat, many rats and a bite
+
+A single rat is usually read as one specific worry — something small, concrete and not yet named. Many rats change the feeling entirely: a problem that has multiplied while you were not watching, often financial or domestic. A rat bite is the sharpest version and tends to connect to betrayal, or to a suspicion about someone you have not yet allowed yourself to voice. Rats carry strong cultural baggage, and in some traditions they mean resourcefulness rather than threat. Which one your dream meant usually shows in whether you woke with disgust or simply unease.
 
 ## Common rat dreams and what they mean
 

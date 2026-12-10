@@ -1,10 +1,10 @@
 ---
-tittel: "Träume vom Verlieren — wovor hast du wirklich Angst?"
+tittel: "Etwas verlieren im Traum: Handy, Tasche, Portemonnaie"
 slug: etwas-verlieren
 nb_slug: miste-noe
 de_slug: etwas-verlieren
 kategori: ereignisse
-kortbeskrivelse: "Hast du davon geträumt, etwas zu verlieren? Schlüssel, Portemonnaie oder Handy zu verlieren spiegelt oft die Angst vor Kontroll- oder Identitätsverlust."
+kortbeskrivelse: "Etwas im Traum zu verlieren hat selten mit dem Gegenstand zu tun. Was ein verlorenes Handy, eine Tasche oder ein Portemonnaie bedeuten können."
 relaterte:
   - fallen
   - haus
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Ein Gefühl, Identität, Sicherheit oder Zugehörigkeit zu verlieren"
   - "Etwas, an dem du festhältst, droht dir zu entgleiten"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/miste-noe.jpg
 author: 'default'
 ---

@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einem Zug — bist du auf dem richtigen Gleis?"
+tittel: "Zug im Traum: fahren, verpassen und aussteigen"
 slug: zug
 nb_slug: tog
 de_slug: zug
 kategori: orte
-kortbeskrivelse: "Hast du von einem Zug geträumt? Der Zug ist ein klassisches Symbol für die Richtung und das Tempo deines Lebens — hier die häufigsten Deutungen eines Zugtraums."
+kortbeskrivelse: "Ein Zug im Traum steht oft für einen Lebensweg, den andere mitbestimmen. Was Zugfahren, einen Zug verpassen und das Aussteigen bedeuten können."
 relaterte:
   - fallen
   - auto
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Eine Angst, etwas zu verpassen oder zu spät zu kommen"
   - "Die Reise deines Lebens und die Richtung, die du gewählt hast, werden erkundet"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/tog.jpg
 author: 'default'
 ---
@@ -26,6 +26,10 @@ Der Zug ist eines der klassischsten Reisesymbole der Traumwelt — und anders al
 Zugträume schicken dich auf eine Reise — und die Frage, die der Traum oft stellt, lautet: Sitzt du im richtigen Zug?
 
 ---
+
+## Zug im Traum: fahren, verpassen, aussteigen
+
+Im Zug zu sitzen und zu fahren wird meist als Lebensweg gelesen, auf dem andere die Richtung mitbestimmen — man bewegt sich, sitzt aber nicht am Steuer. Einen Zug zu verpassen ist die Variante, nach der am häufigsten gesucht wird, und sie trägt selten eine Katastrophe in sich. Meist geht es um eine Gelegenheit, über die man noch nachdenkt, oder um die Sorge, zu spät zu sein. Auszusteigen ist die dritte Variante und wird oft übersehen: eine bewusste Entscheidung, etwas zu verlassen, das weiterläuft. Ob der Zug sich gut oder bedrängend anfühlte, sagt mehr als das Ziel.
 
 ## Auf dem richtigen Gleis — oder nicht
 

@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of money — what does it mean?"
+tittel: "Money in dreams: worth, loss and finding cash"
 slug: money
 kategori: objects
-kortbeskrivelse: "Dreamed about money? Money dreams are rarely about actual finances — they often mirror your values, self-worth, and a sense of lack or plenty."
+kortbeskrivelse: "Dreaming of money is rarely about money. What finding cash, losing it and being given money can say about worth, security and what you value."
 relaterte:
   - house
   - exam
@@ -11,7 +11,7 @@ tolkninger_kort:
   - "A sense of scarcity or abundance you're experiencing in life right now"
   - "Power, control, and resources — who has them and who doesn't"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/penger.jpg
 nb_slug: penger
 sv_slug: pengar
@@ -23,6 +23,10 @@ author: 'default'
 Money is one of the most emotionally loaded symbols in modern life — it represents security, freedom, power, worth, and status, all at once. Dreaming about money is extremely common, and the dreams can vary wildly: you find a pile of banknotes, you lose your wallet, you're broke, you're rich. What does it mean?
 
 The surprising thing is that money dreams almost never turn out to be about actual money. They're about what money represents — and that's usually something far more personal.
+
+## Money in dreams: finding, losing and being given money
+
+Finding money is usually read as recognising something you already have — a resource, a capacity, occasionally an opportunity you had overlooked. Losing money points the other way, and more often concerns security than finance: the sense that something steady has started to slip. Being given money is the most layered of the three, because it introduces someone else. It can mean support, but it can equally mean obligation, depending on how the giving felt. Money in dreams almost never forecasts money. It is the closest image the mind has for worth.
 
 ## Who has it, and who owes
 

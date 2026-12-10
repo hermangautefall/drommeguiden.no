@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of gold — what does it mean?"
+tittel: "Gold in dreams: value, greed and what you treasure"
 slug: gold
 kategori: objects
-kortbeskrivelse: "Dreamed about gold? Gold in dreams symbolises the most valuable things in your life — here are the most common interpretations of what it means."
+kortbeskrivelse: "Dreaming of gold can point to worth, something precious, or greed. What finding gold, wearing gold jewellery and losing gold may each suggest."
 relaterte:
   - money
   - ring
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "The core substance of the Self — what's genuine and authentic in you"
 bilde: /bilder/symboler/gull.jpg
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 nb_slug: gull
 sv_slug: guld
 author: 'default'
@@ -21,6 +21,10 @@ author: 'default'
 ## What does it mean to dream about gold?
 
 Gold isn't just a precious metal — it's one of human culture's strongest symbols of the ultimate, the lasting and the genuine. It doesn't rust, it doesn't fade, it keeps its shine through everything. In the dream world, gold is rarely literal. It's an image of what's most valuable — and the question is always what that is for you.
+
+## Gold in dreams: finding it, wearing it, losing it
+
+Finding gold is the most common version and is usually read as recognising worth — sometimes in a situation, more often in yourself. Gold jewellery shifts the meaning towards what you display: value meant to be seen, or a connection you wear. Losing gold tends to be the most charged of the three, and it rarely concerns money. It generally points to something precious that feels at risk. Across traditions gold carries both purity and greed, so the feeling in the dream does more work than the metal. Relief and unease mean different things here.
 
 ## Real worth and what you strive for
 

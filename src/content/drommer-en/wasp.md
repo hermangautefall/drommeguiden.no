@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a wasp — what does it mean?"
+tittel: "Wasps in dreams: anger, threat and being stung"
 slug: wasp
 kategori: animals
-kortbeskrivelse: "Dreamed of a wasp? Wasps in dreams often symbolize irritation and aggression — here are the most common interpretations of what it can mean."
+kortbeskrivelse: "Dreaming of wasps often points to irritation, a threat you sense, or anger you are holding back. What being stung or chased by wasps can mean."
 relaterte:
   - spider
   - snake
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "An aggression — your own or someone else's — is at play"
   - "A warning about something that can sting if you're not careful"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/veps.jpg
 nb_slug: veps
 sv_slug: geting

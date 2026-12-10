@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a mountain — what does it mean?"
+tittel: "Mountains in dreams: climbing, summits and obstacles"
 slug: mountain
 kategori: places
-kortbeskrivelse: "Dreamed about a mountain? Mountains in dreams often symbolise goals, challenges, and spiritual striving. Explore the most common interpretations here."
+kortbeskrivelse: "Dreaming of mountains often points to a challenge ahead or one behind you. What climbing, reaching the summit and the spiritual reading can mean."
 relaterte:
   - flying
   - forest
@@ -13,7 +13,7 @@ tolkninger_kort:
   - "Obstacles and setbacks you have to push through"
   - "Spiritual growth, perspective, and achievement"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/fjell.jpg
 nb_slug: fjell
 sv_slug: berg
@@ -25,6 +25,10 @@ author: 'default'
 The mountain is one of the most universal dream symbols — it appears in myths, religious texts, and fairy tales around the world. In mountain countries they also hold a more personal place: part of the everyday landscape and a piece of collective identity. When a mountain shows up in your dreams, it's rarely just about geography. It tends to point to something bigger — ambition, challenge, or a longing for perspective and meaning.
 
 ---
+
+## Mountains in dreams: climbing, the summit and the spiritual reading
+
+Climbing is the most common version, and it usually tracks effort: something demanding that you are in the middle of rather than finished with. Reaching the summit shifts the meaning towards perspective — seeing where you have been, sometimes with relief and sometimes with the flat feeling that follows a long push. The spiritual reading many people look for treats the mountain as a meeting point between the ordinary and something larger. All three can be true of one dream. What matters more is whether the climb felt possible or hopeless.
 
 ## The summit — and the view when you turn around
 

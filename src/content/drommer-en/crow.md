@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a crow — what does it mean?"
+tittel: "Crows in dreams: omens, messages and what they mean"
 slug: crow
 kategori: animals
-kortbeskrivelse: "Dreamed about a crow? The crow in dreams is a symbol of wisdom, change, and the mysterious. Explore the most common interpretations and what it means."
+kortbeskrivelse: "Dreaming of a crow is often read as an omen, but it can also mean insight or change. What one crow, many crows and a calling crow can suggest."
 relaterte:
   - wolf
   - forest
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Hidden wisdom or intuition trying to reach you"
   - "Something in your life needs your attention"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/krage.jpg
 nb_slug: krage
 sv_slug: kraka

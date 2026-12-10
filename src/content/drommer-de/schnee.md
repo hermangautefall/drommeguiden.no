@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von Schnee — Stille oder Kälte?"
+tittel: "Schnee im Traum: Stille, Kälte und Neuanfang"
 slug: schnee
 nb_slug: sno
 de_slug: schnee
 kategori: natur
-kortbeskrivelse: "Hast du von Schnee geträumt? Schnee im Traum steht oft für Reinheit, Stille und Ruhe — kann aber auch auf Kälte und Isolation hindeuten. Hier die Deutungen."
+kortbeskrivelse: "Von Schnee zu träumen kann für Ruhe, Erstarrung oder einen klaren Neuanfang stehen. Was frischer Schnee, Schneefall und Schmelzen bedeuten können."
 relaterte:
   - meer
   - ertrinken
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Etwas ist eingefroren — Gefühle, eine Situation, oder eine Beziehung"
   - "Reinheit, ein Neuanfang, und ein leeres Blatt vor dir"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/sno.jpg
 author: 'default'
 ---

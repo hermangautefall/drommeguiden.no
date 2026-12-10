@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einem Hund — treue Seele oder Warnsignal?"
+tittel: "Hund im Traum: weggelaufen, gebissen oder zutraulich"
 slug: hund
 nb_slug: hund
 de_slug: hund
 kategori: tiere
-kortbeskrivelse: "Hast du von einem Hund geträumt? Hunde symbolisieren Loyalität, Freundschaft und Schutz — ein aggressiver Hund weist auf etwas ganz anderes hin. Die Deutungen."
+kortbeskrivelse: "Ein Hund im Traum steht oft für Treue, Schutz oder eine Bedrohung aus der Nähe. Was ein weggelaufener, beißender und zutraulicher Hund bedeuten."
 relaterte:
   - katze
   - spinne
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Ein aggressiver Hund kann auf eine Bedrohung oder einen Konflikt in einer engen Beziehung hinweisen."
   - "Hunde können deine Instinkte und die intuitive Seite deiner selbst darstellen."
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hund.jpg
 author: 'default'
 ---
@@ -26,6 +26,10 @@ Hunde begleiten Menschen seit Jahrtausenden, und die Bindung zwischen uns reicht
 Hunde in Träumen können vieles darstellen — von den positivsten Seiten menschlicher Beziehungen bis hin zu ursprünglicheren Instinkten und Gefühlen, die wir auf Abstand halten. Der Schlüssel zur Deutung liegt darin, wie sich der Hund verhalten hat, wie du dich im Traum gefühlt hast, und was gerade in deinem Leben geschieht.
 
 ---
+
+## Hund im Traum: weggelaufen, gebissen, zutraulich
+
+Ein weggelaufener Hund ist die Variante, nach der am häufigsten gesucht wird. Sie wird meist als Verlust von etwas Vertrautem gelesen — eine Bindung, eine Gewohnheit, ein Stück Sicherheit, das sich entzogen hat. Ein Hund, der beißt, zeigt in eine andere Richtung: eine Bedrohung aus der Nähe, oft von jemandem, dem man eigentlich vertraut hat. Ein zutraulicher Hund ist die schlichteste der drei Varianten und bedeutet meist das, wonach er aussieht — Treue, Nähe, Schutz. Weil Hunde so vertraut sind, greifen diese Träume stark auf die eigene Geschichte zurück. Ein Hund, vor dem man als Kind Angst hatte, bedeutet etwas anderes als einer, den man geliebt hat.
 
 ## Der Wachhund-Instinkt
 

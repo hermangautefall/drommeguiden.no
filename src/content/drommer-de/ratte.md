@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von einer Ratte — verborgene Bedrohung oder Verrat?"
+tittel: "Ratten im Traum: Angst, Verrat und heimliche Sorgen"
 slug: ratte
 nb_slug: rotte
 de_slug: ratte
 kategori: tiere
-kortbeskrivelse: "Hast du von einer Ratte geträumt? In Träumen dreht sich die Ratte um Angst, Verfall und verborgene Bedrohungen — hier die häufigsten Deutungen dieses Symbols."
+kortbeskrivelse: "Von Ratten zu träumen deutet oft auf eine Sorge hin, die noch keinen Namen hat. Was eine Ratte, viele Ratten und ein Rattenbiss bedeuten können."
 relaterte:
   - untreue
   - haus
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Etwas, das du als schmutzig, unehrlich oder verdorben empfindest"
   - "Eine Angst vor Krankheit, Ansteckung, oder davor, dass sich etwas Negatives ausbreitet"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/rotte.jpg
 author: 'default'
 ---

@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming about an old friend — what does it mean?"
+tittel: "Dreaming of an old friend: memory, loss and change"
 slug: old-friend
 kategori: people
-kortbeskrivelse: "Dreamed about someone you haven't seen in years? Dreams about old friends are about the past and something you miss — here's what it can mean."
+kortbeskrivelse: "Dreaming of an old friend often says more about you than them. What it can reflect about a part of your past, and change you are going through."
 relaterte:
   - deceased-person
   - ex
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "An unresolved situation from the past is asking to be processed"
   - "Your current situation is echoing something from back then"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/gammel-venn.jpg
 nb_slug: gammel-venn
 sv_slug: gammal-van
@@ -24,6 +24,10 @@ author: 'default'
 Suddenly they're there again — someone you haven't thought about in years, as if they never left. Dreams about old friends are among the most nostalgic and moving dreams we have, and they tend to leave behind a sharp sense of longing — not just for the person, but for something about the period of life they belonged to.
 
 It's rarely random who shows up.
+
+## Dreaming of an old friend: the three versions people ask about
+
+Dreaming of a friend you have lost touch with is usually a dream about time rather than about them. The person stands in for a version of you that existed when you knew them. If the dream was warm, it often arrives during change, the mind reaching for a period when things felt clearer. If it was awkward or unresolved, there may be something unfinished, though not necessarily with that person. And the question people most want answered — whether it means they are thinking of you — has no evidence behind it. The dream is yours.
 
 ## Missing a time, or a quality
 

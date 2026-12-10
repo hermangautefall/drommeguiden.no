@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of fingernails — what does it mean?"
+tittel: "Nails in dreams: fingernails, breaking and growth"
 slug: nails
 kategori: body
-kortbeskrivelse: "Dreamed about your fingernails? Nails in dreams speak to boundaries, protection, and control over how you present yourself — what you hold onto, and let go."
+kortbeskrivelse: "Dreaming of nails can point to health, appearance or protection. What breaking, long or dirty fingernails may each suggest about how you feel."
 relaterte:
   - hands
   - teeth
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Control and grip — what are you holding onto, and what's holding onto you?"
   - "Outward expression and self-presentation — nails are visible to the world"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/nagle.jpg
 nb_slug: nagle
 sv_slug: naglar

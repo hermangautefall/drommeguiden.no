@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a crocodile — what does it mean?"
+tittel: "Crocodiles in dreams: hidden threat and sudden danger"
 slug: crocodile
 kategori: animals
-kortbeskrivelse: "Dreamed about a crocodile? It symbolises hidden danger, patience, and ancient survival power — here's what the dream might mean for you right now."
+kortbeskrivelse: "Dreaming of a crocodile often points to a danger you sense but cannot see. What a still, a chasing and an attacking crocodile can each mean."
 relaterte:
   - snake
   - shark
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Something or someone waiting patiently for a weakness"
   - "Your own ability to adapt and survive difficult circumstances"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/krokodille.jpg
 nb_slug: krokodille
 sv_slug: krokodil

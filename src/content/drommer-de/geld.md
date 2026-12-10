@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von Geld — was verrät das über deinen Selbstwert?"
+tittel: "Geld im Traum: finden, verlieren und was es bedeutet"
 slug: geld
 nb_slug: penger
 de_slug: geld
 kategori: gegenstaende
-kortbeskrivelse: "Hast du von Geld geträumt? Geldträume drehen sich selten um Finanzen — sie spiegeln oft deine Werte, deinen Selbstwert und ein Gefühl von Mangel oder Fülle."
+kortbeskrivelse: "Von Geld zu träumen geht selten um Geld. Was Geld finden, Geld verlieren und geschenktes Geld über Wert, Sicherheit und Sorgen sagen können."
 relaterte:
   - haus
   - ring
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Ein Gefühl von Mangel oder Fülle, das du gerade im Leben erlebst"
   - "Macht, Kontrolle und Ressourcen — wer sie hat und wer nicht"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/penger.jpg
 author: 'default'
 ---

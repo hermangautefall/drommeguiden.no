@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of a breast — what does it mean?"
+tittel: "Breasts in dreams: nurture, exposure and the body"
 slug: breast
 kategori: body
-kortbeskrivelse: "Dreamed about a breast? This dream is rarely about sexuality — it's one of the deepest symbols of nourishment, care, and life-giving strength."
+kortbeskrivelse: "Dreaming of breasts is more often about care and vulnerability than sex. What exposure, touch and the spiritual reading can each suggest to you."
 relaterte:
   - mother
   - baby
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Vulnerability and intimacy — showing the most protected part of yourself"
   - "The core symbol of the mother archetype — life-giving strength and feminine power"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/bryst.jpg
 nb_slug: bryst
 sv_slug: brost
@@ -24,6 +24,10 @@ author: 'default'
 The breast is one of the most emotionally charged symbols in the human imagination — and one of the most misread in a dream context. The immediate assumption is sexual. That's rarely the whole picture.
 
 The breast in a dream draws on one of the deepest and oldest archetypal images we have: the nourishing mother, the source of life and care. It's this symbol that gets activated — well before anything erotic.
+
+## Breasts in dreams: the three versions people ask about
+
+Exposure is the most common — being uncovered, or noticing that you are, often in front of other people. It usually reads as vulnerability rather than anything sexual: being seen before you chose to be. Touch is the second, and it tends to point at closeness and who is allowed near, which can feel comforting or intrusive depending on the dream. The third is the spiritual reading, which across several traditions links breasts to nurture and care, either given or wanted. Dreams about the body are often about how safe you feel in it.
 
 ## Giving nourishment, and being vulnerable
 

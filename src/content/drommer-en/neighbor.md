@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of your neighbor — what does it mean?"
+tittel: "Dreaming about your neighbour: boundaries and closeness"
 slug: neighbor
 kategori: people
-kortbeskrivelse: "Dreamed about your neighbor? Neighbors speak to close community, boundaries, and the normative — here's what it means how they behaved in the dream."
+kortbeskrivelse: "Dreaming about a neighbour often has little to do with them. What it can say about boundaries, privacy and the people who live close to you."
 relaterte:
   - house
   - stranger
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Boundaries between what's yours and what belongs to others"
   - "Something in your immediate surroundings that needs attention"
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/nabo.jpg
 nb_slug: nabo
 sv_slug: granne

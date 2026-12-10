@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of an elephant — what does it mean?"
+tittel: "Elephants in dreams: strength, memory and quiet warning"
 slug: elephant
 kategori: animals
-kortbeskrivelse: "Dreamed about an elephant? The elephant in dreams symbolises memory, wisdom and patience — but also something heavy you're carrying. Read on."
+kortbeskrivelse: "Dreaming of an elephant is often read as strength, long memory or a burden carried calmly. What a charging, calm or baby elephant can each mean."
 relaterte:
   - bear
   - hands
@@ -11,7 +11,7 @@ tolkninger_kort:
   - "You're carrying something heavy — a burden, a memory or a responsibility"
   - "Strength used with care and wisdom"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/elefant.jpg
 nb_slug: elefant
 sv_slug: elefant

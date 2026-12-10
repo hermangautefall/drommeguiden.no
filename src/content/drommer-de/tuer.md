@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von Türen — gehst du hindurch oder nicht?"
+tittel: "Tür im Traum: offen, verschlossen oder nicht zu schließen"
 slug: tuer
 nb_slug: dor
 de_slug: tuer
 kategori: orte
-kortbeskrivelse: "Von einer Tür geträumt? Türen gehören zu den wichtigsten Symbolen für Übergang und Entscheidung — hier sind die häufigsten Deutungen dazu."
+kortbeskrivelse: "Eine Tür im Traum steht oft für einen Übergang oder eine Entscheidung. Was eine offene, verschlossene und eine nicht schließbare Tür bedeuten können."
 relaterte:
   - haus
   - treppe
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Etwas ist dir verschlossen — oder du hältst selbst etwas verschlossen"
   - "Die Grenze zwischen Vertrautem und Unbekanntem, Sicherem und Neuem"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/dor.jpg
 author: 'default'
 ---
@@ -29,6 +29,10 @@ zu träumen ist fast nie zufällig.
 
 Es ist nie bloß eine Tür. Es ist eine Entscheidung, eine Möglichkeit, eine
 Grenze — und die Frage, ob du hindurchgehst oder nicht.
+
+## Tür im Traum: offen, verschlossen, nicht zu schließen
+
+Eine offene Tür wird meist als Möglichkeit gelesen, die bereits besteht — etwas, das man betreten könnte und vielleicht noch nicht tut. Eine verschlossene Tür ist die häufigere Variante und trägt oft Frustration: ein Weg, der sich nicht öffnen lässt, oder eine Entscheidung, die nicht bei einem selbst liegt. Die dritte Variante, eine Tür, die sich nicht schließen lässt, ist die unruhigste von allen. Sie wird meist mit fehlender Abgrenzung verbunden — etwas oder jemand, das nicht draußen bleiben will. Türen markieren im Traum fast immer einen Übergang, nicht einen Ort.
 
 ## Offen, geschlossen oder verschlossen — und wer davorstand
 

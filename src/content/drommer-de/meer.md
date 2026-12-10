@@ -1,10 +1,10 @@
 ---
-tittel: "Träume vom Meer — ruhige See oder aufgewühlte Gefühle?"
+tittel: "Meer im Traum: klares Wasser, Wellen und Strand"
 slug: meer
 nb_slug: hav
 de_slug: meer
 kategori: wasser
-kortbeskrivelse: "Hast du vom Meer geträumt? Das Meer im Traum steht oft für Gefühle, das Unbewusste, und die großen Strömungen des Lebens. Entdecke hier die Deutungen."
+kortbeskrivelse: "Das Meer im Traum steht oft für Gefühle, die größer sind als man selbst. Was klares Wasser, hohe Wellen und der ruhige Strand bedeuten können."
 relaterte:
   - ertrinken
   - fallen
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Ein ruhiges Meer wird oft als innerer Frieden und emotionales Gleichgewicht gedeutet."
   - "Ein stürmisches Meer kann auf Unruhe, überwältigende Gefühle, oder Konflikt hindeuten."
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hav.jpg
 author: 'default'
 ---
@@ -26,6 +26,10 @@ Das Meer ist eines der kraftvollsten und wiederkehrendsten Symbole in der Traumw
 Viele Menschen, die vom Meer träumen, sagen, der Traum habe sich lebendiger angefühlt als gewöhnlich — als könnte der Körper das Salz und den Wind wirklich spüren. Das ist kein Zufall. Das Meer spricht etwas tief in uns an.
 
 ---
+
+## Meer im Traum: klares Wasser, Wellen und der Strand
+
+Klares, ruhiges Wasser wird meist als emotionale Klarheit gelesen — eine Phase, in der sich die Dinge weit genug gesetzt haben, um den Grund zu sehen. Hohe Wellen zeigen in die andere Richtung: Gefühle, die schneller kommen, als man sie aufnehmen kann, oft verbunden mit etwas, das man ohnehin schon auf sich zukommen sieht. Der Strand ist die dritte Variante und hat eine eigene Bedeutung — die Grenze zwischen dem Vertrauten und dem Weiten, oft ein Zögern. Das Meer meint im Traum fast nie Wasser. Es meint die Größe des Gefühls.
 
 ## Die Oberfläche: was sichtbar ist
 

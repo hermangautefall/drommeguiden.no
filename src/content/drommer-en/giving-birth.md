@@ -1,14 +1,14 @@
 ---
-tittel: "Dreaming of giving birth — what does it mean?"
+tittel: "Giving birth in a dream: new starts, fear and change"
 slug: giving-birth
 kategori: body
-kortbeskrivelse: "Dreamed about giving birth? Birth in a dream is one of the most powerful symbols there is — something new and whole reaching the light, however hard it is."
+kortbeskrivelse: "Dreaming of giving birth rarely predicts pregnancy. What it can say about a new beginning, something you are creating, and the fear that comes with it."
 relaterte:
   - pregnant
   - baby
   - birth
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 tolkninger_kort:
   - "Something new in your life is ready to manifest — it's on its way into the world"
   - "A painful but necessary transition — transformation takes effort"

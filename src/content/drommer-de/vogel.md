@@ -1,10 +1,10 @@
 ---
-tittel: "Träume von Vögeln — Freiheit oder eine Botschaft?"
+tittel: "Vogel im Traum: im Zimmer, fliegend oder gefangen"
 slug: vogel
 nb_slug: fugl
 de_slug: vogel
 kategori: tiere
-kortbeskrivelse: "Hast du von einem Vogel geträumt? Vögel stehen in Träumen für Freiheit, die Seele und Botschaften — hier die häufigsten Deutungen dieses Symbols."
+kortbeskrivelse: "Ein Vogel im Traum steht oft für Freiheit, Botschaft oder Sehnsucht. Was ein Vogel im Zimmer, ein auffliegender und ein gefangener Vogel bedeuten."
 relaterte:
   - fliegen
   - kraehe
@@ -14,7 +14,7 @@ tolkninger_kort:
   - "Eine Botschaft ist unterwegs — von deiner Intuition oder von etwas Größerem"
   - "Die Seele in Bewegung — etwas in dir strebt nach dem Höheren"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/fugl.jpg
 author: 'default'
 ---

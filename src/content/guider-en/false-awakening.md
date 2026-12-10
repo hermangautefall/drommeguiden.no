@@ -1,13 +1,13 @@
 ---
-tittel: "False awakening — when you think you're awake, but you're still dreaming"
+tittel: "False awakening: waking up inside a dream, explained"
 slug: false-awakening
 bilde: /bilder/guider/falsk-oppvakning.jpg
 nb_slug: falsk-oppvakning
 sv_slug: falskt-uppvaknande
-kortbeskrivelse: "A false awakening is one of the most disorienting dream experiences there is. Here is what happens, why it happens, and what you can do about it."
+kortbeskrivelse: "A false awakening is dreaming you have woken up. Why it happens, how it links to sleep paralysis and lucid dreams, and what to do when it loops."
 leseminutter: 8
 dato: 2026-03-18
-oppdatert: 2026-08-25
+oppdatert: 2026-12-10
 author: 'default'
 ---
 

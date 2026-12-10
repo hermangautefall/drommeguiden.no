@@ -1,8 +1,8 @@
 ---
-tittel: "Dreaming of horses — what does it mean?"
+tittel: "Horses in dreams: freedom, power and running away"
 slug: horse
 kategori: animals
-kortbeskrivelse: "Dreamed about a horse? In dreams, the horse often symbolises freedom, power and life force. Explore the most common interpretations of what it means."
+kortbeskrivelse: "Dreaming of horses often points to freedom, drive or something you cannot control. What a running, white or injured horse can each suggest to you."
 relaterte:
   - wolf
   - mountain
@@ -12,7 +12,7 @@ tolkninger_kort:
   - "A strong inner drive or life force is trying to express itself"
   - "The balance between control and your wilder side is in focus"
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-10
 bilde: /bilder/symboler/hest.jpg
 nb_slug: hest
 sv_slug: hast
