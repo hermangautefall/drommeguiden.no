@@ -27,6 +27,7 @@ Dette er endret:
 | 10 | 4.3 sin hreflang-sjekk er utført | `symbol-alternates.ts` håndterer det allerede |
 | 11 | Ny 5.0: grunnlinjen settes på nytt | Bot-sperren fjerner 14 % av brukerne midt i planen |
 | 12 | 5.1 sjekker hva Google faktisk viser | Google skriver ofte om titler |
+| 13 | Testgruppen velges blant ikke-sensitive sider | Ni av 15 tyske toppsider er `sensitivt`. Regel 9 ville latt tysk stå igjen med tre målbare sider per arm. |
 
 ---
 
@@ -162,10 +163,25 @@ Be så Herman om listen fra Search Console (Sider → «Ikke funnet (404)» → 
 
 Hent sidedata fra Search Console for perioden 7. september–6. desember 2026. Testgruppen består av:
 
-- de 30 engelske sidene (`/en/`) med flest visninger
-- de 15 tyske sidene (`/de/`) med flest visninger
+- de 30 engelske sidene (`/en/`) med flest visninger **som ikke er `sensitivt`**
+- de 15 tyske sidene (`/de/`) med flest visninger **som ikke er `sensitivt`**
 
 Forsider og kategorisider holdes utenfor.
+
+**Endret 10. desember 2026.** Opprinnelig sto det bare «med flest visninger».
+Dataene viste at ni av de femten største tyske sidene er `sensitivt`, og
+tretten av de tretti engelske. Siden regel 9 sier at sensitive sider ikke
+skal optimaliseres for klikk, ville det utvalget gitt tysk bare tre målbare
+sider per arm. Problemet er ikke antall visninger, men at tre sider per arm
+gjør resultatet avhengig av om én enkelt side flytter seg i rangeringen —
+og plassering betyr mer for klikkrate enn tittel gjør. Ved å velge blant
+ikke-sensitive sider får tysk 8 + 7 målbare sider, og det målbare grunnlaget
+dobles: engelsk fra 153 000 til 236 000 visninger, tysk fra 18 000 til
+36 000.
+
+Sensitive sider er dermed ikke med i testen i det hele tatt. De ligger i
+kontrollgruppen. De kan få nøkterne tittelforbedringer senere som vanlig
+kvalitetsarbeid, men da utenfor målingen.
 
 **Testgruppen deles i to armer**, fordi tittel og ny seksjon ellers ikke kan skilles fra hverandre:
 
