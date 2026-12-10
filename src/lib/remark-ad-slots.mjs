@@ -30,10 +30,11 @@ export default function remarkAdSlots() {
   return function transformer(tree, file) {
     const filePath = String(file?.path || file?.history?.[0] || '');
     // Bare drommer- og sovn-kollektioner (alle språk)
-    // Droemmeartiklene har faatt affiliate-banneret i denne posisjonen
-    // (se remark-affiliate.mjs). To annonseblokker rett under hverandre
-    // ville vaert for tungt over folden, saa AdSense-slotten er tatt ut
-    // her. Bunn- og sidebar-slottene i layouten staar urort.
+    // Begrensningen til soevn stammer fra at droemmeartiklene hadde
+    // affiliate-banneret i denne posisjonen. Det er fjernet (ClickBank
+    // ga 0 kr), saa posisjonen er ledig igjen om noen vil utvide.
+    // NB: denne pluginen er ikke registrert i astro.config.mjs og
+    // kjoerer ikke. Se CLAUDE.md.
     const inSovn = /[/\\]content[/\\]sovn(?:-sv|-da|-en)?[/\\]/.test(filePath);
     if (!inSovn) return;
 

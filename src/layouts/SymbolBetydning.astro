@@ -18,7 +18,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema.astro';
 import TilDrommetydning from '../components/TilDrommetydning.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import AdSlot from '../components/AdSlot.astro';
-import AffiliateSlot from '../components/AffiliateSlot.astro';
 import HelpfulnessVote from '../components/HelpfulnessVote.astro';
 import { getCollection } from 'astro:content';
 import { defaultLang, languages, type Lang } from '../i18n/config';
@@ -209,14 +208,6 @@ const crumbs = [
               <a href={notis.lenke.url} target="_blank" rel="noopener">{notis.lenke.tekst}</a>
             )}{notis.etter}</p>
           </aside>
-        )}
-
-        {/* Ikke paa sensitive artikler. Et soevntilskudd rett under en
-            notis om krisehjelp leser som om siden selger noe til en som
-            nettopp har mistet noen. Samme regel som remark-affiliate.mjs
-            allerede foelger for annonsen inne i broedteksten. */}
-        {!sensitivt && (
-          <AffiliateSlot annonse="yusleep" format="bottom" lang={lang} />
         )}
 
         <TilDrommetydning slugs={relaterte_drommer || []} lang={lang} />
