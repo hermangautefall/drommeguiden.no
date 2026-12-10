@@ -1,5 +1,5 @@
 ---
-import { deNominativ } from '../lib/symbol-etikett';
+import { kortTittel } from '../lib/symbol-etikett';
 import Base from './Base.astro';
 import TLDRBoks from '../components/TLDRBoks.astro';
 import RelaterteBoks from '../components/RelaterteBoks.astro';
@@ -59,25 +59,7 @@ const bildeFilnavn = bilde ? bilde.split('/').pop() : undefined;
 // «Droemma om » (entall) manglet i strippelista, saa 225 av 238 svenske
 // sider hadde broedsmulen «Droemma om hund» i stedet for «Hund». De norske
 // manglet stor forbokstav.
-const displayTitle = ((t: string) => {
-  const s = t
-    .replace(/ — [^—]*\?$/, '')
-    .replace(/^Drömmar om /i, '')
-    .replace(/^Drömma om /i, '')
-    .replace(/^Drömt om /i, '')
-    .replace(/^Drømmer om /i, '')
-    .replace(/^Drømme om /i, '')
-    .replace(/^Drømt om /i, '')
-    .replace(/^Träume vom /i, '')
-    .replace(/^Träumen vom /i, '')
-    .replace(/^Träume von /i, '')
-    .replace(/^Träumen von /i, '')
-    .replace(/^(?:der|die|das|den|dem|des|ein|eine|einer|einem|einen|eines) (?=\S)/i, '')
-    .replace(/^Dreaming (?:of|about) /i, '')
-    .replace(/^Dreams about /i, '');
-  const stor = s.charAt(0).toUpperCase() + s.slice(1);
-  return lang === 'de' ? deNominativ(stor) : stor;
-})(tittel);
+const displayTitle = kortTittel(tittel, lang);
 const kategoriTittel = kategori.charAt(0).toUpperCase() + kategori.slice(1);
 const t = useTranslations(lang);
 const langConfig = languages[lang];

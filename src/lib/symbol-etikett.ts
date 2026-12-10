@@ -27,12 +27,40 @@ const HALE: Record<Lang, RegExp> = {
 };
 
 const HODE: Record<Lang, RegExp> = {
-  nb: /^Drømmer om |^Drømme om |^Drømt om /,
-  sv: /^Drömmar om |^Drömma om |^Drömt om /,
-  da: /^Drømme om |^Drømmer om |^Drømt om /,
+  nb: /^Drømmer om |^Drømme om |^Drømt om /i,
+  sv: /^Drömmar om |^Drömma om |^Drömt om /i,
+  da: /^Drømme om |^Drømmer om |^Drømt om /i,
   // Tysk: «Träume von» styrer dativ, «Träumen von» og «Vom … träumen» finnes ogsaa.
-  de: /^Träume vom |^Träumen vom |^Träume von |^Träumen von |^Vom |^Von /,
-  en: /^Dreaming (?:of|about) |^Dream about /,
+  de: /^Träume vom |^Träumen vom |^Träume von |^Träumen von |^Vom |^Von /i,
+  en: /^Dreaming (?:of|about) |^Dream about |^Dreams about /i,
+};
+
+/**
+ * Alt etter kolon.
+ *
+ * Fra desember 2026 har testsidene titler som «Cats in dreams: black cats,
+ * strays and what they mean» og «Hund im Traum: weggelaufen, gebissen oder
+ * zutraulich». Halen er varianter skrevet for soekeresultatet, ikke en del av
+ * symbolets navn. Uten denne regelen ble hele tittelen staaende som etikett i
+ * «Relaterte droemmesymboler» og i broedsmulen.
+ *
+ * Trygt fordi ingen tittel hadde kolon foer de 45 ble skrevet om: kontrollert
+ * mot alle 1 205 symboltitler i de fem samlingene.
+ */
+const KOLON = /:.*$/s;
+
+/**
+ * «… in dreams», «… im Traum», «Vom Ex träumen».
+ *
+ * Stedsangivelsen er ikke symbolet. Staar etter KOLON fordi den nye tittelformen
+ * er «Cats in dreams: …» — kolonhalen maa vekk foerst for at dette skal treffe.
+ */
+const STED: Record<Lang, RegExp> = {
+  nb: / i drømme$| i drømmen$/i,
+  sv: / i drömmen$| i drömmar$/i,
+  da: / i drømme$| i drømmen$/i,
+  de: / im Traum$| träumen$/i,
+  en: / in dreams$| in a dream$| in the dream$/i,
 };
 
 /**
@@ -112,6 +140,35 @@ export function deNominativ(s: string): string {
   return DE_KORTFORM[s] ?? DE_NOMINATIV[s] ?? s;
 }
 
+/**
+ * Symbolets korte navn, utledet av artikkelens tittel.
+ *
+ * Tre steder trengte dette og hadde hver sin kopi av reglene: denne filen,
+ * `displayTitle` i Symbol.astro og `kortNavn` i DagensSymbol.astro. Kopiene
+ * hadde drevet fra hverandre — én kjente «Dreams about», en annen «Vom», en
+ * tredje bare «vad betyder det?» og ikke det generiske spoersmaalsmoenstret.
+ * Da de 45 testsidene fikk kolontitler i desember 2026, brakk alle tre paa
+ * hver sin maate. Reglene bor her naa, og er unionen av det de tre kunne.
+ */
+export function kortTittel(
+  tittel: string,
+  lang: Lang,
+  { utenArtikkel = false }: { utenArtikkel?: boolean } = {},
+): string {
+  let s = tittel
+    .replace(HALE[lang], '')
+    .replace(KOLON, '')
+    .replace(STED[lang], '')
+    .replace(HODE[lang], '');
+  // Tysk artikkel er dativrest etter «von» og skal alltid vekk: «von einer
+  // Schlange» gir «einer Schlange». Engelsk artikkel er en del av navnet
+  // («A beach») og fjernes bare der den klumper en liste sammen.
+  if (lang === 'de') s = s.replace(ARTIKKEL_DE, '');
+  if (lang === 'en' && utenArtikkel) s = s.replace(ARTIKKEL_EN, '');
+  const stor = storForbokstav(s.trim());
+  return lang === 'de' ? deNominativ(stor) : stor;
+}
+
 const cache = new Map<Lang, Map<string, string>>();
 
 export function symbolEtiketter(lang: Lang): Map<string, string> {
@@ -129,12 +186,10 @@ export function symbolEtiketter(lang: Lang): Map<string, string> {
       }
       const rå = readFileSync(`./src/content/${MAPPE[lang]}/${fil}`, 'utf8');
       const t = rå.match(/^tittel: *"(.+)"$/m)?.[1];
-      let etikett = t
-        ? t.replace(HALE[lang], '').replace(HODE[lang], '')
-        : slug.replace(/-/g, ' ');
-      if (lang === 'en') etikett = etikett.replace(ARTIKKEL_EN, '');
-      if (lang === 'de') etikett = etikett.replace(ARTIKKEL_DE, '');
-      m.set(slug, storForbokstav(etikett));
+      // Brikkene og alfabetiske lister klumper seg under A uten dette: 95 av
+      // 215 engelske symboler het «Dreaming of a …». Broedsmulen beholder
+      // artikkelen, slik den alltid har gjort.
+      m.set(slug, t ? kortTittel(t, lang, { utenArtikkel: true }) : storForbokstav(slug.replace(/-/g, ' ')));
     }
   } catch {
     /* tom samling — boksen filtrerer uansett bort ukjente slugger */

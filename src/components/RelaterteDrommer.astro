@@ -5,6 +5,7 @@
 // men med terracotta-aksent for å vise at det er symboler.
 
 import { defaultLang, type Lang } from '../i18n/config';
+import { kortTittel } from '../lib/symbol-etikett';
 import { pathFor } from '../i18n/utils';
 
 interface Props {
@@ -26,22 +27,6 @@ const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
 const singleBadgeByLang: Record<Lang, string> = { nb: 'Drømmesymbol', sv: 'Drömsymbol', da: 'Drømmesymbol', de: 'Traumsymbol', en: 'Dream symbol' };
 
-function displayName(tittel: string): string {
-  return tittel
-    .replace(/^Drømt om /i, '')
-    .replace(/^Drømmer om /i, '')
-    .replace(/^Drömt om /i, '')
-    .replace(/^Drömt att (du |jag |)/i, '')
-    .replace(/^Drömma om /i, '')
-    .replace(/^Drömmar om /i, '')
-    .replace(/^Dreaming of /i, '')
-    .replace(/^Dreams about /i, '')
-    .replace(/ — hva betyr det.*$/i, '')
-    .replace(/ — vad betyder det.*$/i, '')
-    .replace(/ — what does it mean.*$/i, '')
-    .replace(/\?.*$/, '')
-    .trim();
-}
 ---
 
 {hasItems && (
@@ -58,7 +43,7 @@ function displayName(tittel: string): string {
         )}
         <div class="sovn-card-body">
           <span class="sovn-card-meta">{singleBadgeByLang[lang] ?? singleBadgeByLang.nb}</span>
-          <h3 class="sovn-card-title">{displayName(art.data.tittel)}</h3>
+          <h3 class="sovn-card-title">{kortTittel(art.data.tittel, lang)}</h3>
         </div>
       </a>
     ))}
