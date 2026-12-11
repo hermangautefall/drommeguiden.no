@@ -8,6 +8,11 @@ relaterte:
   - avliden-person
   - do
   - grata
+varianter:
+  - do
+  - avliden-person
+  - dod-partner
+  - doda-slaktingar
 tolkninger_kort:
   - "Dödsfallet i drömmen handlar oftare om en förändring i relationen än om personen själv."
   - "Drömmen kommer gärna när någon håller på att byta roll i ditt liv."

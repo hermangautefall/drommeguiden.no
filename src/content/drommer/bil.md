@@ -8,6 +8,8 @@ relaterte:
   - hest
   - skole
   - storm
+varianter:
+  - bil-uten-brems
 tolkninger_kort:
   - "Du reflekterer over retningen livet ditt tar"
   - "Følelsen av kontroll — eller mangel på den — er i fokus"

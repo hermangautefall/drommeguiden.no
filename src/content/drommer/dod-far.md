@@ -7,6 +7,11 @@ relaterte:
   - avdod-person
   - far
   - sjef
+varianter:
+  - dod-mor
+  - avdod-person
+  - snakke-med-avdod
+  - dode-slektninger
 tolkninger_kort:
   - "Faren i drømmen bærer ofte et blikk som vurderer — spørsmålet om du gjør det riktig."
   - "Drømmen melder seg gjerne ved beslutninger, ikke ved sorg alene."

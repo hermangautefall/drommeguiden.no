@@ -9,6 +9,11 @@ relaterte:
   - afdod-person
   - din-far
   - din-chef
+varianter:
+  - din-afdoede-mor
+  - afdod-person
+  - at-tale-med-en-afdoed
+  - afdoede-slaegtninge
 tolkninger_kort:
   - "Faren i drømmen bærer ofte et blik, der bedømmer — spørgsmålet om du gør det rigtige."
   - "Drømmen melder sig gerne ved beslutninger, ikke kun ved sorg."

@@ -8,6 +8,10 @@ relaterte:
   - utroskap
   - eksen
   - kjaereste
+varianter:
+  - utroskap
+  - vaere-utro
+  - eksen-sex
 tolkninger_kort:
   - "Utrygghet og frykt for å ikke strekke til i forholdet — ikke mistanke om utroskap"
   - "Noe i forholdet føles distansert — en lengsel etter nærere kontakt"

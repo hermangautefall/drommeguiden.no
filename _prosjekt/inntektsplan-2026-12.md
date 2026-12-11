@@ -29,6 +29,8 @@ Dette er endret:
 | 12 | 5.1 sjekker hva Google faktisk viser | Google skriver ofte om titler |
 | 13 | Testgruppen velges blant ikke-sensitive sider | Ni av 15 tyske toppsider er `sensitivt`. Regel 9 ville latt tysk stå igjen med tre målbare sider per arm. |
 | 14 | Ny kolonne `fremmedsprak_i_sok_pct`, og fase 5 leser delt på den | Hindi- og indonesisksøk står for mesteparten av visningene på sju engelske testsider |
+| 15 | 3.2 fyller `varianter:` på 42 sider, ikke 60 | Bare 42 av de 60 toppsidene har en variantside som faktisk finnes å lenke til. Resten er hull, og de ligger i `variant-gap.md`. |
+| 16 | 3.3 gjelder 7 sider, ikke 60 | 53 av de 60 hadde allerede 3+ lenker i brødteksten fra `remark-auto-link-symbols`. Flere lenker ville bare fortrengt hverandre. |
 
 ---
 
@@ -282,11 +284,19 @@ Lag en komponent som vises rett under første avsnitt på symbolsidene:
 
 - Overskrift per språk: «Vanlige varianter» (nb), «Vanliga varianter» (sv), «Almindelige varianter» (da).
 - 3–5 lenker til varianter av samme symbol, for eksempel slange → bitt av slange, mange slanger, svart slange.
+- **Plassering, besluttet 11. desember 2026:** komponenten står rett under TL;DR-boksen, ikke under første avsnitt. Brødteksten er én `<slot />`, så en innsetting midt i den måtte gått gjennom en remark-plugin som duplisert etikettoppslag, eksistensfiltrering og URL-bygging i rå HTML — og prosjektet har allerede én remark-plugin som ligger uregistrert og ikke kjører. Boksen står over folden og før artikkelen, som var hensikten. Den bruker `<p>`, ikke `<h2>`, så den ikke blir sidens første overskrift foran artikkelens egen.
 - Variantene styres av et nytt frontmatter-felt `varianter:` med en liste over slugs. Feltet er valgfritt. Uten feltet vises ikke komponenten.
 - Komponenten skal følge den eksisterende designen og ikke flytte eller skjule annonseplasseringer.
 - Legg til et GA4-hendelseskall ved klikk: `gtag('event', 'variant_klikk', {fra: <slug>, til: <slug>, sprak: <språk>})`.
 
-**Legg `varianter:` inn i skjemaet i `src/content.config.ts`** som `z.array(z.string()).optional()`. Samlingene bruker `.passthrough()`, så feltet ville virket uten — men da passerer en skrivefeil som `variantar:` stille, komponenten vises bare ikke, og på 60 sider merker du det ikke. Med feltet i skjemaet stopper bygget i stedet.
+**Legg `varianter:` inn i skjemaet i `src/content.config.ts`** som `z.array(z.string()).optional()`. Samlingene bruker `.passthrough()`, så feltet ville virket uten — men da passerer en skrivefeil som `variantar:` stille, komponenten vises bare ikke, og på 60 sider merker du det ikke.
+
+**Rettelse, målt 11. desember 2026:** feltet i skjemaet stopper *ikke* bygget ved en skrivefeil. `.passthrough()` slipper ukjente nøkler gjennom uansett om `varianter` står i skjemaet eller ikke — `variantar:` bygger like fint. Testet begge veier:
+
+- feil **type** (`varianter: manga-ormar` som streng) → bygget stopper med `InvalidContentEntryDataError ... "expected": "array"`. Her gjør skjemaet jobben.
+- feil **navn** (`variantar:`) → 1556 sider bygget, ingen advarsel.
+
+Feltet står likevel i skjemaet, for typesjekken og for TypeScript-typene. Navnefeilen er i stedet dekket av en ny sjekk i `_prosjekt/verktoy/lenkesjekk.py`, som sammenligner alle frontmatter-feltnavn mot de kjente og flagger dem som ligger innenfor to tegn. Den kjører null falske treff på de 1490 innholdsfilene og returnerer exitkode 1 ved treff.
 
 Komponenten kan trygt bygges for alle språk samtidig, siden den ikke vises uten feltet. Men **ingen engelsk eller tysk side skal få `varianter:` før 12. januar** — det ville vært en innholdsendring på kontrollgruppen.
 
@@ -301,11 +311,31 @@ For hver side:
 3. Legg varianter som finnes i `varianter:`.
 4. Skriv varianter som mangler side inn i `_prosjekt/variant-gap.md` med språk, symbol, variant, søkeord og visninger. Listen brukes i fase 4.
 
+**Resultat 11. desember 2026:** 42 sider fikk `varianter:` — 13 norske, 13
+svenske, 16 danske. De øvrige 18 av de 60 toppsidene har ingen variantside
+som finnes å lenke til: `tann`, `katt`, `hund`, `varg`, `spindel`,
+`krokodil`, `geting` og `har` har alle etterspørsel etter varianter, men
+ingen side å peke på. Det er nettopp det `variant-gap.md` lister, og det er
+fase 4 sitt arbeid. Dansk er tatt med fordi variantstrukturen der er den
+samme som i norsk og svensk og kunne avgjøres uten søkedata.
+
+Det største enkeltfunnet: **«miste tenner» har 293 visninger på norsk uten
+egen side**, på `tann`, som er den mest klikkede norske siden.
+
 ### 3.3 Lenker i brødteksten
 
 Legg 2–3 lenker til nærliggende symboler inn i selve teksten på de samme 60 sidene. Lenkene skal stå der de passer i teksten, ikke i en liste. `/sv/drommar/orm/` er nettstedets nest mest klikkede side og har i dag ingen slike lenker. Begynn der.
 
 Kjør lenkesjekkeren fra `_prosjekt/verktoy/` før commit.
+
+**Målt 11. desember 2026, før endring:** premisset holdt ikke. 53 av de 60
+sidene hadde allerede tre eller flere lenker i brødteksten, lagt der av
+`remark-auto-link-symbols`, som er registrert og kjører. Planen hadde rett
+om `/sv/drommar/orm/` — den hadde ingen manuelle lenker — men pluginen
+dekker resten. Sju sider lå under tre lenker og ble løftet: sv `orm`,
+`bli-skjuten`, `separation`, `vinna-pengar`, `ratta`, `vilse` og nb `rev`.
+Å legge 2–3 lenker til på sider som har 5–12 ville fortrengt eksisterende
+lenker, siden pluginen har `maxLinks: 7` og 100 tegns minsteavstand.
 
 De 237 eldre tyske artiklene som mangler lenker i brødteksten, venter til etter 12. januar.
 

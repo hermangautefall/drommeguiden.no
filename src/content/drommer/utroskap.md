@@ -8,6 +8,10 @@ relaterte:
   - kjaereste
   - eksen
   - sex
+varianter:
+  - utroskap-partner
+  - vaere-utro
+  - eksen-sex
 tolkninger_kort:
   - "En usikkerhet eller sårbarhet i relasjonen din gjør seg gjeldende"
   - "En frykt for å bli forlatt eller ikke strekke til som partner"

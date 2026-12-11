@@ -9,6 +9,10 @@ relaterte:
   - utroskab
   - eksen
   - at-gaa-fra-hinanden
+varianter:
+  - utroskab
+  - at-vaere-utro
+  - sex-med-eksen
 tolkninger_kort:
   - "Utryghed og frygt for ikke at slå til i forholdet — ikke mistanke om utroskab"
   - "Noget i forholdet føles distanceret — en længsel efter nærmere kontakt"

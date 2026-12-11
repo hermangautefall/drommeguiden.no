@@ -9,6 +9,10 @@ relaterte:
   - forfoljd
   - do
   - blod
+varianter:
+  - nagon-dor
+  - doda-slaktingar
+  - dod-partner
 tolkninger_kort:
   - "En undertryckt ilska eller frustration söker utlopp"
   - "Du vill avsluta något — inte en person, utan det de representerar"

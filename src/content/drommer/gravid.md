@@ -7,6 +7,11 @@ relaterte:
   - baby
   - barn
   - mor
+varianter:
+  - foede
+  - fodsel
+  - vaere-gravid-mann
+  - miste-baby
 tolkninger_kort:
   - "Noe nytt og viktig vokser frem i livet ditt"
   - "En idé, et prosjekt eller en endring er i sin spede begynnelse"

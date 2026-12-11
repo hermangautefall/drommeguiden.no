@@ -9,6 +9,9 @@ relaterte:
   - ulv
   - skov
   - bjoern
+varianter:
+  - mange-slanger
+  - slange-der-angriber
 tolkninger_kort:
   - "Forvandling og personlig vækst er på vej"
   - "Du bærer på en skjult frygt eller trussel"

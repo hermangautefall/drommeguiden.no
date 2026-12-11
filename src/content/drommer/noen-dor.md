@@ -7,6 +7,11 @@ relaterte:
   - avdod-person
   - do
   - grate
+varianter:
+  - do
+  - avdod-person
+  - dod-partner
+  - dode-slektninger
 tolkninger_kort:
   - "Dødsfallet i drømmen handler oftere om en endring i forholdet enn om personen selv."
   - "Drømmen kommer gjerne når noen er i ferd med å skifte rolle i livet ditt."

@@ -1,0 +1,137 @@
+---
+import { defaultLang, type Lang } from '../i18n/config';
+import { pathFor } from '../i18n/utils';
+import { symbolerSomFinnes } from '../lib/finnes-symbol';
+import { symbolEtiketter } from '../lib/symbol-etikett';
+
+/**
+ * «Vanlige varianter» — lenker til varianter av samme symbol.
+ *
+ * Maalet er flere sider per oekt: leseren som soekte paa «mange slanger» og
+ * landet paa «slange» skal se sin egen variant med én gang, ikke lete.
+ *
+ * Vises bare naar `varianter:` staar i frontmatter, saa komponenten kan ligge
+ * paa alle spraak uten aa vise seg noe sted den ikke er fylt ut.
+ */
+interface Props {
+  varianter?: string[];
+  fraSlug: string;
+  lang?: Lang;
+}
+
+const { varianter = [], fraSlug, lang = defaultLang } = Astro.props;
+
+const tittelPerSprak: Record<Lang, string> = {
+  nb: 'Vanlige varianter',
+  sv: 'Vanliga varianter',
+  da: 'Almindelige varianter',
+  de: 'Häufige Varianten',
+  en: 'Common variations',
+};
+
+// Samme filtrering som RelaterteBoks: en slug uten artikkel ble foer rendret
+// som doed lenke. Her dropper vi den, og vi dropper sidens egen slug.
+const finnes = symbolerSomFinnes(lang);
+const etiketter = symbolEtiketter(lang);
+const gyldige = [...new Set(varianter)]
+  .filter((s) => s !== fraSlug && finnes.has(s))
+  .slice(0, 5);
+---
+
+{gyldige.length > 0 && (
+  <nav class="varianter" aria-label={tittelPerSprak[lang] ?? tittelPerSprak.nb} data-fra={fraSlug} data-sprak={lang}>
+    {/* Bevisst ikke <h2>: boksen staar foer artikkelens eget foerste avsnitt,
+        og en overskrift her ville gjort «Vanlige varianter» til sidens foerste
+        H2 — foran «Hva betyr det aa droemme om hus?». RelaterteBoks bruker h2,
+        men den staar nederst, der det ikke forstyrrer dokumentstrukturen.
+        <nav aria-label> gir boksen navn for skjermlesere uansett. */}
+    <p class="varianter-tittel">{tittelPerSprak[lang] ?? tittelPerSprak.nb}</p>
+    <ul class="varianter-liste">
+      {gyldige.map((slug) => (
+        <li>
+          <a href={pathFor(lang, 'drommer', slug)} class="varianter-lenke" data-til={slug}>
+            {etiketter.get(slug) ?? slug.replace(/-/g, ' ')}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}
+
+<style>
+  .varianter {
+    margin: 28px 0;
+    padding: 20px 22px;
+    background: var(--color-card);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(26, 31, 58, 0.04);
+  }
+
+  .varianter-tittel {
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin: 0 0 12px;
+  }
+
+  .varianter-liste {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .varianter-liste li {
+    margin: 0;
+  }
+
+  .varianter-lenke {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 8px;
+    background: var(--color-bg-cream);
+    color: var(--color-accent);
+    font-size: 15px;
+    line-height: 1.3;
+    text-decoration: none;
+    border: 1px solid var(--color-line);
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .varianter-lenke:hover,
+  .varianter-lenke:focus-visible {
+    background: var(--color-accent);
+    color: var(--color-bg-cream);
+    border-color: var(--color-accent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .varianter-lenke { transition: none; }
+  }
+</style>
+
+<script>
+  // GA4: hvilke varianter folk faktisk gaar videre til. Uten dette kan vi se
+  // at sidevisninger per oekt endrer seg, men ikke hvilke lenker som gjorde det.
+  document.querySelectorAll('.varianter').forEach((boks) => {
+    const fra = boks.getAttribute('data-fra') ?? '';
+    const sprak = boks.getAttribute('data-sprak') ?? '';
+    boks.querySelectorAll('.varianter-lenke').forEach((lenke) => {
+      lenke.addEventListener('click', () => {
+        const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+        if (typeof w.gtag === 'function') {
+          w.gtag('event', 'variant_klikk', {
+            fra,
+            til: lenke.getAttribute('data-til') ?? '',
+            sprak,
+          });
+        }
+      });
+    });
+  });
+</script>

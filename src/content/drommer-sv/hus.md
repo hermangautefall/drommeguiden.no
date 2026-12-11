@@ -9,6 +9,11 @@ relaterte:
   - spegel
   - skog
   - sjukhus
+varianter:
+  - okanda-rum
+  - morkt-rum
+  - kallare
+  - barndomshemmet
 tolkninger_kort:
   - "Huset representerar dig själv — olika rum speglar olika sidor av psyket"
   - "Du upptäcker nya sidor hos dig själv eller outforskade möjligheter"

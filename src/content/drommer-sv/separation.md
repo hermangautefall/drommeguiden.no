@@ -15,13 +15,14 @@ tolkninger_kort:
   - "Psyket bearbetar något som kanske bör avslutas — en relation, en fas eller en roll"
 bilde: /bilder/symboler/skille-lag.jpg
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-11
 author: 'default'
 ---
 
 ## Vad betyder det att drömma om att skiljas?
 
-Att drömma om uppbrott — oavsett om du lämnar eller blir lämnad — är en av de mest emotionellt intensiva drömmar vi har. Du vaknar med sorg, lättnad, eller en märklig blandning av båda. Och du undrar vad drömmen egentligen försöker säga dig.
+Att drömma om uppbrott — oavsett om du lämnar eller blir lämnad av
+[partnern](/sv/drommar/partner/) — är en av de mest emotionellt intensiva drömmar vi har. Du vaknar med sorg, lättnad, eller en märklig blandning av båda. Och du undrar vad drömmen egentligen försöker säga dig.
 
 ## Avslutet som närmar sig
 
@@ -29,7 +30,7 @@ Att drömma om uppbrott — oavsett om du lämnar eller blir lämnad — är en 
 
 Drömmar om att skiljas behöver inte handla om en romantisk relation. Uppbrott och avsked är drömmens bildspråk för övergångar i allmänhet: något tar slut, något förändras, en fas i livet är över.
 
-Det kan handla om en livssituation du är på väg ut ur — ett jobb, en bostad, en roll du har haft länge. Psyket använder uppbrottet som symbol för att det är en av de kraftfullaste bilderna det har för faktiskt avslut och ny början.
+Det kan handla om en livssituation du är på väg ut ur — ett [jobb](/sv/drommar/jobb-drom/), en bostad, en roll du har haft länge. Psyket använder uppbrottet som symbol för att det är en av de kraftfullaste bilderna det har för faktiskt avslut och ny början.
 
 ### Rädsla för förlust av [kärlek](/sv/drommar/karlek/) och tillhörighet
 

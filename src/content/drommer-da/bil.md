@@ -8,6 +8,8 @@ relaterte:
   - falde
   - at-flyve
   - gravid
+varianter:
+  - bil-uden-bremser
 tolkninger_kort:
   - "Du reflekterer over den retning dit liv tager"
   - "Følelsen af kontrol — eller mangel på den — er i fokus"

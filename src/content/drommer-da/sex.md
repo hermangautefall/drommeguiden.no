@@ -8,6 +8,12 @@ relaterte:
   - utroskab
   - gravid
   - hest
+varianter:
+  - sex-med-eksen
+  - sex-med-kollega
+  - sex-med-fremmed
+  - samleje
+  - orgasme
 tolkninger_kort:
   - "Et ønske om nærhed, tilknytning og at blive set af nogen"
   - "En egenskab hos personen, du drømmer om, tiltrækker dig"

@@ -8,6 +8,11 @@ relaterte:
   - gravid
   - baby
   - barn
+varianter:
+  - foedsel
+  - barn
+  - gravid
+  - baby
 tolkninger_kort:
   - "Noget nyt i dit liv er klar til at vise sig — det er på vej ud i verden"
   - "En smertefuld men nødvendig overgang — forvandling kræver anstrengelse"

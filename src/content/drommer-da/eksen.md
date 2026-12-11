@@ -8,6 +8,10 @@ relaterte:
   - partneren-er-utro
   - at-gaa-fra-hinanden
   - utroskab
+varianter:
+  - sex-med-eksen
+  - kaeresten
+  - at-gaa-fra-hinanden
 tolkninger_kort:
   - "Du bearbejder stadig følelser knyttet til forholdet eller bruddet"
   - "Eksen repræsenterer en egenskab eller et behov i dig selv"

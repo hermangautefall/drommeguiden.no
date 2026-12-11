@@ -2,6 +2,7 @@
 import { kortTittel } from '../lib/symbol-etikett';
 import Base from './Base.astro';
 import TLDRBoks from '../components/TLDRBoks.astro';
+import VanligeVarianter from '../components/VanligeVarianter.astro';
 import RelaterteBoks from '../components/RelaterteBoks.astro';
 import BildeKreditt from '../components/BildeKreditt.astro';
 import ContentTOC from '../components/ContentTOC.astro';
@@ -38,11 +39,12 @@ interface Props {
   leseminutter?: number;
   author?: string;
   sensitivt?: boolean;
+  varianter?: string[];
   lang?: Lang;
   alternates?: AlternateLink[];
 }
 
-const { tittel, kortbeskrivelse, tolkninger_kort, relaterte, relaterte_sovn, slug, kategori, dato, oppdatert, bilde, leseminutter, author, sensitivt, lang = defaultLang, alternates = [] } = Astro.props;
+const { tittel, kortbeskrivelse, tolkninger_kort, relaterte, relaterte_sovn, varianter, slug, kategori, dato, oppdatert, bilde, leseminutter, author, sensitivt, lang = defaultLang, alternates = [] } = Astro.props;
 const sovnCollectionByLang: Record<Lang, string> = { nb: 'sovn', sv: 'sovn-sv', da: 'sovn-da', de: 'sovn-de', en: 'sovn-en' };
 const sovnCollection = sovnCollectionByLang[lang] ?? sovnCollectionByLang.nb;
 const alleSovn = await getCollection(sovnCollection as any);
@@ -175,6 +177,14 @@ const crumbs = [
 
       <div class="symbol-content">
         <TLDRBoks tolkninger={tolkninger_kort} lang={lang} />
+
+        {/* Planen sier «rett under foerste avsnitt». Broedteksten er én
+            <slot />, saa en innsetting midt i den matte gaatt gjennom en
+            remark-plugin som duplisert etikettoppslag, eksistensfiltrering
+            og URL-bygging i raa HTML. Her, rett under TL;DR-boksen, staar
+            den over folden og foer artikkelen — samme formaal, uten enda
+            en plugin som kan bli staaende uregistrert. */}
+        <VanligeVarianter varianter={varianter} fraSlug={slug} lang={lang} />
 
         <ContentTOC variant="accordion" lang={lang} contentId="symbol-prose" minHeadings={4} accentColor="#C08070" />
 

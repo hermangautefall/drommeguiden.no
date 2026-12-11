@@ -9,6 +9,8 @@ relaterte:
   - hast
   - skola
   - storm
+varianter:
+  - bil-utan-bromsar
 tolkninger_kort:
   - "Du reflekterar över den riktning ditt liv tar"
   - "Känslan av kontroll — eller bristen på den — står i fokus"

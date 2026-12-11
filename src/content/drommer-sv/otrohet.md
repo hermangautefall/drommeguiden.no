@@ -9,6 +9,10 @@ relaterte:
   - partner
   - ex
   - sex
+varianter:
+  - otrohet-partner
+  - vara-otrogen
+  - ex-sex
 tolkninger_kort:
   - "En osäkerhet eller sårbarhet i din relation gör sig gällande"
   - "En rädsla för att bli lämnad eller inte räcka till som partner"

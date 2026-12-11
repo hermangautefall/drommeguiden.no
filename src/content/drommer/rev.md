@@ -12,7 +12,7 @@ tolkninger_kort:
   - "Noen i livet ditt er ikke helt ærlige"
   - "Din evne til å tilpasse deg og overleve prøves"
 dato: 2026-03-18
-oppdatert: 2026-08-21
+oppdatert: 2026-12-11
 bilde: /bilder/symboler/rev.jpg
 author: 'default'
 ---
@@ -28,7 +28,8 @@ Det er ikke tilfeldig at mange kulturer har gitt reven en fast plass i sine myto
 
 ### List og intelligens som ressurs
 
-Den mest klassiske tolkningen av reven i drømmer handler om kløkt. Du kan ha drømt om rev i en situasjon der du trenger å tenke smart fremfor å bruke kraft — en forhandling, en vanskelig relasjon, eller en utfordring som krever kreativitet.
+Der [bjørnen](/drommer/bjorn/) står for rå kraft, handler den mest klassiske
+tolkningen av reven om kløkt. Du kan ha drømt om rev i en situasjon der du trenger å tenke smart fremfor å bruke kraft — en forhandling, en vanskelig relasjon, eller en utfordring som krever kreativitet.
 
 Drømmen kan være en oppfordring til å stole på din egen intelligens og evne til å lese situasjoner. Noen ganger er den smarte veien den rette veien.
 

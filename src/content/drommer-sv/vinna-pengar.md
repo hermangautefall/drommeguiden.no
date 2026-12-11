@@ -14,13 +14,13 @@ tolkninger_kort:
   - "En oväntad resurs är på väg — något gott är på väg in i livet"
 bilde: /bilder/symboler/vinne-penger.jpg
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-11
 author: 'default'
 ---
 
 ## Vad betyder det att drömma om att vinna [pengar](/sv/drommar/pengar/)?
 
-Du skrapar trisslotter, vinner på lotteri, hittar sedlar på gatan. Det är ett av de trevligaste drömscenarierna som finns — och som oftast lämnar en med en stöt av besvikelse vid uppvaknandet. Men vad betyder det egentligen?
+Du skrapar trisslotter, [vinner](/sv/drommar/vinna/) på lotteri, hittar sedlar på gatan. Det är ett av de trevligaste drömscenarierna som finns — och som oftast lämnar en med en stöt av besvikelse vid uppvaknandet. Men vad betyder det egentligen?
 
 ## Längtan efter frihet och trygghet
 
@@ -54,7 +54,7 @@ Drömmarna kompenserar för det vi saknar i det vakna livet. I perioder av trän
 
 ## Tur och förtjänst
 
-I många kulturer är drömmens pengar ett specifikt varsel — ett gott omen om kommande lycka. I kinesisk drömforskning är pengar generellt en positiv symbol. I islamisk drömforskning kan pengar symbolisera en gåva från Gud.
+I många kulturer är drömmens pengar ett specifikt varsel — ett gott omen om kommande [lycka](/sv/drommar/lycka/). I kinesisk drömforskning är pengar generellt en positiv symbol. I islamisk drömforskning kan pengar symbolisera en gåva från Gud.
 
 Freud tolkade pengar — naturligt nog — som en anal symbol. Jung var mer intresserad av vad guldet representerar: transformation, det värdefulla, det som håller värde genom tiden. Drömmens pengavinst är då kontakten med något verkligt värdefullt i tillvaron — inte nödvändigtvis monetärt.
 

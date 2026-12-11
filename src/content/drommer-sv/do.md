@@ -9,6 +9,11 @@ relaterte:
   - avliden-person
   - forfoljd
   - falla
+varianter:
+  - nagon-dor
+  - avliden-person
+  - doda
+  - dod-partner
 tolkninger_kort:
   - "En stor förändring eller avslutning är på väg i ditt liv"
   - "Något gammalt i dig är redo att släppas"

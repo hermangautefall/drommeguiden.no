@@ -8,6 +8,11 @@ relaterte:
   - avdod-person
   - forfulgt
   - falle
+varianter:
+  - noen-dor
+  - avdod-person
+  - dod-partner
+  - drepe
 tolkninger_kort:
   - "En stor forandring eller avslutning er på vei i livet ditt"
   - "Noe gammelt i deg er klar til å gi slipp"

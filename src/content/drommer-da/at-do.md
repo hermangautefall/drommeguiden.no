@@ -9,6 +9,11 @@ relaterte:
   - afdod-person
   - at-blive-forfulgt
   - falde
+varianter:
+  - at-nogen-doer
+  - afdod-person
+  - at-draebe
+  - din-afdoede-partner
 tolkninger_kort:
   - "En stor forandring eller afslutning er på vej i dit liv"
   - "Noget gammelt i dig er klar til at give slip"

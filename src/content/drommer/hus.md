@@ -8,6 +8,12 @@ relaterte:
   - speil
   - skog
   - sykehus
+varianter:
+  - ukjente-rom
+  - morkt-rom
+  - kjeller
+  - barndomshjemmet
+  - loft
 tolkninger_kort:
   - "Huset representerer deg selv — ulike rom speiler ulike sider av psyken"
   - "Du oppdager nye sider ved deg selv eller uutforskede muligheter"

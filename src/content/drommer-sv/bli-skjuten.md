@@ -15,7 +15,7 @@ tolkninger_kort:
   - "Smärta och sårbarhet — något har nått igenom dina försvar"
 bilde: /bilder/symboler/bli-skutt.jpg
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-11
 author: 'default'
 relaterte_sovn:
   - ptsd-drommar
@@ -24,15 +24,16 @@ relaterte_sovn:
 
 ## Vad betyder det att drömma om att bli skjuten?
 
-Drömmens kula är osynlig, den kommer utan förvarning, och den träffar. Det är en av drömmarnas starkaste bilder av en plötslig och oväntad attack — och i drömmarnas symbolspråk handlar det sällan om faktiskt våld.
+Drömmens kula är osynlig, den kommer utan förvarning, och den träffar. Det är en av drömmarnas starkaste bilder av ett plötsligt och oväntat [överfall](/sv/drommar/overfallen/) — och i drömmarnas symbolspråk handlar det sällan om faktiskt våld.
 
 ## Kulan som träffar utan förvarning
 
 ### En oväntad attack mot något viktigt
 
-Den mest direkta tolkningen: något i ditt liv träffade dig hårt och utan förvarning. En oväntad uppsägning. Ett tillitsbrott. En diagnos. En plötslig livsförändring du inte var förberedd på. Drömmens skott är psykets bild av chockupplevelsen — något trängde igenom dina försvar och träffade.
+Den mest direkta tolkningen: något i ditt liv träffade dig hårt och utan förvarning. En oväntad uppsägning. Ett tillitsbrott som ligger nära drömmar om [otrohet](/sv/drommar/otrohet/). En diagnos. En plötslig livsförändring du inte var förberedd på. Drömmens skott är psykets bild av chockupplevelsen — något trängde igenom dina försvar och träffade.
 
-Frågan är: vad var det som träffade dig, och vad blev träffat?
+Frågan är: vad var det som träffade dig, och vad blev träffat? Drömmar där du
+själv [dödar någon](/sv/drommar/doda/) vänder samma bild åt andra hållet.
 
 ### Att känna sig angripen
 

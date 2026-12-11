@@ -8,6 +8,10 @@ relaterte:
   - hund
   - slange
   - kat
+varianter:
+  - partneren-er-utro
+  - at-vaere-utro
+  - sex-med-eksen
 tolkninger_kort:
   - "En usikkerhed eller sårbarhed i dit forhold gør sig gældende"
   - "En frygt for at blive forladt eller ikke slå til som partner"

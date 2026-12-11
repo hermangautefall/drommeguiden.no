@@ -7,12 +7,15 @@ relaterte:
   - spindel
   - hav
   - skog
+varianter:
+  - manga-ormar
+  - orm-attackerar
 tolkninger_kort:
   - "Förvandling och personlig tillväxt är på väg"
   - "Du bär på en dold rädsla eller ett hot"
   - "Stark intuitiv eller kreativ energi aktiveras"
 dato: 2026-04-20
-oppdatert: 2026-08-24
+oppdatert: 2026-12-11
 bilde: /bilder/symboler/slange.jpg
 nb_slug: slange
 author: 'default'
@@ -46,13 +49,15 @@ omedvetnas insikt om att en omvälvning är nödvändig eller redan pågår.
 
 ### En omedveten rädsla eller ett hot
 
-För många väcker ormen en omedelbar oro, och drömmen kan spegla en
+För många väcker ormen en omedelbar oro, på samma sätt som
+[spindlar](/sv/drommar/spindel/) gör det, och drömmen kan spegla en
 reell ångest i det vakna livet — en situation du inte har konfronterat,
 en person du inte litar på, eller ett problem som har glömt länge utan
 att lösas.
 
 Lägg märke till om ormen i drömmen var aggressiv eller passiv. En orm
-som ligger stilla är oftast något annat än en som angriper.
+som ligger stilla är oftast något annat än [en som
+angriper](/sv/drommar/orm-attackerar/).
 
 ### Kunskap, visdom och dold potential
 
@@ -79,7 +84,8 @@ eller en kreativ kraft du håller på att omfamna.
 
 **Om det är många ormar:**
 Kan spegla överväldigande känslor, eller en situation med många
-oavslutade trådar som kräver din uppmärksamhet.
+oavslutade trådar som kräver din uppmärksamhet. [Flera ormar i samma
+dröm](/sv/drommar/manga-ormar/) brukar tolkas för sig.
 
 **Om ormen är vit:**
 Vita djur i drömmar förknippas ofta med renhet, andlig insikt eller

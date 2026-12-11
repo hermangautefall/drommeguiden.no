@@ -10,6 +10,8 @@ relaterte:
   - storm
   - falla
   - regn
+varianter:
+  - drunkna-barn
 tolkninger_kort:
   - "Du känner dig överväldigad av känslor eller livssituationer"
   - "Något obearbetat från det förflutna försöker komma upp till ytan"

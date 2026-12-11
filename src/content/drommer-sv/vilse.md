@@ -14,7 +14,7 @@ tolkninger_kort:
   - "En del av dig har kommit bort från den du egentligen är"
 bilde: /bilder/symboler/bli-fortapt.jpg
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-11
 author: 'default'
 relaterte_sovn:
   - angest-somn
@@ -25,7 +25,7 @@ relaterte_sovn:
 
 Att vandra runt utan att hitta vägen, att inte känna igen omgivningen, att veta att du ska någonstans men inte kunna orientera dig — dessa drömmar är mycket vanliga och bär på en intensiv känsla av ångest och hjälplöshet. Du vet att det finns ett mål, men du kan inte nå det.
 
-Och det är just där tolkningen börjar: vad är det du inte hittar vägen till?
+Och det är just där tolkningen börjar: vad är det du inte hittar [vägen](/sv/drommar/vag/) till?
 
 ## Där kartan slutar stämma
 
@@ -33,7 +33,8 @@ Och det är just där tolkningen börjar: vad är det du inte hittar vägen till
 
 Den vanligaste och mest direkta tolkningen handlar om riktning i livet. Att gå vilse i dröm är en av de starkaste bilder det omedvetna har för att säga: jag vet inte vilken väg jag ska gå. Det kan handla om stora val som är oavklarade — karriär, relation, bostad — eller om en mer diffus upplevelse av att livet inte längre pekar tydligt framåt.
 
-Du behöver inte ha ett konkret beslut framför dig för att ha denna dröm. Den kan komma i perioder där identiteten är i rörelse, där gamla mål inte längre passar och nya inte har funnit form.
+Du behöver inte ha ett konkret beslut framför dig för att ha denna dröm. Den ligger nära drömmar om att bli [förföljd](/sv/drommar/forfoljd/), och kan
+komma i perioder där identiteten är i rörelse, där gamla mål inte längre passar och nya inte har funnit form.
 
 ### En övergång du inte har kartan till
 

@@ -72,6 +72,53 @@ def skriv(tittel: str, brutt: dict[str, list[str]]) -> int:
     return n
 
 
+# Feltnavn som finnes i skjemaet i src/content.config.ts, pluss de som
+# passerer med vilje. Samlingene bruker .passthrough(), saa Zod stopper
+# aldri et feilstavet feltnavn — `variantar:` bygger like fint som
+# `varianter:`, komponenten vises bare ikke. Zod fanger feil *type*, ikke
+# feil *navn*. Derfor denne sjekken, maalt og bekreftet 11. desember 2026.
+KJENTE_FELT = {
+    'tittel', 'slug', 'kategori', 'kortbeskrivelse', 'relaterte', 'varianter',
+    'tolkninger_kort', 'dato', 'oppdatert', 'bilde', 'bilde_alt', 'author',
+    'sensitivt', 'relaterte_sovn', 'relaterte_drommer', 'relaterte_guider',
+    'nb_slug', 'sv_slug', 'da_slug', 'de_slug', 'en_slug',
+    'beskrivelse', 'ingress', 'rekkefolge', 'ikon', 'utdrag', 'lesetid',
+}
+
+
+def naer(a: str, b: str) -> bool:
+    """Skiller seg med hoeyst to tegn — nok til aa fange en skrivefeil."""
+    if abs(len(a) - len(b)) > 2:
+        return False
+    if a == b:
+        return False
+    kort, lang = sorted((a, b), key=len)
+    if kort in lang:
+        return True
+    ulik = sum(1 for x, y in zip(a, b) if x != y) + abs(len(a) - len(b))
+    return ulik <= 2
+
+
+def sjekk_feltnavn(filer: list) -> list:
+    feil = []
+    for f in filer:
+        tekst = f.read_text(encoding='utf-8')
+        if not tekst.startswith('---'):
+            continue
+        fm = tekst.split('---', 2)[1]
+        for linje in fm.splitlines():
+            m = re.match(r'^([a-zA-Z_][a-zA-Z0-9_]*):', linje)
+            if not m:
+                continue
+            felt = m.group(1)
+            if felt in KJENTE_FELT:
+                continue
+            like = [k for k in KJENTE_FELT if naer(felt, k)]
+            if like:
+                feil.append(f'{f}: «{felt}» — mente du «{like[0]}»?')
+    return feil
+
+
 def main() -> int:
     sider = bygde_sider()
     maal = [pathlib.Path(a) for a in sys.argv[1:]] or [pathlib.Path('src/content')]
@@ -84,9 +131,17 @@ def main() -> int:
     n = skriv(f'markdown ({len(md)} filer)', sjekk(md, r'\]\((/[^)\s#]*)\)', sider))
     n += skriv(f'astro ({len(astro)} filer)', sjekk(astro, r'href="(/[^"#]*)"', sider))
 
+    navnefeil = sjekk_feltnavn(md)
+    if navnefeil:
+        print(f'  frontmatter: {len(navnefeil)} feltnavn som ligner et kjent felt')
+        for x in navnefeil:
+            print(f'    {x}')
+    else:
+        print(f'  frontmatter ({len(md)} filer): ingen feilstavede feltnavn')
+
     if n:
         print(f'  {n} brutte lenker i alt')
-    return 1 if n else 0
+    return 1 if (n or navnefeil) else 0
 
 
 if __name__ == '__main__':

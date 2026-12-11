@@ -8,6 +8,10 @@ relaterte:
   - baby
   - barn
   - mor
+varianter:
+  - foda
+  - fodelse
+  - vara-gravid-man
 tolkninger_kort:
   - "Något nytt och viktigt växer fram i ditt liv"
   - "En idé, ett projekt eller en förändring är i sin spädaste början"

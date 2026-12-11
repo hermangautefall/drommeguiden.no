@@ -9,6 +9,8 @@ relaterte:
   - falde
   - at-vaere-noegen
   - at-gaa-fra-hinanden
+varianter:
+  - barn-der-drukner
 tolkninger_kort:
   - "Du føler dig overvældet af følelser eller livssituationer"
   - "Noget ubearbejdet fra fortiden forsøger at komme til overfladen"

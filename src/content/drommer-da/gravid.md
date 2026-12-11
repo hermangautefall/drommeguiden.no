@@ -8,6 +8,11 @@ relaterte:
   - baby
   - barn
   - din-mor
+varianter:
+  - at-foede
+  - foedsel
+  - gravid-mand
+  - at-miste-et-barn
 tolkninger_kort:
   - "Noget nyt og vigtigt vokser frem i dit liv"
   - "En idé, et projekt eller en forandring er i sin spæde begyndelse"

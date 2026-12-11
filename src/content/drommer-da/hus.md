@@ -8,6 +8,12 @@ relaterte:
   - brand
   - barn
   - sommerfugl
+varianter:
+  - ukendte-rum
+  - moerkt-rum
+  - kaelder
+  - barndomshjemmet
+  - loft
 tolkninger_kort:
   - "Huset repræsenterer dig selv — forskellige rum afspejler forskellige sider af psyken"
   - "Du opdager nye sider af dig selv eller uudforskede muligheder"

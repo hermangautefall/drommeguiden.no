@@ -8,6 +8,10 @@ relaterte:
   - hus
   - speil
   - skole
+varianter:
+  - eksen-sex
+  - kjaereste
+  - skille-lag
 tolkninger_kort:
   - "Du bearbeider fortsatt følelser knyttet til forholdet eller bruddet"
   - "Eksen representerer en egenskap eller et behov i deg selv"

@@ -9,6 +9,12 @@ relaterte:
   - mor
   - pappa
   - do
+varianter:
+  - prata-med-avliden
+  - doda-slaktingar
+  - nagon-dor
+  - dod-mor
+  - dod-far
 tolkninger_kort:
   - "Sorgen och saknaden bearbetas vidare medan du sover"
   - "Ett ouppklarat tema mellan er söker sin avslutning"

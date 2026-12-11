@@ -7,6 +7,12 @@ relaterte:
   - kjaereste
   - eksen
   - naken
+varianter:
+  - eksen-sex
+  - kollega-sex
+  - fremmed-sex
+  - samleie
+  - orgasme
 tolkninger_kort:
   - "Et ønske om nærhet, tilknytning og å bli sett av noen"
   - "En egenskap hos personen du drømmer om tiltrekker deg"

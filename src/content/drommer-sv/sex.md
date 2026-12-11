@@ -7,6 +7,12 @@ relaterte:
   - partner
   - ex
   - naken
+varianter:
+  - ex-sex
+  - kollega-sex
+  - frammande-sex
+  - samlag
+  - orgasm
 tolkninger_kort:
   - "En önskan om närhet, samhörighet och att bli sedd av någon"
   - "En egenskap hos personen du drömmer om drar dig till sig"

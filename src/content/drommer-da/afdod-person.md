@@ -9,6 +9,12 @@ relaterte:
   - din-mor
   - din-far
   - at-do
+varianter:
+  - at-tale-med-en-afdoed
+  - afdoede-slaegtninge
+  - at-nogen-doer
+  - din-afdoede-mor
+  - din-afdoede-far
 tolkninger_kort:
   - "Sorgen og savnet bearbejdes videre, mens du sover"
   - "Et uafsluttet tema mellem jer søger sin afslutning"

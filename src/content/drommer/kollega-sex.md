@@ -7,6 +7,11 @@ relaterte:
   - samleie
   - sjef
   - skole
+varianter:
+  - sex
+  - fremmed-sex
+  - eksen-sex
+  - sjef
 tolkninger_kort:
   - "Beundring for noe kollegaen representerer — dyktighet, mot, kreativitet eller trygghet"
   - "Et ønske om nærere eller mer autentisk kontakt i arbeidslivet"

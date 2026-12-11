@@ -8,6 +8,12 @@ relaterte:
   - mor
   - far
   - do
+varianter:
+  - snakke-med-avdod
+  - dode-slektninger
+  - noen-dor
+  - dod-mor
+  - dod-far
 tolkninger_kort:
   - "Sorgen og savnet bearbeides videre mens du sover"
   - "Et uoppgjort tema mellom dere søker sin avslutning"

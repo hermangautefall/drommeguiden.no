@@ -7,6 +7,11 @@ relaterte:
   - gravid
   - baby
   - fodelse
+varianter:
+  - fodelse
+  - barn
+  - gravid
+  - baby
 tolkninger_kort:
   - "Något nytt i ditt liv är redo att manifesteras — det är på väg ut i världen"
   - "En smärtsam men nödvändig övergång — förvandling kräver ansträngning"

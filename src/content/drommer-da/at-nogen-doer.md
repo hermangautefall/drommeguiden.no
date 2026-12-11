@@ -8,6 +8,11 @@ relaterte:
   - afdod-person
   - at-do
   - at-graede
+varianter:
+  - at-do
+  - afdod-person
+  - din-afdoede-partner
+  - afdoede-slaegtninge
 tolkninger_kort:
   - "Dødsfaldet i drømmen handler oftere om en forandring i forholdet end om personen selv."
   - "Drømmen kommer gerne, når nogen er ved at skifte rolle i dit liv."

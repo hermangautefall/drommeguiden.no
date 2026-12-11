@@ -8,6 +8,11 @@ relaterte:
   - baby
   - gravid
   - bryllup
+varianter:
+  - barn-der-drukner
+  - at-miste-et-barn
+  - baby
+  - at-foede
 tolkninger_kort:
   - "Dit indre barn — legelyst og sårbarhed — beder om opmærksomhed"
   - "En ny begyndelse eller et umodent projekt er ved at tage form"

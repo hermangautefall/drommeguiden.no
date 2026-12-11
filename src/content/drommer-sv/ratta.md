@@ -14,7 +14,7 @@ tolkninger_kort:
   - "En rädsla för sjukdom, smitta eller något negativt som sprider sig"
 bilde: /bilder/symboler/rotte.jpg
 dato: 2026-03-18
-oppdatert: 2026-08-24
+oppdatert: 2026-12-11
 author: 'default'
 ---
 
@@ -30,7 +30,8 @@ Den vanligaste tolkningen handlar om något som förstör långsamt och i det do
 
 ### Svek, oärlighet och förakt
 
-Råttan är i många kulturer en symbol för svek — "en råtta" är en som anger, som sticker kniven i ryggen, som är oärlig. Att drömma om råttor kan spegla en rädsla för eller ett erkännande av att någon i ditt liv inte är att lita på.
+Råttan ligger nära [musen](/sv/drommar/mus/) i drömmarnas bildspråk, men är
+i många kulturer en symbol för svek — "en råtta" är en som anger, som sticker kniven i ryggen, som är oärlig. Att drömma om råttor kan spegla en rädsla för eller ett erkännande av att någon i ditt liv inte är att lita på.
 
 ### Rädsla för det som sprider sig negativt
 

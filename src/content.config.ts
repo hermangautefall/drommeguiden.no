@@ -25,6 +25,11 @@ const drommerSchema = z
     author: z.string().optional(),
     sensitivt: z.boolean().optional(),
     relaterte_sovn: z.array(z.string()).optional(),
+    // Slugger til varianter av samme symbol — «Vanlige varianter».
+    // Maa staa i skjemaet selv om samlingen er .passthrough(): uten det
+    // ville en skrivefeil som `variantar:` passert stille, komponenten bare
+    // ikke vist seg, og paa 60 sider merker ingen det. Naa stopper bygget.
+    varianter: z.array(z.string()).optional(),
   })
   .passthrough();
 

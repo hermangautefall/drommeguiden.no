@@ -8,6 +8,9 @@ relaterte:
   - ulv
   - skog
   - bjorn
+varianter:
+  - mange-slanger
+  - slange-angriper
 tolkninger_kort:
   - "Forvandling og personlig vekst er på vei"
   - "Du bærer på en skjult frykt eller trussel"

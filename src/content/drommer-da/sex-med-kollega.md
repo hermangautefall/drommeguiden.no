@@ -8,6 +8,11 @@ relaterte:
   - sex
   - sex-med-fremmed
   - kaeresten
+varianter:
+  - sex
+  - sex-med-fremmed
+  - sex-med-eksen
+  - din-chef
 tolkninger_kort:
   - "Beundring for noget, kollegaen repræsenterer — dygtighed, mod, kreativitet eller tryghed"
   - "Et ønske om nærmere eller mere autentisk kontakt på arbejdet"

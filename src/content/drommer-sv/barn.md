@@ -8,6 +8,11 @@ relaterte:
   - baby
   - mor
   - gravid
+varianter:
+  - drunkna-barn
+  - forlora-barn
+  - baby
+  - foda
 tolkninger_kort:
   - "Ditt inre barn — lekfullhet och sårbarhet — behöver uppmärksamhet"
   - "En ny början eller ett omoget projekt tar form"
