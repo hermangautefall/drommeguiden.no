@@ -20,7 +20,7 @@ bilde: /bilder/symboler/hav.jpg
 author: 'default'
 ---
 
-## L’image la plus ancienne que nous ayons du ressenti
+## Que signifie rêver de l’eau ?
 
 L’eau est probablement le symbole le plus répandu dans les rêves, partout dans le monde, et ce n’est pas un hasard. On la trouve dans toutes les cultures, sous tous les climats et à toutes les époques, et elle fait ce qu’aucun autre élément ne fait : elle prend la forme de ce qui la contient.
 

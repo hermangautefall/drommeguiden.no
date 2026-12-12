@@ -39,7 +39,11 @@ HARD = [
     # Tiltaleform. «vous» gjennomgaaende, som avtalt i oversettelse-fransk.md.
     # «tu», «toi», «ta» og «tes» har ingen vanlig homonym i denne prosaen.
     # «ton» staar i MYK, fordi «un ton» (en tone) er helt vanlig fransk.
-    (r'\b(tu|toi|ta|tes|tien|tienne|tiens)\b', 'siden bruker «vous» — ikke bland inn «tu»'),
+    # «de tu» er partisippet av *taire* («quelque chose de tu»), ikke
+    # tiltaleformen — den er ugrammatisk etter «de». Uten unntaket blokkerte
+    # porten korrekt fransk.
+    (r'\b(?<!de )(tu|toi|ta|tes|tien|tienne|tiens)\b',
+     'siden bruker «vous» — ikke bland inn «tu»'),
     (r'\bt[\u2019\']\b', 'siden bruker «vous» — «t’» er «tu»-formen'),
 
     # Manglende aksenter. Bare ord der den uaksenterte formen ikke finnes som
@@ -219,10 +223,13 @@ def normaliser_tekst(kropp: str) -> str:
     deler = kropp.split('```')
     for i in range(0, len(deler), 2):
         d = deler[i]
-        # Apostrof. Bare mellom bokstaver eller foer en bokstav, slik at
-        # markdown-apostrofer i 'enkle hermetegn' ikke rammes.
-        d = re.sub(r"(?<=[^\W\d_])'(?=[^\W\d_])", APOSTROF, d)
-        d = re.sub(r"(?<=[^\W\d_])'(?=\s)", APOSTROF, d)
+        # Apostrof etter en bokstav er alltid elisjonsapostrofen paa fransk —
+        # fransk setter ikke 'enkle hermetegn'. Den foerste versjonen krevde
+        # en bokstav ETTER apostrofen og naadde derfor ikke `l'« autre »`
+        # eller `l'*anima*`. Skannet flagget dem som HARD, normaliseringen
+        # lot dem staa, og oversetterne matte rette for haand. En port som
+        # melder noe den ikke kan rette, presser folk til aa skrive om tekst.
+        d = re.sub(r"(?<=[^\W\d_])'", APOSTROF, d)
         # « ord » — alltid ikke-brytende mellomrom inne i tegnene.
         d = re.sub(r'«[\s\u00a0]*', '«' + NBSP, d)
         d = re.sub(r'[\s\u00a0]*»', NBSP + '»', d)
