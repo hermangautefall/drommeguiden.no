@@ -118,8 +118,13 @@ const ARTIKKEL_EN = /^(?:a|an|the) (?=\S)/i;
  * disse droemmene med eieform der de andre spraakene har artikkel: «Rêver de
  * votre ex», «Rêver de votre père décédé». Uten den ville tre oppslag havnet
  * under V i den alfabetiske listen, og «Votre ex» hoerer under E.
+ *
+ * «son», «sa» og «ses» staar der av samme grunn: «Rêver de ses oreilles»
+ * hoerer under O, ikke under S. At «son» ogsaa er substantivet «lyd» gjoer
+ * ikke noe: moensteret river bare av eieformen med etterfoelgende mellomrom
+ * i begynnelsen av etiketten, saa «Le son» blir «son», ikke tomt.
  */
-const ARTIKKEL_FR = /^(?:un|une|des|le|la|les|du|votre|vos)\s+|^l['\u2019]/i;
+const ARTIKKEL_FR = /^(?:un|une|des|le|la|les|du|votre|vos|son|sa|ses)\s+|^l['\u2019]/i;
 
 /** Tysk boeyer artikkelen etter kasus: «Traeume von einer …» gir «einer …». */
 const ARTIKKEL_DE = /^(?:der|die|das|den|dem|des|ein|eine|einer|einem|einen|eines) (?=\S)/i;

@@ -45,11 +45,24 @@ const FR_AKSENT = {
   a: 'aàâä', e: 'eéèêë', i: 'iîï', o: 'oôö', u: 'uùûü', y: 'yÿ', c: 'cç',
 };
 
+// Ligaturene. Sluggen skriver «coeur» og «soeur», broedteksten «cœur» og
+// «sœur» — ett tegn, ikke to. Uten dette blir moensteret for `coeur` til
+// `[cç][oôö][eéèêë]ur`, som aldri treffer teksten, og de to oppslagene
+// hadde aldri faatt en eneste auto-lenke.
+const FR_LIGATUR = { oe: 'œ', ae: 'æ' };
+
 function franskUttrykk(ord) {
   let ut = '';
-  for (const tegn of ord) {
-    const klasse = FR_AKSENT[tegn];
-    ut += klasse ? `[${klasse}]` : tegn.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  for (let i = 0; i < ord.length; i++) {
+    const par = ord.slice(i, i + 2);
+    const ligatur = FR_LIGATUR[par];
+    if (ligatur) {
+      ut += `(?:${franskUttrykk(par[0])}${franskUttrykk(par[1])}|${ligatur})`;
+      i++;
+      continue;
+    }
+    const klasse = FR_AKSENT[ord[i]];
+    ut += klasse ? `[${klasse}]` : ord[i].replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
   return ut;
 }

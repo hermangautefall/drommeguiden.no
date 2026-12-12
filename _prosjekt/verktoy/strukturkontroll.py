@@ -50,8 +50,12 @@ def frontmatter(tekst):
 
 
 def ordene(overskrift):
-    """Innholdsordene i en overskrift, smaa bokstaver og uten skilletegn."""
-    return [o for o in re.findall(r'[^\W\d_]+', overskrift.lower(), re.UNICODE) if len(o) > 2]
+    """Innholdsordene i en overskrift: smaa bokstaver, uten skilletegn, og
+    uten flertalls-s. Uten den siste biten gikk «Le seuil : choix et
+    possibilités» / «Le seuil : choix et possibilité» klar av dublettsoeket,
+    fordi de to settene da ikke var delmengder av hverandre."""
+    ord = re.findall(r'[^\W\d_]+', overskrift.lower(), re.UNICODE)
+    return [o[:-1] if len(o) > 3 and o.endswith('s') else o for o in ord if len(o) > 2]
 
 
 def sjekk(sti, lang, kategorier, symboler):
@@ -89,7 +93,7 @@ def sjekk(sti, lang, kategorier, symboler):
             # den ene overskriften ikke sier noe den andre ikke alt sier —
             # altsaa naar ordene i den ene er en delmengde av den andre.
             oa, ob = set(ordene(a)), set(ordene(b))
-            if oa and ob and (oa < ob or ob < oa):
+            if oa and ob and (oa <= ob or ob <= oa):
                 myk.append(f'naer-dublett i H2: «{a[:40]}» / «{b[:40]}»')
         if len(h2) != len(set(h2)):
             hard.append('samme H2 brukt to ganger')

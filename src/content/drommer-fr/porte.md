@@ -83,7 +83,7 @@ Ces portes particulières portent une symbolique très forte, liée à l’incon
 
 ---
 
-## Le seuil : choix et possibilité
+## Ce qui se trouve derrière la porte
 
 Une porte en rêve peut se lire comme un seuil, un choix ou une transition. Une porte ouverte est souvent lue comme de nouvelles possibilités ou une invitation, tandis qu’une porte fermée ou verrouillée peut désigner un obstacle, une chance hors de portée pour le moment, ou la question de savoir si vous avez la « clé » dont vous avez besoin. Les rêves pleins de portes peuvent parler de décisions qui vous attendent, et du fait de sentir quelle voie est vraiment la vôtre.
 

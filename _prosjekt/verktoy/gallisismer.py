@@ -92,7 +92,10 @@ MYK = [
     (r'\bd[ée]finitivement\b',  'sjekk: définitivement = for godt. «Definitely» er «sans aucun doute»'),
     (r'\bdramatique\w*\b',      'sjekk: dramatique = tragisk. «Dramatic» er «spectaculaire»'),
     (r'\blibrairie\b',          'sjekk: librairie = bokhandel. «Library» er «bibliothèque»'),
-    (r'\bbas[ée]e?s? sur\b',    'sjekk: «fondé sur» er den skriftlige formen'),
+    # Etter en bestemmer er «base» substantivet («une base sur laquelle»),
+    # ikke partisippet regelen sikter mot.
+    (r'\b(?<!une )(?<!la )(?<!sa )(?<!leur )(?<!cette )bas[ée]e?s? sur\b',
+     'sjekk: «fondé sur» er den skriftlige formen'),
     (r'\ben termes de\b',       'anglisisme: «en matière de», «sur le plan de»'),
     (r'\bau final\b',           'muntlig: «finalement», «en fin de compte»'),
     (r'\bau niveau de\b',       'overbrukt: ofte nok med «dans», «pour», «chez»'),

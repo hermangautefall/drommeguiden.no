@@ -243,9 +243,20 @@ la den stå.
 ```bash
 python3 _prosjekt/verktoy/gallisismer.py --normaliser src/content/drommer-fr/<dine-filer>.md
 python3 _prosjekt/verktoy/gallisismer.py src/content/drommer-fr/<dine-filer>.md
+python3 _prosjekt/verktoy/strukturkontroll.py fr src/content/drommer-fr/<dine-filer>.md
 ```
 
-Den andre skal svare `HARD 0`.
+Begge de to siste skal svare `HARD 0`.
+
+De leser hver sin ting og overlapper ikke. `gallisismer.py` leser **språket**:
+tiltaleform, aksenter, falske venner, typografi, lengden på
+`kortbeskrivelse`. `strukturkontroll.py` leser **strukturen**: at kategorien
+finnes, at `slug` er filnavnet, at `nb_slug` er der, at første H2 følger
+malen, og at to overskrifter etter hverandre ikke sier det samme.
+
+Strukturkontrollen melder også `relaterte`-slugger som ennå ikke er skrevet.
+Det er et mykt treff og helt greit — de filtreres bort ved bygg av
+`symbolerSomFinnes`, og dukker opp som lenker når artikkelen kommer.
 
 Skannet måler også `kortbeskrivelse`. CLAUDE.md krever 140–160 tegn, og det
 telles etter normalisering — et ikke-brytende mellomrom er ett tegn. Tre av
