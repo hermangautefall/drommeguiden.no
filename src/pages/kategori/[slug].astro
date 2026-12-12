@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Kategori from '../../layouts/Kategori.astro';
-import { noToSv } from '../../data/categoryMapping';
+import { kategoriAlternates } from '../../lib/kategori-alternates';
 
 export async function getStaticPaths() {
   const kategorier = await getCollection('kategorier');
@@ -14,12 +14,10 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 
-const selfUrl = `https://drommeguiden.no/kategori/${entry.data.slug}/`;
-const svSlug = noToSv[entry.data.slug];
-const alternates: { lang: 'nb' | 'sv'; url: string }[] = [
-  { lang: 'nb', url: selfUrl },
-];
-if (svSlug) alternates.push({ lang: 'sv', url: `https://drommeguiden.no/sv/kategori/${svSlug}/` });
+// Hreflang utledes av nb_slug, se lib/kategori-alternates.ts. Settet sto
+// tidligere for haand i hver sidefil, og hver fil kjente bare et utvalg av
+// spraakene.
+const alternates = await kategoriAlternates(entry.data.nb_slug ?? entry.data.slug);
 ---
 
 <Kategori

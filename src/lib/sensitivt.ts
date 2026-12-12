@@ -63,6 +63,19 @@ const NOTISER: Record<Lang, Notis> = {
       'Dream interpretation is reflection, not diagnosis. If the content of the dream or this article brings up strong feelings, talk to someone you trust. {lenke} lists free, confidential helplines in more than 175 countries.',
     lenke: { url: 'https://findahelpline.com/', tekst: 'Find A Helpline' },
   },
+  /*
+   * Fransk leses i flere land, som tysk, og foelger samme loesning: én linje
+   * per land i stedet for ett nummer. 3114 er Frankrikes nasjonale nummer for
+   * selvmordsforebygging, gratis og doegnaapent i hele landet, inkludert
+   * oversjoeiske departementer. 0800 32 123 er Centre de Prévention du
+   * Suicide i fransktalende Belgia. 143 er La Main Tendue — samme tjeneste
+   * som den tyske notisen oppgir som Die Dargebotene Hand.
+   */
+  fr: {
+    label: 'À méditer',
+    tekst:
+      'L’interprétation des rêves est une réflexion, pas un diagnostic. Si le contenu du rêve ou de cet article réveille des émotions fortes, parlez-en à une personne de confiance ou appelez une ligne d’écoute — en France le 3114, en Belgique le 0800 32 123, en Suisse La Main Tendue au 143.',
+  },
 };
 
 export interface SensitivtNotis {

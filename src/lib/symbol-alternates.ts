@@ -19,6 +19,7 @@ const SAMLING: Record<Lang, string> = {
   da: 'drommer-da',
   de: 'drommer-de',
   en: 'drommer-en',
+  fr: 'drommer-fr',
 };
 
 const BASE = 'https://drommeguiden.no';

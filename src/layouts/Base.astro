@@ -66,7 +66,7 @@ const fullTitle = isRoot ? brand : `${tittel} | ${brand}`;
 // helt og falt derfor ogsaa paa det norske — som sier «Droemmeguiden» med
 // norsk undertittel, mens det tyske merkenavnet er Der Traumdeuter.
 // De to nye er laget med _prosjekt/verktoy/bygg-merkebilde.sh.
-const ogImageByLang: Record<string, string> = { nb: '/og-no.png', sv: '/og-sv.png', da: '/og-da.png', de: '/og-de.png', en: '/og-en.jpg' };
+const ogImageByLang: Record<string, string> = { nb: '/og-no.png', sv: '/og-sv.png', da: '/og-da.png', de: '/og-de.png', en: '/og-en.jpg', fr: '/og-fr.png' };
 const defaultOgImage = ogImageByLang[lang] ?? '/og-no.png';
 const usingDefault = !ogImage;
 const resolvedOgImage = ogImage || defaultOgImage;

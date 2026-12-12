@@ -1,4 +1,4 @@
-import type { Lang } from '../../i18n/config';
+import type { KalkulatorLang } from '../kalkulatorer';
 
 /**
  * Brødteksten på kalkulatorsiden, ett sett per språk.
@@ -34,7 +34,7 @@ export interface SideTekst {
   ccLenke: string;
 }
 
-export const SIDE_TEKST: Record<Lang, SideTekst> = {
+export const SIDE_TEKST: Record<KalkulatorLang, SideTekst> = {
   nb: {
     tittel: 'Sol, måne og ascendant — finn ditt Big 3',
     beskrivelse: 'Regn ut soltegn, månetegn og ascendant fra fødselsdato, klokkeslett og fødested. Ekte planetposisjoner, ikke datotabeller — og riktig for alle som er født på en overgangsdag.',

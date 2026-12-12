@@ -1,0 +1,87 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="fr"
+  tittel="Politique de confidentialité"
+  beskrivelse="Lisez la politique de confidentialité du Guide des Rêves : quelles données nous collectons, pourquoi, et quels sont vos droits au titre du RGPD."
+  canonicalUrl="https://drommeguiden.no/fr/confidentialite/"
+  alternates={alternatesFor('personvern')}
+>
+  <div class="static-page">
+    <span class="static-label">Confidentialité</span>
+    <h1 class="static-title">Politique de confidentialité</h1>
+
+    <div class="prose">
+      <p>
+        Cette politique décrit les informations que drommeguiden.no collecte, pourquoi, et quels sont vos droits. Dernière mise à jour le 11 septembre 2026.
+      </p>
+
+      <h2>Qui sommes-nous</h2>
+      <p>
+        Drommeguiden.no est un site éditorial sur les rêves et le sommeil. Le site est statique et ne comporte ni compte utilisateur, ni connexion, ni base de données de données personnelles.
+      </p>
+
+      <h2>Les informations que nous collectons</h2>
+      <p>
+        Nous ne collectons ni nom, ni adresse e-mail, ni coordonnées, sauf si vous nous écrivez vous-même. Ce que nous collectons passe par des services tiers décrits ci-dessous et concerne l’utilisation du site — pas vous en tant que personne.
+      </p>
+      <p>
+        Si vous nous écrivez par e-mail, nous conservons votre message aussi longtemps que nécessaire pour y répondre.
+      </p>
+
+      <h2>Les services que nous utilisons</h2>
+      <p>
+        <strong>Google Analytics</strong> nous fournit des statistiques anonymisées sur les pages consultées. <strong>Google AdSense</strong> affiche des publicités et dépose des cookies à cette fin. <strong>Cloudflare</strong> fournit le site et dépose des cookies techniques nécessaires à son fonctionnement et à sa sécurité.
+      </p>
+
+      <h2>Publicités et liens partenaires</h2>
+      <p>
+        Le site est financé par la publicité. En plus d’AdSense, nous affichons des <strong>liens partenaires</strong> (affiliation) — des publicités pour lesquelles nous percevons une commission si vous cliquez et achetez quelque chose. Ils sont toujours signalés par la mention «&nbsp;Publicité&nbsp;» et ne vous coûtent pas plus cher que si vous alliez directement chez le fournisseur.
+      </p>
+      <p>
+        Nous ne recommandons pas ces produits sur le plan éditorial. Le fait qu’une publicité apparaisse sur le site ne constitue pas une évaluation de notre part.
+      </p>
+
+      <h2>Le journal de rêves</h2>
+      <p>
+        Si vous écrivez dans le <a href="/fr/journal/">journal de rêves</a>, le texte est enregistré exclusivement dans votre propre navigateur (localStorage). Rien ne nous est envoyé, rien n’est stocké sur un serveur, et nous ne pouvons pas lire ce que vous écrivez.
+      </p>
+
+      <h2>Base juridique du traitement</h2>
+      <p>
+        Les cookies techniques sont utilisés sur la base de l’intérêt légitime à pouvoir fournir le site. Les cookies d’analyse et de publicité ne sont déposés que si vous avez donné votre consentement dans la bannière de cookies.
+      </p>
+
+      <h2>Vos droits au titre du RGPD</h2>
+      <p>
+        Vous avez le droit d’accéder aux informations vous concernant, de les faire rectifier et de les faire effacer, le droit de limiter le traitement, le droit à la portabilité des données et le droit d’opposition. Comme nous ne conservons pas de données personnelles vous concernant en dehors d’éventuels échanges par e-mail, une demande portera en général sur ceux-ci.
+      </p>
+      <p>
+        Vous pouvez déposer une réclamation auprès de <a href="https://www.datatilsynet.no" target="_blank" rel="noopener">Datatilsynet, l’autorité norvégienne de protection des données</a>, si vous estimez que le traitement enfreint les règles.
+      </p>
+
+      <h2>Comment retirer votre consentement</h2>
+      <p>
+        Vous pouvez à tout moment modifier ou retirer votre consentement via les paramètres de cookies du site, ou en supprimant les cookies dans votre navigateur. Consultez la <a href="/fr/cookies/">page sur les cookies</a> pour plus de détails.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Les questions concernant cette politique peuvent être envoyées à <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

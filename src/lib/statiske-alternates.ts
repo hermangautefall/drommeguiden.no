@@ -16,21 +16,21 @@ import { stiFor } from './kalkulatorer';
  * slik at et nytt sprak kommer med av seg selv.
  */
 const SIDEFILER: Record<string, Record<Lang, string>> = {
-  omOss:      { nb: 'src/pages/om-oss.astro',     sv: 'src/pages/sv/om-oss.astro',     da: 'src/pages/da/om-os.astro', de: 'src/pages/de/ueber-uns.astro', en: 'src/pages/en/about.astro' },
-  kontakt:    { nb: 'src/pages/kontakt.astro',    sv: 'src/pages/sv/kontakt.astro',    da: 'src/pages/da/kontakt.astro', de: 'src/pages/de/kontakt.astro', en: 'src/pages/en/contact.astro' },
-  personvern: { nb: 'src/pages/personvern.astro', sv: 'src/pages/sv/integritet.astro', da: 'src/pages/da/privatliv.astro', de: 'src/pages/de/datenschutz.astro', en: 'src/pages/en/privacy.astro' },
-  cookies:    { nb: 'src/pages/cookies.astro',    sv: 'src/pages/sv/cookies.astro',    da: 'src/pages/da/cookies.astro', de: 'src/pages/de/cookies.astro', en: 'src/pages/en/cookies.astro' },
-  vilkar:     { nb: 'src/pages/vilkar.astro',     sv: 'src/pages/sv/villkor.astro',    da: 'src/pages/da/vilkar.astro', de: 'src/pages/de/nutzungsbedingungen.astro', en: 'src/pages/en/terms.astro' },
-  forside:    { nb: 'src/pages/index.astro',      sv: 'src/pages/sv/index.astro',      da: 'src/pages/da/index.astro', de: 'src/pages/de/index.astro', en: 'src/pages/en/index.astro' },
-  journal:    { nb: 'src/pages/journal.astro',    sv: 'src/pages/sv/journal.astro',    da: 'src/pages/da/journal.astro', de: 'src/pages/de/traumtagebuch.astro', en: 'src/pages/en/journal.astro' },
+  omOss:      { nb: 'src/pages/om-oss.astro',     sv: 'src/pages/sv/om-oss.astro',     da: 'src/pages/da/om-os.astro', de: 'src/pages/de/ueber-uns.astro', en: 'src/pages/en/about.astro', fr: 'src/pages/fr/a-propos.astro' },
+  kontakt:    { nb: 'src/pages/kontakt.astro',    sv: 'src/pages/sv/kontakt.astro',    da: 'src/pages/da/kontakt.astro', de: 'src/pages/de/kontakt.astro', en: 'src/pages/en/contact.astro', fr: 'src/pages/fr/contact.astro' },
+  personvern: { nb: 'src/pages/personvern.astro', sv: 'src/pages/sv/integritet.astro', da: 'src/pages/da/privatliv.astro', de: 'src/pages/de/datenschutz.astro', en: 'src/pages/en/privacy.astro', fr: 'src/pages/fr/confidentialite.astro' },
+  cookies:    { nb: 'src/pages/cookies.astro',    sv: 'src/pages/sv/cookies.astro',    da: 'src/pages/da/cookies.astro', de: 'src/pages/de/cookies.astro', en: 'src/pages/en/cookies.astro', fr: 'src/pages/fr/cookies.astro' },
+  vilkar:     { nb: 'src/pages/vilkar.astro',     sv: 'src/pages/sv/villkor.astro',    da: 'src/pages/da/vilkar.astro', de: 'src/pages/de/nutzungsbedingungen.astro', en: 'src/pages/en/terms.astro', fr: 'src/pages/fr/conditions.astro' },
+  forside:    { nb: 'src/pages/index.astro',      sv: 'src/pages/sv/index.astro',      da: 'src/pages/da/index.astro', de: 'src/pages/de/index.astro', en: 'src/pages/en/index.astro', fr: 'src/pages/fr/index.astro' },
+  journal:    { nb: 'src/pages/journal.astro',    sv: 'src/pages/sv/journal.astro',    da: 'src/pages/da/journal.astro', de: 'src/pages/de/traumtagebuch.astro', en: 'src/pages/en/journal.astro', fr: 'src/pages/fr/journal.astro' },
   // Seksjonsforsidene vedlikeholdt settene sine for hand og oppga bare nb+sv.
   // Samme feil som de statiske sidene hadde, og samme rettelse.
-  drommerIndex:  { nb: 'src/pages/drommer/index.astro',   sv: 'src/pages/sv/drommar/index.astro',  da: 'src/pages/da/dromme/index.astro',   de: 'src/pages/de/traeume/index.astro', en: 'src/pages/en/dreams/index.astro' },
-  sovnIndex:     { nb: 'src/pages/sovn/index.astro',      sv: 'src/pages/sv/somn/index.astro',     da: 'src/pages/da/sovn/index.astro',     de: 'src/pages/de/schlaf/index.astro', en: 'src/pages/en/sleep/index.astro' },
-  guiderIndex:   { nb: 'src/pages/guider/index.astro',    sv: 'src/pages/sv/guider/index.astro',   da: 'src/pages/da/guider/index.astro',   de: 'src/pages/de/ratgeber/index.astro', en: 'src/pages/en/guides/index.astro' },
-  kategoriIndex: { nb: 'src/pages/kategori/index.astro',  sv: 'src/pages/sv/kategori/index.astro', da: 'src/pages/da/kategori/index.astro', de: 'src/pages/de/kategorie/index.astro', en: 'src/pages/en/category/index.astro' },
-  bigThree:      { nb: 'src/pages/kalkulator/sol-mane-ascendant.astro', sv: 'src/pages/sv/kalkylator/sol-mane-ascendent.astro', da: 'src/pages/da/beregner/sol-maane-ascendant.astro', de: 'src/pages/de/rechner/sonne-mond-aszendent.astro', en: 'src/pages/en/calculator/sun-moon-rising.astro' },
-  aTilAa:        { nb: 'src/pages/drommer/a-til-aa.astro', sv: 'src/pages/sv/drommar/a-till-o.astro', da: 'src/pages/da/dromme/a-til-aa.astro', de: 'src/pages/de/traeume/a-bis-z.astro', en: 'src/pages/en/dreams/a-to-z.astro' },
+  drommerIndex:  { nb: 'src/pages/drommer/index.astro',   sv: 'src/pages/sv/drommar/index.astro',  da: 'src/pages/da/dromme/index.astro',   de: 'src/pages/de/traeume/index.astro', en: 'src/pages/en/dreams/index.astro', fr: 'src/pages/fr/reves/index.astro' },
+  sovnIndex:     { nb: 'src/pages/sovn/index.astro',      sv: 'src/pages/sv/somn/index.astro',     da: 'src/pages/da/sovn/index.astro',     de: 'src/pages/de/schlaf/index.astro', en: 'src/pages/en/sleep/index.astro', fr: 'src/pages/fr/sommeil/index.astro' },
+  guiderIndex:   { nb: 'src/pages/guider/index.astro',    sv: 'src/pages/sv/guider/index.astro',   da: 'src/pages/da/guider/index.astro',   de: 'src/pages/de/ratgeber/index.astro', en: 'src/pages/en/guides/index.astro', fr: 'src/pages/fr/guides/index.astro' },
+  kategoriIndex: { nb: 'src/pages/kategori/index.astro',  sv: 'src/pages/sv/kategori/index.astro', da: 'src/pages/da/kategori/index.astro', de: 'src/pages/de/kategorie/index.astro', en: 'src/pages/en/category/index.astro', fr: 'src/pages/fr/categorie/index.astro' },
+  bigThree:      { nb: 'src/pages/kalkulator/sol-mane-ascendant.astro', sv: 'src/pages/sv/kalkylator/sol-mane-ascendent.astro', da: 'src/pages/da/beregner/sol-maane-ascendant.astro', de: 'src/pages/de/rechner/sonne-mond-aszendent.astro', en: 'src/pages/en/calculator/sun-moon-rising.astro', fr: 'src/pages/fr/calculateur/soleil-lune-ascendant.astro' },
+  aTilAa:        { nb: 'src/pages/drommer/a-til-aa.astro', sv: 'src/pages/sv/drommar/a-till-o.astro', da: 'src/pages/da/dromme/a-til-aa.astro', de: 'src/pages/de/traeume/a-bis-z.astro', en: 'src/pages/en/dreams/a-to-z.astro', fr: 'src/pages/fr/reves/a-z.astro' },
 };
 
 /**
@@ -70,7 +70,7 @@ const SEKSJON: Partial<Record<keyof typeof SIDEFILER, keyof typeof pathSegments.
 
 const A_TIL_AA: Record<Lang, string> = {
   nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/',
-  de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/',
+  de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/', fr: '/fr/reves/a-z/',
 };
 
 const BASE = 'https://drommeguiden.no';

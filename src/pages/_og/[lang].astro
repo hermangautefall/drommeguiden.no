@@ -16,13 +16,16 @@
 import { TEGN } from '../../lib/astrologi/tegn';
 import TegnGlyfer from '../../components/TegnGlyfer.astro';
 import { SIDE_TEKST } from '../../lib/astrologi/side-tekst';
-import { supportedLangs, languages, type Lang } from '../../i18n/config';
+import { languages } from '../../i18n/config';
+import { spraakFor, type KalkulatorLang } from '../../lib/kalkulatorer';
 
+// Bare spraakene kalkulatoren finnes paa. Malen gikk tidligere over alle
+// spraak, og ville slaatt opp franske tekster som ikke er skrevet.
 export function getStaticPaths() {
-  return supportedLangs.map((lang) => ({ params: { lang } }));
+  return spraakFor('bigThree').map((lang) => ({ params: { lang } }));
 }
 
-const lang = Astro.params.lang as Lang;
+const lang = Astro.params.lang as KalkulatorLang;
 const s = SIDE_TEKST[lang];
 const merke = languages[lang].brand;
 

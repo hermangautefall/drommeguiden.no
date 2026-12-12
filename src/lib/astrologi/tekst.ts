@@ -1,4 +1,4 @@
-import type { Lang } from '../../i18n/config';
+import type { KalkulatorLang } from '../kalkulatorer';
 import type { Element, Kvalitet, Planet, Tegn } from './tegn';
 
 /**
@@ -13,7 +13,7 @@ import type { Element, Kvalitet, Planet, Tegn } from './tegn';
  * «21 mars» og «21. März» fra samme tall.
  */
 
-export const TEGN_NAVN: Record<Lang, Record<string, string>> = {
+export const TEGN_NAVN: Record<KalkulatorLang, Record<string, string>> = {
   nb: {
     vaeren: 'Væren', tyren: 'Tyren', tvillingene: 'Tvillingene', krepsen: 'Krepsen',
     loeven: 'Løven', jomfruen: 'Jomfruen', vekten: 'Vekten', skorpionen: 'Skorpionen',
@@ -41,7 +41,7 @@ export const TEGN_NAVN: Record<Lang, Record<string, string>> = {
   },
 };
 
-export const PLANET_NAVN: Record<Lang, Record<Planet, string>> = {
+export const PLANET_NAVN: Record<KalkulatorLang, Record<Planet, string>> = {
   nb: { mars: 'Mars', venus: 'Venus', merkur: 'Merkur', maanen: 'Månen', solen: 'Solen',
         pluto: 'Pluto', jupiter: 'Jupiter', saturn: 'Saturn', uranus: 'Uranus', neptun: 'Neptun' },
   sv: { mars: 'Mars', venus: 'Venus', merkur: 'Merkurius', maanen: 'Månen', solen: 'Solen',
@@ -54,7 +54,7 @@ export const PLANET_NAVN: Record<Lang, Record<Planet, string>> = {
         pluto: 'Pluto', jupiter: 'Jupiter', saturn: 'Saturn', uranus: 'Uranus', neptun: 'Neptune' },
 };
 
-export const ELEMENT_NAVN: Record<Lang, Record<Element, string>> = {
+export const ELEMENT_NAVN: Record<KalkulatorLang, Record<Element, string>> = {
   nb: { ild: 'Ild',   jord: 'Jord', luft: 'Luft', vann: 'Vann' },
   sv: { ild: 'Eld',   jord: 'Jord', luft: 'Luft', vann: 'Vatten' },
   da: { ild: 'Ild',   jord: 'Jord', luft: 'Luft', vann: 'Vand' },
@@ -62,7 +62,7 @@ export const ELEMENT_NAVN: Record<Lang, Record<Element, string>> = {
   en: { ild: 'Fire',  jord: 'Earth', luft: 'Air', vann: 'Water' },
 };
 
-export const KVALITET_NAVN: Record<Lang, Record<Kvalitet, string>> = {
+export const KVALITET_NAVN: Record<KalkulatorLang, Record<Kvalitet, string>> = {
   nb: { kardinal: 'Kardinal', fast: 'Fast',  bevegelig: 'Bevegelig' },
   sv: { kardinal: 'Kardinal', fast: 'Fast',  bevegelig: 'Rörlig' },
   da: { kardinal: 'Kardinal', fast: 'Fast',  bevegelig: 'Bevægelig' },
@@ -76,11 +76,11 @@ export const KVALITET_NAVN: Record<Lang, Record<Kvalitet, string>> = {
  * Engelsk bruker en-GB: resten av det engelske innholdet på nettstedet er
  * konsekvent britisk, og «21 March» hører til der «March 21» ikke gjør det.
  */
-const DATO_LOCALE: Record<Lang, string> = {
+const DATO_LOCALE: Record<KalkulatorLang, string> = {
   nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB',
 };
 
-function datoOrd(lang: Lang, [maaned, dag]: [number, number]): string {
+function datoOrd(lang: KalkulatorLang, [maaned, dag]: [number, number]): string {
   // Året er vilkårlig; bare måned og dag vises. 2001 er ikke skuddår, så
   // 29. februar kan ikke oppstå ved et uhell.
   return new Intl.DateTimeFormat(DATO_LOCALE[lang], { day: 'numeric', month: 'long' })
@@ -88,11 +88,11 @@ function datoOrd(lang: Lang, [maaned, dag]: [number, number]): string {
 }
 
 /** «21. mars – 19. april», på riktig språk. */
-export function datoSpenn(lang: Lang, tegn: Tegn): string {
+export function datoSpenn(lang: KalkulatorLang, tegn: Tegn): string {
   return `${datoOrd(lang, tegn.fra)} – ${datoOrd(lang, tegn.til)}`;
 }
 
 /** Tegnnavnene som ett oppslag id → navn, til bruk i nettleseren. */
-export function tegnNavn(lang: Lang): Record<string, string> {
+export function tegnNavn(lang: KalkulatorLang): Record<string, string> {
   return TEGN_NAVN[lang];
 }

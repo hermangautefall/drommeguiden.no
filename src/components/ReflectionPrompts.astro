@@ -84,11 +84,33 @@ const labelsByLang: Record<Lang, {
     delete: 'Delete',
     confirmDelete: 'Delete this reflection?',
   },
+  /*
+   * q3 er den eneste av de tre som setter inn symbolnavnet, og fransk taaler
+   * ikke den malen de andre bruker. «rêver de» trekkes sammen med artikkelen
+   * — «de» + «un serpent» er «d’un serpent» — saa «rêvé de ${displayName}»
+   * ville gitt «rêvé de un serpent» paa de sidene der etiketten har artikkel.
+   * Spoersmaalet er derfor formulert med symbolet som egen etikett foran
+   * kolon, som staar riktig uansett hva etiketten er.
+   */
+  fr: {
+    heading: 'Le Guide des Rêves recommande',
+    intro: 'Les rêves donnent rarement une réponse simple — ils vous parlent par images et par émotions. Demandez-vous :',
+    q1: 'Quelle émotion vous est restée au réveil ?',
+    q2: 'Que se passe-t-il dans votre vie en ce moment ?',
+    q3: `${displayName} : ce rêve vous est-il déjà revenu ?`,
+    placeholder: 'Écrivez votre réflexion ici...',
+    save: 'Enregistrer ma réflexion',
+    saved: 'Enregistré !',
+    previousTitle: 'Réflexions précédentes',
+    previousEmpty: 'Aucune réflexion enregistrée pour l’instant — commencez ci-dessus.',
+    delete: 'Supprimer',
+    confirmDelete: 'Supprimer cette réflexion ?',
+  },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
 const questions = [labels.q1, labels.q2, labels.q3];
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 ---
 

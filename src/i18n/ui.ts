@@ -277,6 +277,61 @@ export const ui = {
     'dato.publisert': 'Published',
     'dato.oppdatert': 'Updated',
   },
+  fr: {
+    'nav.symboler': 'Symboles',
+    'nav.kategorier': 'Catégories',
+    'nav.guider': 'Guides',
+    'nav.sovn': 'Sommeil',
+    'nav.omOss': 'À propos',
+    'nav.kontakt': 'Contact',
+    'nav.personvern': 'Confidentialité',
+    'nav.vilkar': 'Conditions',
+    'nav.journal': 'Journal de rêves',
+    'nav.kalkulatorer': 'Calculateurs',
+
+    'cta.utforskSymboler': 'Explorer les symboles',
+    'cta.lesMer': 'En savoir plus',
+    'cta.tilbake': 'Retour',
+    'cta.lesGuidene': 'Lire les guides',
+
+    'hero.undertittel': 'Explorez le guide des rêves',
+    'hero.beskrivelse': 'Parcourez plus de 200 symboles oniriques — du serpent et de l’océan aux dents et au vol. Fondé sur la recherche comme sur la tradition populaire.',
+
+    'sok.placeholder': 'Rechercher un symbole de rêve...',
+
+    'footer.tagline': 'Votre guide des rêves et de leur signification.',
+    'footer.utforsk': 'Explorer',
+    'footer.populart': 'Populaire',
+    'footer.info': 'Infos',
+    'footer.copyright': 'Tous droits réservés.',
+
+    'symbol.tolkningerTittel': 'Interprétations courantes',
+    'symbol.tlDr': 'Interprétation rapide',
+    'symbol.metaPublisert': 'Publié le',
+    'symbol.lesetid': 'min de lecture',
+    'symbol.relaterte': 'Symboles oniriques associés',
+    'symbol.utforskVidere': 'Poursuivre l’exploration',
+
+    'sovn.tittel': 'Sommeil',
+    'sovn.subtitle': 'Science, habitudes et meilleures nuits — tout ce qu’il faut savoir sur le sommeil, sur la base de la recherche.',
+    'sovn.artikler': 'articles',
+    'sovn.seksjon': 'La rubrique sommeil',
+    'sovn.forbindelsen': 'Le lien',
+    'sovn.bridgeTittel': 'Le sommeil et les rêves sont liés',
+    'sovn.bridgeTekst': 'Les rêves surviennent pendant le sommeil paradoxal — et la qualité de votre sommeil influence directement ce que vous rêvez. Explorez plus de 200 symboles oniriques dans notre guide complet.',
+    'sovn.bridgeCta': 'Explorer les symboles oniriques',
+
+    'sitemap.alle': 'Tous les symboles oniriques',
+    'sitemap.alleSovn': 'Tous les articles sur le sommeil',
+    'sitemap.alleGuider': 'Tous les guides',
+    'sitemap.alleKategorier': 'Toutes les catégories',
+
+    'lang.label': 'Langue',
+    'lang.bytt': 'Changer de langue',
+
+    'dato.publisert': 'Publié',
+    'dato.oppdatert': 'Mis à jour',
+  },
 } as const satisfies Record<Lang, Record<string, string>>;
 
 export type UIKey = keyof typeof ui.nb;

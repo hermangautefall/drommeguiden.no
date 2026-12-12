@@ -1,0 +1,68 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+import { getAuthor } from '../../data/authors';
+
+const author = getAuthor('default');
+const navn = author.navnPerSprak?.fr ?? author.name;
+---
+
+<Base
+  lang="fr"
+  tittel="À propos"
+  beskrivelse="Le Guide des Rêves est fait pour vous qui vous réveillez avec un rêve en tête. Découvrez qui nous sommes et comment nous travaillons sur ce site."
+  canonicalUrl="https://drommeguiden.no/fr/a-propos/"
+  alternates={alternatesFor('omOss')}
+>
+  <div class="static-page">
+    <span class="static-label">À propos</span>
+    <h1 class="static-title">À propos du Guide des Rêves</h1>
+
+    <div class="prose">
+      <p>
+        Le Guide des Rêves est fait pour vous, qui vous réveillez avec un rêve en tête et voulez savoir ce qu’il signifie. Nous pensons que les rêves sont une source précieuse de connaissance de soi — ni magie ni divination, mais une fenêtre ouverte sur l’inconscient, qui mérite d’être prise au sérieux.
+      </p>
+
+      <h2>Qui est derrière le site</h2>
+      <p>Le Guide des Rêves est dirigé et rédigé par <strong>{navn}</strong>.</p>
+
+      <h2>Pourquoi ce site existe</h2>
+      <p>
+        L’essentiel de ce que l’on trouve sur les rêves est soit constitué de petits dictionnaires superficiels, soit de sites de divination sans fondement sérieux. Nous avons estimé que le sujet méritait mieux — une ressource sérieuse, chaleureuse et agréable à lire, qui ne soit ni réductrice ni mystique. Nous écrivons parce que les rêves font partie de la vie humaine, qu’ils fascinent les êtres humains à travers les époques et les cultures, et parce que le langage d’images de la nuit mérite le même respect que celui du jour.
+      </p>
+
+      <h2>Notre façon de travailler sur l’interprétation des rêves</h2>
+      <p>
+        Nous combinons trois sources lorsque nous écrivons sur les symboles oniriques. L’<strong>héritage nordique</strong> nous donne un langage symbolique local, qui manque souvent aux livres de rêves internationaux. La <strong>psychologie jungienne</strong> nous donne un vocabulaire pour les archétypes de l’inconscient, la persona et le processus d’individuation. Les <strong>approches comparées des cultures et des religions</strong> apportent les perspectives de l’islam, de l’hindouisme, du bouddhisme, des traditions autochtones et des mythologies du monde — car les rêves n’ont jamais été un phénomène purement local.
+      </p>
+      <p>
+        Nous évitons délibérément les affirmations absolues. Vous ne lirez jamais chez nous «&nbsp;ce rêve SIGNIFIE que…&nbsp;»&nbsp;; vous lirez «&nbsp;peut signifier&nbsp;», «&nbsp;est souvent interprété comme&nbsp;» et «&nbsp;demandez-vous&nbsp;». Les rêves sont personnels, et l’interprétation reste toujours la vôtre.
+      </p>
+
+      <h2>Notre façon de travailler sur le sommeil</h2>
+      <p>
+        La rubrique consacrée au sommeil repose sur d’autres bases que les pages sur les rêves. Nous y écrivons sur la science du sommeil, l’hygiène du sommeil et les troubles du sommeil, en nous appuyant sur des recherches évaluées par les pairs, des recommandations cliniques et les recommandations des autorités de santé. Nous ne donnons jamais de conseils médicaux concrets. Des difficultés de sommeil qui durent ou qui vous pèsent doivent toujours être évaluées par votre médecin ou par un spécialiste du sommeil.
+      </p>
+
+      <h2>Nous ne sommes pas thérapeutes</h2>
+      <p>
+        Il est important que ce point soit clair&nbsp;: nous ne sommes ni psychologues, ni psychiatres, ni thérapeutes, ni médecins. Le contenu ne remplace pas une aide professionnelle en matière de santé. Nous proposons de la <em>réflexion</em>, pas un <em>diagnostic</em>. Si vous êtes aux prises avec des cauchemars récurrents, de graves troubles du sommeil, un traumatisme ou une maladie psychique, nous vous encourageons vivement à en parler avec votre médecin ou avec un professionnel qualifié.
+      </p>
+
+      <h2>Corrections et retours</h2>
+      <p>
+        Nous accueillons à bras ouverts les retours, les corrections et les suggestions. Vous avez repéré une erreur factuelle, un passage peu clair, un symbole qui vous manque, ou un angle culturel que nous avons mal cerné&nbsp;? <a href="/fr/contact/">Écrivez-nous</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

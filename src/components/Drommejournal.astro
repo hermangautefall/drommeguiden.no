@@ -171,6 +171,37 @@ const T: Record<Lang, Record<string, string>> = {
     ingenSymboler: 'No symbols selected',
     fjern: 'Remove',
   },
+  fr: {
+    nyTittel: 'Noter un rêve',
+    datoLabel: 'Nuit du',
+    tekstLabel: 'Qu’avez-vous rêvé ?',
+    tekstPlaceholder: 'Écrivez autant ou aussi peu que vous le souhaitez. Les détails qui reviennent en premier sont souvent les plus parlants.',
+    folelseLabel: 'Ce que vous ressentiez au réveil',
+    folelseValg: 'Choisir une émotion',
+    symbolLabel: 'Symboles du rêve',
+    symbolHjelp: 'Cherchez et sélectionnez. Vous pouvez en ajouter plusieurs.',
+    symbolPlaceholder: 'Rechercher un symbole …',
+    lagre: 'Enregistrer dans le journal',
+    lagret: 'Enregistré',
+    minJournal: 'Mon journal',
+    tom: 'Le journal est encore vide. Notez votre premier rêve ci-dessus — cela prend une minute, et c’est là que les motifs commencent.',
+    slett: 'Supprimer',
+    bekreftSlett: 'Supprimer cette entrée ? Elle ne pourra pas être récupérée.',
+    monstre: 'Vos motifs',
+    antall: 'rêves consignés',
+    mestBrukte: 'Les symboles dont vous rêvez le plus souvent',
+    folelsesfordeling: 'Ce que vous ressentez au réveil',
+    forLite: 'Consignez encore quelques rêves et les motifs commenceront à se dessiner ici.',
+    eksport: 'Télécharger le journal',
+    eksportert: 'Exporté',
+    eksportHjelp: 'Tout reste uniquement dans ce navigateur. Si vous effacez les données de navigation, le journal disparaît — téléchargez-le de temps en temps.',
+    personvern: 'Votre journal est enregistré uniquement dans votre propre navigateur. Rien ne nous est envoyé, et nous ne pouvons pas le lire.',
+    tidligere: 'Réflexions issues des pages de symboles',
+    tidligereHjelp: 'Ce sont les notes que vous avez enregistrées au bas de certaines pages de symboles. Elles figurent ici parce qu’elles vont avec le reste.',
+    lesMer: 'En savoir plus sur le symbole',
+    ingenSymboler: 'Aucun symbole sélectionné',
+    fjern: 'Retirer',
+  },
 };
 const t = T[lang] ?? T.nb;
 
@@ -200,9 +231,14 @@ const FOLELSER: Record<Lang, { v: string; l: string }[]> = {
     { v: 'sorg', l: 'Sadness' }, { v: 'frykt', l: 'Fear' }, { v: 'forvirring', l: 'Confusion' },
     { v: 'lettelse', l: 'Relief' }, { v: 'sinne', l: 'Anger' }, { v: 'noytral', l: 'Neutral' },
   ],
+  fr: [
+    { v: 'ro', l: 'Calme' }, { v: 'uro', l: 'Inquiétude' }, { v: 'glede', l: 'Joie' },
+    { v: 'sorg', l: 'Tristesse' }, { v: 'frykt', l: 'Peur' }, { v: 'forvirring', l: 'Confusion' },
+    { v: 'lettelse', l: 'Soulagement' }, { v: 'sinne', l: 'Colère' }, { v: 'noytral', l: 'Neutre' },
+  ],
 };
 const folelser = FOLELSER[lang] ?? FOLELSER.nb;
-const dateLocale: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB' };
+const dateLocale: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
 ---
 
 <div

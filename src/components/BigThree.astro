@@ -9,10 +9,11 @@
  */
 
 import { defaultLang, type Lang } from '../i18n/config';
+import type { KalkulatorLang } from '../lib/kalkulatorer';
 import { tegnNavn, ELEMENT_NAVN } from '../lib/astrologi/tekst';
 
 interface Props {
-  lang?: Lang;
+  lang?: KalkulatorLang;
 }
 const { lang = defaultLang } = Astro.props;
 
@@ -154,12 +155,12 @@ const t = T[lang];
  * løft til Storbritannia ville skjøvet amerikanske byer nedover.
  */
 const HJEMLAND: Record<Lang, string[]> = {
-  nb: ['NO'], sv: ['SE'], da: ['DK'], de: ['DE', 'AT', 'CH'], en: [],
+  nb: ['NO'], sv: ['SE'], da: ['DK'], de: ['DE', 'AT', 'CH'], en: [], fr: [],
 };
 
 // Månedsnavnene kommer fra Intl, ikke fra fem håndskrevne lister.
 const MAANED_LOCALE: Record<Lang, string> = {
-  nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB',
+  nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR',
 };
 const maanedNavn = new Intl.DateTimeFormat(MAANED_LOCALE[lang], { month: 'long' });
 const MAANEDER = Array.from({ length: 12 }, (_, i) =>

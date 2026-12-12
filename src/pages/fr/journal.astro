@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+import Drommejournal from '../../components/Drommejournal.astro';
+import { alternatesFor } from '../../lib/statiske-alternates';
+---
+
+<Base
+  lang="fr"
+  tittel="Journal de rêves"
+  beskrivelse="Un journal de rêves simple, à remplir chaque matin. Notez votre rêve, repérez les symboles et voyez les motifs apparaître. Tout reste dans votre navigateur."
+  canonicalUrl="https://drommeguiden.no/fr/journal/"
+  alternates={alternatesFor('journal')}
+>
+  <div class="journal-side">
+    <span class="static-label">Outil</span>
+    <h1 class="static-title">Journal de rêves</h1>
+
+    <div class="prose journal-intro">
+      <p>
+        Ce que vous retenez d’un rêve s’efface vite. Les premières minutes après le réveil sont
+        en général les seules dont vous disposez — au petit-déjeuner, il ne reste souvent
+        qu’une impression. C’est pourquoi tenir un journal est ce que vous pouvez faire de plus
+        simple et de plus efficace pour mieux comprendre vos rêves&nbsp;: non pas parce que
+        l’écriture interprète quoi que ce soit en elle-même, mais parce qu’elle vous donne
+        quelque chose à relire.
+      </p>
+      <p>
+        Ce qui rend le journal utile, ce n’est pas un rêve isolé. C’est ce qui revient. Un
+        symbole que vous aviez pris pour un hasard la première fois s’avère être apparu huit
+        fois en deux mois. Un sentiment que vous associez aux cauchemars appartient en réalité
+        à un tout autre genre de rêve. Des motifs invisibles nuit après nuit apparaissent
+        lorsqu’ils sont alignés les uns sous les autres.
+      </p>
+    </div>
+
+    <Drommejournal lang="fr" />
+
+    <div class="prose journal-rad">
+      <h2>Comment tirer le meilleur parti du journal</h2>
+      <p>
+        <strong>Écrivez avant de faire autre chose.</strong> Laissez le téléphone de côté et ne
+        vous levez pas. La mémoire des rêves s’affaiblit vite dès que vous commencez à penser à
+        la journée. Si vous n’avez que trois mots-clés, ce seront ces trois-là.
+      </p>
+      <p>
+        <strong>Écrivez au présent.</strong> «&nbsp;Je suis dans un couloir et la porte est
+        verrouillée&nbsp;» fait remonter plus de choses que «&nbsp;j’ai rêvé que j’étais dans un
+        couloir&nbsp;». Le présent vous garde dans la scène, et les détails viennent plus
+        facilement.
+      </p>
+      <p>
+        <strong>Notez le sentiment, pas seulement l’action.</strong> Deux personnes peuvent
+        rêver presque le même déroulement et se réveiller pour des raisons très différentes. Le
+        sentiment au réveil est souvent la meilleure piste sur ce dont parlait le rêve — et c’est
+        aussi la première chose que l’on oublie.
+      </p>
+      <p>
+        <strong>Repérez les symboles, mais n’interprétez pas tout de suite.</strong> Le repérage
+        sert à pouvoir compter plus tard. L’interprétation peut attendre que vous ayez quinze
+        notes et de quoi comparer.
+      </p>
+      <p>
+        <strong>N’écrivez pas toutes les nuits.</strong> La plupart de ceux qui essaient de tenir
+        un journal quotidien abandonnent en moins de deux semaines. Trois matins par semaine
+        pendant six mois vous apporteront bien plus que quinze jours d’affilée.
+      </p>
+
+      <h2>Vie privée et conservation</h2>
+      <p>
+        Le journal se trouve exclusivement dans votre navigateur, dans ce qu’on appelle le
+        localStorage. Rien ne nous est envoyé, rien n’est stocké sur un serveur, et nous n’avons
+        aucun moyen de lire ce que vous écrivez. Cela signifie aussi que le journal est lié à ce
+        navigateur précis sur cet appareil précis&nbsp;: il ne vous suit pas sur votre mobile, et
+        il disparaît si vous effacez les données du navigateur ou naviguez en mode privé. C’est
+        pourquoi le bouton de téléchargement existe — utilisez-le de temps en temps.
+      </p>
+
+      <h2>Pour aller plus loin</h2>
+      <p>
+        Si vous voulez approfondir un symbole en particulier, les interprétations se trouvent
+        sous <a href="/fr/reves/">symboles oniriques</a>, et elles sont aussi classées
+        <a href="/fr/categorie/">par thème</a>. Si vous ne savez pas par où commencer,
+        <a href="/fr/reves/perdre-ses-dents/">perdre ses dents</a> et
+        <a href="/fr/reves/tomber/">tomber</a> comptent parmi les rêves que le plus de gens ont faits.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .journal-side {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .static-label {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+  }
+  .static-title {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    color: var(--color-text-heading);
+    margin-bottom: 24px;
+    font-weight: 400;
+  }
+  @media (min-width: 768px) {
+    .static-title { font-size: 44px; }
+  }
+  .journal-intro { margin-bottom: 2.5rem; }
+  .journal-rad { margin-top: 3rem; }
+  .journal-rad h2 { margin-top: 2.5rem; }
+</style>

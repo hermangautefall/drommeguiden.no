@@ -15,10 +15,10 @@ import { TEGN } from '../lib/astrologi/tegn';
 import { TEGN_NAVN, PLANET_NAVN, ELEMENT_NAVN, KVALITET_NAVN, datoSpenn }
   from '../lib/astrologi/tekst';
 import { SIDE_TEKST } from '../lib/astrologi/side-tekst';
-import type { Lang } from '../i18n/config';
+import type { KalkulatorLang } from '../lib/kalkulatorer';
 
 interface Props {
-  lang: Lang;
+  lang: KalkulatorLang;
   /** Full URL til denne språkversjonen. */
   canonical: string;
   /** Delingsbilde for språket. */

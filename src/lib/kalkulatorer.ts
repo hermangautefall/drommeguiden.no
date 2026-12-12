@@ -1,6 +1,19 @@
 import { supportedLangs, type Lang } from '../i18n/config';
 
 /**
+ * Spraakene kalkulatortekstene faktisk er skrevet for.
+ *
+ * `sti` under er Partial fordi en sidefil kan mangle paa et spraak. Tekstene i
+ * lib/astrologi er en annen sak: de er ikke skrevet paa fransk, og typen deres
+ * skal ikke late som det. Et `Record<Lang, …>` der ville gitt `undefined` ved
+ * oppslag paa fransk — og siden prosjektet verken har `tsc` eller
+ * `astro check`, uten at noe sa fra foer siden var tom. Naar fransk engang
+ * faar kalkulator, er det denne typen som skal utvides, og da peker den paa
+ * alt som maa fylles.
+ */
+export type KalkulatorLang = Exclude<Lang, 'fr'>;
+
+/**
  * Registeret over kalkulatorer.
  *
  * Header-menyen, footer-kolonnen og hreflang-settet leser herfra, saa en ny

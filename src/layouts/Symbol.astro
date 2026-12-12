@@ -1,5 +1,5 @@
 ---
-import { kortTittel } from '../lib/symbol-etikett';
+import { kortTittel, deFr } from '../lib/symbol-etikett';
 import Base from './Base.astro';
 import TLDRBoks from '../components/TLDRBoks.astro';
 import VanligeVarianter from '../components/VanligeVarianter.astro';
@@ -45,16 +45,23 @@ interface Props {
 }
 
 const { tittel, kortbeskrivelse, tolkninger_kort, relaterte, relaterte_sovn, varianter, slug, kategori, dato, oppdatert, bilde, leseminutter, author, sensitivt, lang = defaultLang, alternates = [] } = Astro.props;
-const sovnCollectionByLang: Record<Lang, string> = { nb: 'sovn', sv: 'sovn-sv', da: 'sovn-da', de: 'sovn-de', en: 'sovn-en' };
+const sovnCollectionByLang: Record<Lang, string> = { nb: 'sovn', sv: 'sovn-sv', da: 'sovn-da', de: 'sovn-de', en: 'sovn-en', fr: 'sovn-fr' };
 const sovnCollection = sovnCollectionByLang[lang] ?? sovnCollectionByLang.nb;
-const alleSovn = await getCollection(sovnCollection as any);
+// Et oppslag mot en tom samling logger en advarsel per side, slik
+// lib/sections.ts beskriver. Fransk har ingen soevnartikler ennaa, og det ga
+// én linje i byggeloggen for hver av de 40 franske symbolsidene.
+//
+// Vilkaaret er `relaterte_sovn`, ikke spraaket. De fleste sidene paa alle
+// spraak har ingen soevnlenker i frontmatteren, og da er hele samlingen lest
+// for aa slaa opp ingenting.
+const alleSovn = relaterte_sovn?.length ? await getCollection(sovnCollection as any) : [];
 const relaterteSovnArtikler = (relaterte_sovn || [])
   .map((s) => alleSovn.find((a: any) => a.data.slug === s))
   .filter(Boolean);
 const resolvedAuthor = getAuthor(author);
 const forfatterNavn = resolvedAuthor.navnPerSprak?.[lang] ?? resolvedAuthor.name;
 const og = await resolveOgImage(bilde);
-const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read' };
+const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read', fr: 'min de lecture' };
 const lesetidLabel = lesetidLabelByLang[lang] ?? lesetidLabelByLang.nb;
 const bildeFilnavn = bilde ? bilde.split('/').pop() : undefined;
 // Brukes i broedsmulen og i BreadcrumbSchema, som Google leser.
@@ -69,13 +76,13 @@ const langConfig = languages[lang];
 const baseSite = 'https://drommeguiden.no';
 const canonical = `${baseSite}${pathFor(lang, 'drommer', slug)}`;
 
-const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/' };
+const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/' };
 const aboutUrl = aboutUrlByLang[lang] ?? aboutUrlByLang.nb;
-const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by' };
+const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par' };
 const bylineLabel = bylineLabelByLang[lang] ?? bylineLabelByLang.nb;
-const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated' };
+const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated', fr: 'Dernière mise à jour' };
 const oppdatertLabel = oppdatertLabelByLang[lang] ?? oppdatertLabelByLang.nb;
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
@@ -88,6 +95,7 @@ const labelsByLang: Record<Lang, { hjem: string; symboler: string; breadcrumb: s
   da: { hjem: 'Hjem', symboler: 'Symboler', breadcrumb: 'Brødkrummer' },
   de: { hjem: 'Start', symboler: 'Symbole', breadcrumb: 'Brotkrumen' },
   en: { hjem: 'Home', symboler: 'Symbols', breadcrumb: 'Breadcrumbs' },
+  fr: { hjem: 'Accueil', symboler: 'Symboles', breadcrumb: 'Fil d’Ariane' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
@@ -275,6 +283,15 @@ const crumbs = [
                 `What does it mean to dream about ${symbol}?`,
                 `What does ${symbol} symbolize in dreams?`,
                 `Is it bad to dream about ${symbol}?`,
+              ],
+              // «rêver de» trekkes sammen med artikkelen i etiketten, saa
+              // preposisjonen kan ikke staa i malen slik de fire andre har
+              // den: «rêver de un serpent» er ikke fransk. deFr setter den
+              // sammen riktig — se lib/symbol-etikett.ts.
+              fr: [
+                `Que signifie rêver ${deFr(symbol)} ?`,
+                `Que symbolise ${symbol} dans les rêves ?`,
+                `Est-ce un mauvais signe de rêver ${deFr(symbol)} ?`,
               ],
             };
             const patterns = patternsByLang[lang] ?? patternsByLang.nb;

@@ -10,7 +10,7 @@ import type { Lang } from '../i18n/config';
  * `text-transform: capitalize` ble det «Avdod Person». Etiketten utledes nå
  * fra artikkelens egen tittel.
  */
-const MAPPE: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en' };
+const MAPPE: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr' };
 
 /**
  * Halen er en spoersmaalsformulering etter tankestrek. Moenstret er generisk
@@ -24,6 +24,9 @@ const HALE: Record<Lang, RegExp> = {
   da: / — [^—]*\?$/,
   de: / — [^—]*\?$/,
   en: / — [^—]*\?$/,
+  // Fransk setter et ikke-brytende mellomrom foran spoersmaalstegnet. Klassen
+  // tar baade det og et vanlig, slik at halen kuttes uansett hvilket som sto der.
+  fr: / — [^—]*[?]$/,
 };
 
 const HODE: Record<Lang, RegExp> = {
@@ -33,7 +36,40 @@ const HODE: Record<Lang, RegExp> = {
   // Tysk: «Träume von» styrer dativ, «Träumen von» og «Vom … träumen» finnes ogsaa.
   de: /^Träume vom |^Träumen vom |^Träume von |^Träumen von |^Vom |^Von /i,
   en: /^Dreaming (?:of|about) |^Dream about |^Dreams about /i,
+  // Reserve for franske titler som ikke foelger moensteret. Hovedregelen er
+  // FR_HODE under — fransk kan ikke bare stryke hodet.
+  fr: /^Rêver |^Rêves? /i,
 };
+
+/**
+ * Fransk hode: preposisjonen vekk, artikkelen tilbake.
+ *
+ * «Rêver du feu» er «rêver» + «de» + «le feu». Stryker man hele «Rêver du »,
+ * slik de fire andre spraakene kan stryke sitt hode, staar «feu» igjen uten
+ * artikkel — og da kan etiketten ikke settes tilbake i en setning, for
+ * «rêver de feu» er ikke fransk. Sammentrekningene loeses derfor opp:
+ * du→le, des→les, de l’→l’, de la→la. Etter «d’» staar artikkelen allerede
+ * i etiketten («d’un serpent» gir «un serpent»), og etter «de» staar det et
+ * substantiv uten artikkel («de serpents» gir «serpents»).
+ *
+ * Rekkefoelgen er ikke vilkaarlig: «de la » og «de l’» maa proeves foer
+ * «de », ellers spiser den korte varianten forbokstaven i artikkelen.
+ * `deFr` lenger ned er veien tilbake.
+ */
+const FR_HODE: [RegExp, string][] = [
+  [/^Rêver du /i, 'le '],
+  [/^Rêver des /i, 'les '],
+  [/^Rêver de la /i, 'la '],
+  [/^Rêver de l['\u2019]/i, 'l\u2019'],
+  [/^Rêver d['\u2019]/i, ''],
+  [/^Rêver de /i, ''],
+  [/^Rêves? du /i, 'le '],
+  [/^Rêves? des /i, 'les '],
+  [/^Rêves? de la /i, 'la '],
+  [/^Rêves? de l['\u2019]/i, 'l\u2019'],
+  [/^Rêves? d['\u2019]/i, ''],
+  [/^Rêves? de /i, ''],
+];
 
 /**
  * Alt etter kolon.
@@ -61,6 +97,7 @@ const STED: Record<Lang, RegExp> = {
   da: / i drømme$| i drømmen$/i,
   de: / im Traum$| träumen$/i,
   en: / in dreams$| in a dream$| in the dream$/i,
+  fr: / en rêve$| dans un rêve$| dans les rêves$| dans le rêve$/i,
 };
 
 /**
@@ -70,6 +107,19 @@ const STED: Record<Lang, RegExp> = {
  * seg under A. Artikkelen sier ingenting i en etikett, og fjernes.
  */
 const ARTIKKEL_EN = /^(?:a|an|the) (?=\S)/i;
+
+/**
+ * Fransk, som engelsk: etter at preposisjonen er strippet staar artikkelen
+ * igjen — «Rêver d’un serpent» gir «un serpent». Den fjernes bare der den
+ * klumper en liste sammen, slik ARTIKKEL_EN brukes. «l’» har ingen
+ * mellomrom etter seg og maa derfor ha sitt eget alternativ.
+ *
+ * `votre` staar med, og det er ikke en artikkel. Fransk uttrykker flere av
+ * disse droemmene med eieform der de andre spraakene har artikkel: «Rêver de
+ * votre ex», «Rêver de votre père décédé». Uten den ville tre oppslag havnet
+ * under V i den alfabetiske listen, og «Votre ex» hoerer under E.
+ */
+const ARTIKKEL_FR = /^(?:un|une|des|le|la|les|du|votre|vos)\s+|^l['\u2019]/i;
 
 /** Tysk boeyer artikkelen etter kasus: «Traeume von einer …» gir «einer …». */
 const ARTIKKEL_DE = /^(?:der|die|das|den|dem|des|ein|eine|einer|einem|einen|eines) (?=\S)/i;
@@ -107,6 +157,7 @@ const OVERSTYR: Record<Lang, Record<string, string>> = {
     'jemanden-toeten': 'jemanden töten',
   },
   en: {},
+  fr: {},
 };
 
 function storForbokstav(s: string): string {
@@ -141,6 +192,31 @@ export function deNominativ(s: string): string {
 }
 
 /**
+ * «rêver» + en fransk etikett: preposisjonen `de` satt riktig sammen.
+ *
+ * Motsatt vei av FR_HODE. Brukes der en mal setter symbolnavnet inn i en
+ * setning — i praksis FAQPage-schemaet paa symbolsidene, som Google leser.
+ * «rêver de un serpent» er ikke fransk, og en mal med `de ${navn}` gir
+ * nettopp det paa hver side der etiketten har artikkel.
+ *
+ * Etiketten er smaa bokstaver der den brukes, saa `de l’eau` og `de la mort`
+ * treffer paa små `l` og `la`.
+ */
+export function deFr(etikett: string): string {
+  const e = etikett.trim();
+  if (/^les /i.test(e)) return `des ${e.slice(4)}`;
+  if (/^le /i.test(e)) return `du ${e.slice(3)}`;
+  if (/^la /i.test(e)) return `de la ${e.slice(3)}`;
+  if (/^l['\u2019]/i.test(e)) return `de ${e}`;
+  // Elisjon foran vokal. `h` staar utenfor med vilje: fransk har baade stum
+  // og aspirert h («d’un hibou», men «de la hache»), og de kan ikke skilles
+  // mekanisk. Etikettene i korpuset har artikkel der substantivet trenger en,
+  // saa `h` uten artikkel er sjeldent nok til aa la staa.
+  if (/^[aàâeéèêëiîïoôuùûy]/i.test(e)) return `d\u2019${e}`;
+  return `de ${e}`;
+}
+
+/**
  * Symbolets korte navn, utledet av artikkelens tittel.
  *
  * Tre steder trengte dette og hadde hver sin kopi av reglene: denne filen,
@@ -158,13 +234,19 @@ export function kortTittel(
   let s = tittel
     .replace(HALE[lang], '')
     .replace(KOLON, '')
-    .replace(STED[lang], '')
-    .replace(HODE[lang], '');
+    .replace(STED[lang], '');
+  if (lang === 'fr') {
+    const treff = FR_HODE.find(([m]) => m.test(s));
+    s = treff ? s.replace(treff[0], treff[1]) : s.replace(HODE.fr, '');
+  } else {
+    s = s.replace(HODE[lang], '');
+  }
   // Tysk artikkel er dativrest etter «von» og skal alltid vekk: «von einer
   // Schlange» gir «einer Schlange». Engelsk artikkel er en del av navnet
   // («A beach») og fjernes bare der den klumper en liste sammen.
   if (lang === 'de') s = s.replace(ARTIKKEL_DE, '');
   if (lang === 'en' && utenArtikkel) s = s.replace(ARTIKKEL_EN, '');
+  if (lang === 'fr' && utenArtikkel) s = s.replace(ARTIKKEL_FR, '');
   const stor = storForbokstav(s.trim());
   return lang === 'de' ? deNominativ(stor) : stor;
 }

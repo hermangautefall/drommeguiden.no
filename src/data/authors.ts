@@ -32,6 +32,7 @@ export const authors: Record<string, Author> = {
       da: 'Drømmeguidens redaktion',
       de: 'Die Redaktion des Traumdeuters',
       en: 'The Dream Guide editorial team',
+      fr: 'La rédaction du Guide des Rêves',
     },
     url: '/om-oss/',
     type: 'Organization',

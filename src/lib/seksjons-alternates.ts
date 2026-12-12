@@ -22,9 +22,9 @@ import { pathFor } from '../i18n/utils';
  * De bruker denne funksjonen naa de ogsaa.
  */
 const SAMLING: Record<Seksjon, Record<Lang, string>> = {
-  sovn:   { nb: 'sovn',   sv: 'sovn-sv',   da: 'sovn-da',   de: 'sovn-de',   en: 'sovn-en' },
-  guider: { nb: 'guider', sv: 'guider-sv', da: 'guider-da', de: 'guider-de', en: 'guider-en' },
-  symboler: { nb: 'symboler', sv: 'symboler-sv', da: 'symboler-da', de: 'symboler-de', en: 'symboler-en' },
+  sovn:   { nb: 'sovn',   sv: 'sovn-sv',   da: 'sovn-da',   de: 'sovn-de',   en: 'sovn-en',   fr: 'sovn-fr' },
+  guider: { nb: 'guider', sv: 'guider-sv', da: 'guider-da', de: 'guider-de', en: 'guider-en', fr: 'guider-fr' },
+  symboler: { nb: 'symboler', sv: 'symboler-sv', da: 'symboler-da', de: 'symboler-de', en: 'symboler-en', fr: 'symboler-fr' },
 };
 
 export type Seksjon = 'sovn' | 'guider' | 'symboler';

@@ -52,7 +52,7 @@ const { tittel, kortbeskrivelse, tolkninger_kort, relaterte_drommer, slug, dato,
 const resolvedAuthor = getAuthor(author);
 const forfatterNavn = resolvedAuthor.navnPerSprak?.[lang] ?? resolvedAuthor.name;
 const og = await resolveOgImage(bilde);
-const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read' };
+const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read', fr: 'min de lecture' };
 const lesetidLabel = lesetidLabelByLang[lang] ?? lesetidLabelByLang.nb;
 const bildeFilnavn = bilde ? bilde.split('/').pop() : undefined;
 const displayTitle = tittel
@@ -73,13 +73,13 @@ const langConfig = languages[lang];
 const baseSite = 'https://drommeguiden.no';
 const canonical = `${baseSite}${pathFor(lang, 'symboler', slug)}`;
 
-const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/' };
+const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/' };
 const aboutUrl = aboutUrlByLang[lang] ?? aboutUrlByLang.nb;
-const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by' };
+const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par' };
 const bylineLabel = bylineLabelByLang[lang] ?? bylineLabelByLang.nb;
-const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated' };
+const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated', fr: 'Dernière mise à jour' };
 const oppdatertLabel = oppdatertLabelByLang[lang] ?? oppdatertLabelByLang.nb;
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
@@ -92,6 +92,7 @@ const labelsByLang: Record<Lang, { hjem: string; symboler: string; breadcrumb: s
   da: { hjem: 'Hjem', symboler: 'Symboler', breadcrumb: 'Brødkrummer' },
   de: { hjem: 'Start', symboler: 'Symbole', breadcrumb: 'Brotkrumen' },
   en: { hjem: 'Home', symboler: 'Symbols', breadcrumb: 'Breadcrumbs' },
+  fr: { hjem: 'Accueil', symboler: 'Symboles', breadcrumb: 'Fil d’Ariane' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
@@ -101,6 +102,7 @@ const seksjonsnavnByLang: Record<Lang, string> = {
   da: 'Symbolbetydning',
   de: 'Symbolbedeutung',
   en: 'Symbol meaning',
+  fr: 'Signification du symbole',
 };
 const seksjonsnavn = seksjonsnavnByLang[lang] ?? seksjonsnavnByLang.nb;
 
@@ -281,6 +283,14 @@ const crumbs = [
                 `What does it mean to see a ${symbol}?`,
                 `What does a ${symbol} symbolize?`,
                 `Is seeing a ${symbol} an omen?`,
+              ],
+              // Symbolet staar som egen etikett foran kolon. «Voir ${symbol}»
+              // ville krevd at etiketten alltid har artikkel, og det kan
+              // malen ikke vite.
+              fr: [
+                `${symbol} : que signifie ce symbole ?`,
+                `${symbol} : quelle est sa symbolique ?`,
+                `${symbol} : est-ce un présage ?`,
               ],
             };
             const patterns = patternsByLang[lang] ?? patternsByLang.nb;

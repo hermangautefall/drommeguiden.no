@@ -1,0 +1,66 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="fr"
+  tittel="Cookies"
+  beskrivelse="Comment le Guide des Rêves utilise les cookies : les nécessaires, ceux qui demandent votre consentement, et comment modifier vos choix à tout moment."
+  canonicalUrl="https://drommeguiden.no/fr/cookies/"
+  alternates={alternatesFor('cookies')}
+>
+  <div class="static-page">
+    <span class="static-label">Cookies</span>
+    <h1 class="static-title">À propos des cookies</h1>
+
+    <div class="prose">
+      <p>
+        Un cookie est un petit fichier texte qu’un site enregistre dans votre navigateur. Certains sont nécessaires au fonctionnement même du site&nbsp;; d’autres servent aux statistiques et à la publicité et ne sont déposés que si vous dites oui. Dernière mise à jour le 11 septembre 2026.
+      </p>
+
+      <h2>Cookies nécessaires</h2>
+      <p>
+        Ils sont déposés par <strong>Cloudflare</strong>, qui fournit le site, et servent à la sécurité et au fonctionnement. Il n’est pas possible de les refuser, car le site ne peut pas s’afficher sans eux. Ils ne vous identifient pas en tant que personne.
+      </p>
+
+      <h2>Statistiques</h2>
+      <p>
+        <strong>Google Analytics</strong> nous indique quelles pages sont lues, et pendant combien de temps. Nous l’utilisons pour décider des sujets à traiter en priorité. Les données sont anonymisées, et nous ne pouvons pas voir qui sont les visiteurs.
+      </p>
+
+      <h2>Publicités</h2>
+      <p>
+        <strong>Google AdSense</strong> dépose des cookies pour afficher des publicités et en mesurer l’effet. Si vous avez consenti aux publicités personnalisées, ils peuvent aussi servir à adapter ce que vous voyez.
+      </p>
+      <p>
+        Les liens partenaires (affiliation) du site utilisent des cookies chez le fournisseur pour enregistrer que le clic provenait d’ici. Cela ne se produit que lorsque vous cliquez sur la publicité, pas lorsque vous la voyez simplement.
+      </p>
+
+      <h2>Le journal de rêves n’utilise pas de cookies</h2>
+      <p>
+        Le journal enregistre dans <code>localStorage</code>, pas dans des cookies. Cela signifie que le texte reste dans votre navigateur et n’est jamais envoyé nulle part — mais aussi qu’il disparaît si vous effacez les données de votre navigateur.
+      </p>
+
+      <h2>Comment modifier vos choix</h2>
+      <p>
+        Vous pouvez à tout moment modifier votre consentement via les paramètres de cookies du site. Vous pouvez aussi bloquer ou supprimer les cookies dans les paramètres de votre navigateur. Si vous bloquez tous les cookies, certaines parties du site risquent de ne plus fonctionner.
+      </p>
+
+      <h2>Questions</h2>
+      <p>
+        Écrivez à <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

@@ -54,13 +54,24 @@ export const languages = {
     brand: 'The Dream Guide',
     dir: 'ltr',
   },
+  fr: {
+    code: 'fr',
+    locale: 'fr_FR',
+    flag: '🇫🇷',
+    label: 'Français',
+    shortLabel: 'FR',
+    htmlLang: 'fr',
+    basePath: '/fr',
+    brand: 'Le Guide des Rêves',
+    dir: 'ltr',
+  },
 } as const;
 
 export type Lang = keyof typeof languages;
 
 export const defaultLang: Lang = 'nb';
 
-export const supportedLangs: Lang[] = ['nb', 'sv', 'da', 'de', 'en'];
+export const supportedLangs: Lang[] = ['nb', 'sv', 'da', 'de', 'en', 'fr'];
 
 export const pathSegments = {
   nb: {
@@ -132,5 +143,21 @@ export const pathSegments = {
     journal: 'journal',
     kalkulator: 'calculator',
     symboler: 'symbols',
+  },
+  // Slugger transkriberes uten aksenter, slik norske slugger er uten oe/ae/aa:
+  // «rêves» blir `reves`, «confidentialité» blir `confidentialite`.
+  fr: {
+    drommer: 'reves',
+    kategori: 'categorie',
+    guider: 'guides',
+    sovn: 'sommeil',
+    omOss: 'a-propos',
+    kontakt: 'contact',
+    personvern: 'confidentialite',
+    vilkar: 'conditions',
+    cookies: 'cookies',
+    journal: 'journal',
+    kalkulator: 'calculateur',
+    symboler: 'symboles',
   },
 } as const;

@@ -21,12 +21,12 @@ interface Props {
 const { lang = 'nb' } = Astro.props;
 
 const SAMLING: Record<Lang, string> = {
-  nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en',
+  nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr',
 };
-const SUFFIKS: Record<Lang, string> = { nb: '', sv: '-sv', da: '-da', de: '-de', en: '-en' };
+const SUFFIKS: Record<Lang, string> = { nb: '', sv: '-sv', da: '-da', de: '-de', en: '-en', fr: '-fr' };
 const VARIABEL: Record<Lang, string> = {
   nb: '__drommensData', sv: '__drommensDataSV', da: '__drommensDataDA',
-  de: '__drommensDataDE', en: '__drommensDataEN',
+  de: '__drommensDataDE', en: '__drommensDataEN', fr: '__drommensDataFR',
 };
 const ETIKETT: Record<Lang, string> = {
   nb: '✦ SYMBOLET I FOKUS I DAG',
@@ -34,6 +34,7 @@ const ETIKETT: Record<Lang, string> = {
   da: '✦ DAGENS SYMBOL',
   de: '✦ SYMBOL DES TAGES',
   en: "✦ TODAY'S SYMBOL",
+  fr: '✦ LE SYMBOLE DU JOUR',
 };
 const LENKETEKST: Record<Lang, string> = {
   nb: 'Les full tolkning',
@@ -41,9 +42,10 @@ const LENKETEKST: Record<Lang, string> = {
   da: 'Læs hele tolkningen',
   de: 'Ganze Deutung lesen',
   en: 'Read full interpretation',
+  fr: 'Lire l’interprétation complète',
 };
 const STI: Record<Lang, string> = {
-  nb: '/drommer/', sv: '/sv/drommar/', da: '/da/dromme/', de: '/de/traeume/', en: '/en/dreams/',
+  nb: '/drommer/', sv: '/sv/drommar/', da: '/da/dromme/', de: '/de/traeume/', en: '/en/dreams/', fr: '/fr/reves/',
 };
 const MAANEDER: Record<Lang, string[]> = {
   nb: ['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'],
@@ -51,11 +53,15 @@ const MAANEDER: Record<Lang, string[]> = {
   da: ['januar','februar','marts','april','maj','juni','juli','august','september','oktober','november','december'],
   de: ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
   en: ['January','February','March','April','May','June','July','August','September','October','November','December'],
+  // Fransk skriver maanedsnavn med liten forbokstav, som norsk.
+  fr: ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
 };
 // Engelsk setter maaneden foerst; de nordiske spraakene dagen foerst, og
 // norsk og dansk med punktum etter dagen.
 const DATOFORM: Record<Lang, 'dag-punktum' | 'dag' | 'maaned-foerst'> = {
   nb: 'dag-punktum', sv: 'dag', da: 'dag-punktum', de: 'dag-punktum', en: 'maaned-foerst',
+  // «18 mars», uten punktum — samme form som svensk.
+  fr: 'dag',
 };
 
 // Dansk bruker den generelle halen fordi titlene der er varierte fra start

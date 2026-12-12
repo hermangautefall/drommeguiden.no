@@ -437,7 +437,13 @@ Annonseprisene faller vanligvis i januar etter julehandelen. Vurder derfor klikk
 
 ## Ikke gjør dette
 
-- Ikke legg til nye språk.
+- ~~Ikke legg til nye språk.~~ **Overstyrt av Herman 12. desember 2026:**
+  fransk skal bygges. Begrunnelsen for regelen står ved lag — et nytt språk
+  tar oppmerksomhet fra klikkratearbeidet på engelsk og tysk, og ingen av de
+  fem språkene som alt finnes er ferdig utnyttet. Herman eier den avveiningen
+  og har tatt den. Regelen gjelder fortsatt for **språk nummer sju**. Den
+  franske utgaven skal ikke fjernes av en senere opprydding som leser denne
+  linjen uten resten.
 - Ikke bygg nye verktøy eller kalkulatorer **for leserne**. Interne skript for analyse, lenkesjekk og datauttrekk er greit, og hører hjemme i `_prosjekt/verktoy/`.
 - Ikke legg inn ny affiliate.
 - Ikke legg til annonseenheter eller endre AdSense-oppsettet.

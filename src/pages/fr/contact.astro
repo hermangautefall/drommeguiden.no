@@ -1,0 +1,53 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="fr"
+  tittel="Contact"
+  beskrivelse="Une question sur un symbole onirique, une suggestion pour ce qui nous manque ou une correction ? Écrivez-nous — nous lisons tous les messages que nous recevons."
+  canonicalUrl="https://drommeguiden.no/fr/contact/"
+  alternates={alternatesFor('kontakt')}
+>
+  <div class="static-page">
+    <span class="static-label">Contact</span>
+    <h1 class="static-title">Contactez-nous</h1>
+
+    <div class="prose">
+      <p>
+        Nous aimons avoir des nouvelles de nos lecteurs. Que vous ayez une question sur un symbole onirique, que vous souhaitiez nous suggérer un symbole qui nous manque ou que vous vouliez simplement partager un rêve qui ne vous quitte pas — nous lisons tous les messages.
+      </p>
+
+      <p>Écrivez-nous à l’adresse suivante&nbsp;:</p>
+
+      <p class="kontakt-email">
+        <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>
+      </p>
+
+      <p>
+        Nous nous efforçons de répondre sous quelques jours ouvrables. N’hésitez pas à indiquer l’objet de votre message dans le champ prévu à cet effet, cela nous aidera à mieux vous répondre.
+      </p>
+
+      <h2>Les corrections sont les bienvenues</h2>
+      <p>
+        Vous avez trouvé une erreur factuelle, un passage peu clair ou un angle culturel que nous avons mal cerné&nbsp;? Dites-le-nous. Le Guide des Rêves est un projet vivant, et sa qualité dépend de lecteurs qui nous signalent ce qui ne va pas.
+      </p>
+
+      <h2>Ce que nous ne proposons pas</h2>
+      <p>
+        Le Guide des Rêves ne propose ni interprétation personnelle de vos rêves ni conseil thérapeutique. Si vous faites des cauchemars récurrents ou avez des problèmes de sommeil qui pèsent sur votre quotidien, nous vous recommandons d’en parler avec votre médecin.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

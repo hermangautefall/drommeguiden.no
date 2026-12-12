@@ -32,6 +32,28 @@ function utranskriber(slug) {
   return slug.replace(/oe/g, 'ø').replace(/ae/g, 'æ').replace(/aa/g, 'å');
 }
 
+/*
+ * Fransk: sluggene er uten aksenter («araignee», «foret», «etre-poursuivi»),
+ * broedteksten med («araignée», «forêt», «être poursuivi»).
+ *
+ * Dansk loeste det samme problemet ved aa skrive sluggen mekanisk tilbake
+ * (oe→ø, ae→æ, aa→å). Fransk kan ikke det: `e` kan vaere e, é, è, ê eller ë,
+ * og hvilken av dem det er, staar ikke i sluggen. Hver vokal blir derfor en
+ * tegnklasse, saa uttrykket treffer uansett hvilken aksent teksten har.
+ */
+const FR_AKSENT = {
+  a: 'aàâä', e: 'eéèêë', i: 'iîï', o: 'oôö', u: 'uùûü', y: 'yÿ', c: 'cç',
+};
+
+function franskUttrykk(ord) {
+  let ut = '';
+  for (const tegn of ord) {
+    const klasse = FR_AKSENT[tegn];
+    ut += klasse ? `[${klasse}]` : tegn.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+  return ut;
+}
+
 // Bare enkeltord auto-lenkes. «at-draebe», «din-bror» og «sex-med-eksen» er
 // verbfraser og eiendomsuttrykk — de opptrer aldri ordrett i broedteksten, og
 // et delvis treff ville lenket feil ord.
@@ -65,6 +87,34 @@ const DENY_DA = new Set([
   'bi',     // for kort, kolliderer med bi- som prefiks
 ]);
 
+/*
+ * Fransk: ord som er riktige slugger, men nesten alltid metaforiske eller
+ * grammatiske i broedteksten. Samme avveining som «vei» paa norsk og «vej»
+ * paa dansk — en lenke paa feil ord er verre enn ingen lenke.
+ *
+ * `tomber` og `voler` staar her selv om de er to av de 40 foerste artiklene,
+ * og det er et bevisst tap: «tomber amoureux», «tomber malade» og «tomber
+ * sur» er langt vanligere enn fallet selv, og `voler` betyr baade fly og
+ * stjele. De naas fra kategorisiden og A–Z-listen i stedet. Verdt aa se paa
+ * igjen naar korpuset er stoerre og et lookahead kan maales.
+ */
+const DENY_FR = new Set([
+  'or',       // gull, men ogsaa konjunksjonen «or» (= men, dog)
+  'dos',      // ryggen, men «au dos de» og «dos à dos» dominerer
+  'ver',      // orm, men treffer «vers» (mot) i det meste av prosaen
+  'sein',     // bryst, men «au sein de» (innenfor) er mye vanligere
+  'rose',     // blomsten, men ogsaa fargen rosa
+  'route',    // «en route», «sur la route» — metaforisk som «vei»
+  'coeur',    // «au cœur de» staar i annenhver artikkel
+  'lumiere',  // «à la lumière de» likesaa
+  'terre',    // «sur terre», «par terre» — faste uttrykk
+  'tete',     // «en tête», «se mettre en tête»
+  'perdre',   // «perdre le contrôle», «perdre pied»
+  'gagner',   // «gagner en confiance», «gagner du temps»
+  'tomber',   // «tomber amoureux», «tomber malade»
+  'voler',    // betyr baade fly og stjele
+]);
+
 // Ord der den generiske suffiks-regelen treffer feil. Den bøyer stammen
 // mekanisk, og for disse gir det lenker på verbformer eller faste uttrykk:
 // «Det speiler en ny side av deg» pekte til artikkelen om speil, «vi er på
@@ -83,7 +133,13 @@ const MONSTER_OVERSTYRING = {
 };
 
 function loadSymbols(contentDir, spraak = 'nb') {
-  const files = readdirSync(contentDir).filter(f => f.endsWith('.md'));
+  let files;
+  try {
+    files = readdirSync(contentDir).filter(f => f.endsWith('.md'));
+  } catch {
+    // Et spraak kan vaere registrert foer den foerste artikkelen er skrevet.
+    return [];
+  }
   const symbols = [];
   for (const f of files) {
     const content = readFileSync(join(contentDir, f), 'utf8');
@@ -91,6 +147,8 @@ function loadSymbols(contentDir, spraak = 'nb') {
     const slug = (slugMatch?.[1] || basename(f, '.md')).trim().replace(/^["']|["']$/g, '');
     if (spraak === 'da') {
       if (DENY_DA.has(slug) || !erEnkeltord(slug)) continue;
+    } else if (spraak === 'fr') {
+      if (DENY_FR.has(slug)) continue;
     } else if (DENY_LIST.has(slug)) {
       continue;
     }
@@ -111,8 +169,22 @@ function loadSymbols(contentDir, spraak = 'nb') {
     const suffix = spraak === 'da'
       ? (endsInVowel ? '(?:n|t|r|rne|ne|s)?' : '(?:en|et|er|erne|ene|e|s)?')
       : (endsInVowel ? '(?:n|t|r|ne|s)?' : '(?:en|et|er|ene|s)?');
-    const pattern = (spraak === 'da' ? undefined : MONSTER_OVERSTYRING[slug])
-      ?? new RegExp(`\\b${escaped}${suffix}\\b`, 'i');
+    /*
+     * Fransk bruker \p{L}-grenser, ikke \b.
+     *
+     * `\b` i JavaScript er ASCII: mellom et mellomrom og en `é` er det ingen
+     * ordgrense, saa `\bétranger\b` treffer ingenting. Det slaar bare inn naar
+     * foerste eller siste tegn er aksentuert — og det er nettopp det
+     * tegnklassene over gjoer mulig, siden `[eéèêë]` kan starte treffet paa
+     * `é`. Lookaround med `u`-flagget gir samme grense for alle bokstaver.
+     *
+     * Flertall paa fransk er -s eller -x (`chevaux`-typen boeyes ikke
+     * mekanisk, men -x faar staa for `jumeaux` og `oiseaux`).
+     */
+    const pattern = spraak === 'fr'
+      ? new RegExp(`(?<![\\p{L}\\p{N}])${franskUttrykk(searchWords)}(?:s|x)?(?![\\p{L}\\p{N}])`, 'iu')
+      : (spraak === 'da' ? undefined : MONSTER_OVERSTYRING[slug])
+        ?? new RegExp(`\\b${escaped}${suffix}\\b`, 'i');
     symbols.push({ slug, pattern });
   }
   return symbols;
@@ -136,6 +208,8 @@ export default function remarkAutoLinkSymbols(options = {}) {
       mappe: 'src/content/drommer-da', sti: '/da/dromme/' },
     { kode: 'de', moenster: /[/\\]content[/\\]drommer-de[/\\][^/\\]+\.md$/,
       mappe: 'src/content/drommer-de', sti: '/de/traeume/' },
+    { kode: 'fr', moenster: /[/\\]content[/\\]drommer-fr[/\\][^/\\]+\.md$/,
+      mappe: 'src/content/drommer-fr', sti: '/fr/reves/' },
   ];
 
   const symbolsCache = new Map();

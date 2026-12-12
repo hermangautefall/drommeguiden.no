@@ -1,0 +1,74 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="fr"
+  tittel="Conditions d’utilisation"
+  beskrivelse="Conditions d’utilisation du Guide des Rêves : ce que le contenu est et n’est pas, droits d’auteur, limitation de responsabilité et mention des publicités."
+  canonicalUrl="https://drommeguiden.no/fr/conditions/"
+  alternates={alternatesFor('vilkar')}
+>
+  <div class="static-page">
+    <span class="static-label">Conditions</span>
+    <h1 class="static-title">Conditions d’utilisation</h1>
+
+    <div class="prose">
+      <p>
+        En utilisant drommeguiden.no, vous acceptez les conditions ci-dessous. Dernière mise à jour le 11 septembre 2026.
+      </p>
+
+      <h2>Ce qu’est le contenu</h2>
+      <p>
+        Le Guide des Rêves est une ressource éditoriale sur les rêves et le sommeil. Le contenu s’appuie sur la littérature psychologique, la recherche sur le sommeil et l’histoire culturelle, et il est écrit pour nourrir la réflexion — pas pour fournir une réponse définitive.
+      </p>
+
+      <h2>Ce que le contenu n’est pas</h2>
+      <p>
+        Nous ne sommes ni psychologues, ni médecins, ni thérapeutes. Rien sur le site ne constitue un conseil médical, psychologique ou juridique, et cela ne remplace pas une aide professionnelle. L’interprétation des rêves est une réflexion, pas un diagnostic.
+      </p>
+      <p>
+        Nous ne prétendons pas que les rêves annoncent l’avenir. Lorsque nous rapportons des croyances populaires et la tradition onirique nordique, nous le faisons comme de l’histoire culturelle.
+      </p>
+
+      <h2>Cherchez de l’aide quand vous en avez besoin</h2>
+      <p>
+        Si vous faites des cauchemars récurrents, avez de graves problèmes de sommeil ou des difficultés psychiques, contactez votre médecin. Si vous traversez une période difficile, vous pouvez appeler une ligne d’écoute : en France le 3114, en Belgique le 0800 32 123, en Suisse La Main Tendue au 143.
+      </p>
+
+      <h2>Droits d’auteur</h2>
+      <p>
+        Les textes du site sont notre propre travail et ne doivent pas être copiés ni republiés sans accord préalable. De courtes citations accompagnées d’une source clairement indiquée et d’un lien sont les bienvenues. Les images proviennent de Pexels et sont créditées pour chaque article.
+      </p>
+
+      <h2>Publicités et liens partenaires</h2>
+      <p>
+        Le site est financé par la publicité. Certaines de ces publicités sont des <strong>liens partenaires</strong>&nbsp;: nous percevons une commission si vous cliquez et achetez. Toutes les publicités sont signalées par la mention «&nbsp;Publicité&nbsp;», et un achat ne vous coûte pas plus cher que si vous alliez directement chez le fournisseur.
+      </p>
+      <p>
+        Le fait qu’une publicité s’affiche ne constitue pas une recommandation éditoriale. Nous ne nous portons pas garants des produits et n’avons aucune responsabilité quant aux accords que vous concluez avec des tiers.
+      </p>
+
+      <h2>Limitation de responsabilité</h2>
+      <p>
+        Nous nous efforçons de maintenir un contenu exact et à jour, mais ne pouvons garantir que tout soit à tout moment exempt d’erreurs. Vous utilisez le site à vos propres risques. Si vous trouvez une erreur, nous serons heureux de le savoir.
+      </p>
+
+      <h2>Modifications</h2>
+      <p>
+        Les conditions peuvent être mises à jour. Les modifications importantes sont signalées par une nouvelle date en haut de page.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

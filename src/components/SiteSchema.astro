@@ -42,6 +42,12 @@ const configByLang: Record<Lang, { name: string; url: string; inLanguage: string
     inLanguage: 'en',
     searchTarget: `${baseSite}/en/dreams/?q={search_term_string}`,
   },
+  fr: {
+    name: 'Le Guide des Rêves',
+    url: `${baseSite}/fr/`,
+    inLanguage: 'fr',
+    searchTarget: `${baseSite}/fr/reves/?q={search_term_string}`,
+  },
 };
 const config = configByLang[lang] ?? configByLang.nb;
 

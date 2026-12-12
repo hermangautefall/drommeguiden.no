@@ -1,0 +1,31 @@
+---
+import { getCollection, render } from 'astro:content';
+import Kategori from '../../../layouts/Kategori.astro';
+import { kategoriAlternates } from '../../../lib/kategori-alternates';
+
+export async function getStaticPaths() {
+  const kategorier = await getCollection('kategorier-fr');
+  return kategorier.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+// Hreflang utledes av nb_slug, se lib/kategori-alternates.ts. Settet sto
+// tidligere for haand i hver sidefil, og hver fil kjente bare et utvalg av
+// spraakene.
+const alternates = await kategoriAlternates(entry.data.nb_slug ?? entry.data.slug);
+---
+
+<Kategori
+  tittel={entry.data.tittel}
+  kortbeskrivelse={entry.data.kortbeskrivelse}
+  slug={entry.data.slug}
+  lang="fr"
+  alternates={alternates}
+>
+  <Content />
+</Kategori>
