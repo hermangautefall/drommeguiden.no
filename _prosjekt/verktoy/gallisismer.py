@@ -39,10 +39,12 @@ HARD = [
     # Tiltaleform. «vous» gjennomgaaende, som avtalt i oversettelse-fransk.md.
     # «tu», «toi», «ta» og «tes» har ingen vanlig homonym i denne prosaen.
     # «ton» staar i MYK, fordi «un ton» (en tone) er helt vanlig fransk.
-    # «de tu» er partisippet av *taire* («quelque chose de tu»), ikke
-    # tiltaleformen — den er ugrammatisk etter «de». Uten unntaket blokkerte
-    # porten korrekt fransk.
-    (r'\b(?<!de )(tu|toi|ta|tes|tien|tienne|tiens)\b',
+    # «tu» er ogsaa partisippet av *taire*: «quelque chose de tu», «le bruit
+    # s'est tu», «les voix se sont tues». Etter «de» og etter hjelpeverbet i
+    # en se-taire-konstruksjon er tiltaleformen ugrammatisk. Uten unntakene
+    # blokkerte porten korrekt fransk, og to puljer meldte det.
+    (r'\b(?<!de )(?<!est )(?<!sont )(?<!etait )(?<!était )'
+     r'(tu|toi|ta|tes|tien|tienne|tiens)\b',
      'siden bruker «vous» — ikke bland inn «tu»'),
     (r'\bt[\u2019\']\b', 'siden bruker «vous» — «t’» er «tu»-formen'),
 

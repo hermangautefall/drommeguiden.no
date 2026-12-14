@@ -1,5 +1,5 @@
 ---
-tittel: "Rêver de ses oreilles — écouter ou être entendu ?"
+tittel: "Rêver des oreilles — écouter ou être entendu ?"
 slug: oreilles
 nb_slug: ore
 fr_slug: oreilles
@@ -19,7 +19,7 @@ bilde: /bilder/symboler/ore.jpg
 author: 'default'
 ---
 
-## Que signifie rêver de ses oreilles ?
+## Que signifie rêver des oreilles ?
 
 Rêver de vos oreilles renvoie presque toujours à l’écoute, à ce que vous entendez et à ce qui peine à passer. On se réveille alors avec la question de savoir ce que ce rêve voulait faire entendre. Voici les pistes que l’on retient le plus souvent.
 
@@ -60,7 +60,7 @@ Une forme d’isolement ou de coupure d’avec quelque chose d’important. Voye
 
 ## L’écoute comme forme de sagesse
 
-Dans de nombreuses traditions spirituelles, la capacité d’écouter est liée à la sagesse : on dit que les sages écoutent plus qu’ils ne parlent. Rêver de ses oreilles, c’est rêver du fondement de la compréhension, savoir si ce qui est envoyé est réellement reçu.
+Dans de nombreuses traditions spirituelles, la capacité d’écouter est liée à la sagesse : on dit que les sages écoutent plus qu’ils ne parlent. Rêver des oreilles, c’est rêver du fondement de la compréhension, savoir si ce qui est envoyé est réellement reçu.
 
 Un rêve d’oreilles bouchées peut aussi se lire comme le signe qu’une part de vous ne veut pas entendre quelque chose venant de l’inconscient, une résistance à une prise de conscience qu’il faudrait travailler. Les rêves d’inconnus peuvent porter un thème voisin : écouter quelque chose d’étranger en soi.
 

@@ -1,5 +1,5 @@
 ---
-tittel: "Rêver de sa grand-mère — sagesse, racines ou réconfort ?"
+tittel: "Rêver de votre grand-mère — sagesse, racines ou réconfort ?"
 slug: grand-mere
 nb_slug: bestemor
 fr_slug: grand-mere
@@ -19,7 +19,7 @@ bilde: /bilder/symboler/bestemor.jpg
 author: 'default'
 ---
 
-## Que signifie rêver de sa grand-mère ?
+## Que signifie rêver de votre grand-mère ?
 
 Les rêves de grand-mère comptent parmi les plus chaleureux que l’on rapporte, et ils laissent une trace particulière : non pas de l’excitation, mais du calme. On a l’impression d’avoir été pris en charge, d’avoir été veillé.
 

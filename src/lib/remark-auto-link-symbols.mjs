@@ -89,6 +89,12 @@ const DENY_LIST = new Set([
 // Dansk: samme problem som «vei» paa norsk, pluss korte ord som kolliderer
 // med vanlig grammatikk.
 const DENY_DA = new Set([
+  // Maalt paa bygget med _prosjekt/verktoy/lenkekontroll.py: «faar» var
+  // verbet «faar» (mottar) i 36 av 37 lenker, og «have» var verbet «at have»
+  // eller det definitte «havet» (= sjoeen, ikke hagen) i 46 av 48. Til sammen
+  // 82 lenker som pekte feil paa levende sider.
+  'faar',   // sauen, men «du faar», «det faar» dominerer fullstendig
+  'have',   // hagen, men «at have» er verbet, og «havet» er sjoeen
   'vej',    // «paa vej mod», «komme nogen vegne» — nesten alltid metaforisk
   'ar',     // for kort, treffer forkortelser og fremmedord
   'eg',     // eg (eik) vs «eg» i sammensetninger
@@ -112,6 +118,11 @@ const DENY_DA = new Set([
  * igjen naar korpuset er stoerre og et lookahead kan maales.
  */
 const DENY_FR = new Set([
+  // Maalt paa bygget med 160 artikler, med _prosjekt/verktoy/lenkekontroll.py:
+  // «porte» var verbet *porter* i 50 av 62 lenker («il porte un message»), og
+  // «inconnu» var adjektivet eller det abstrakte «l'inconnu» i 22 av 31.
+  'porte',    // doeren, men «porte» er ogsaa *porter* boeyd — 81 % feiltreff
+  'inconnu',  // den fremmede, men «l'inconnu» (det ukjente) dominerer
   'or',       // gull, men ogsaa konjunksjonen «or» (= men, dog)
   'dos',      // ryggen, men «au dos de» og «dos à dos» dominerer
   'ver',      // orm, men treffer «vers» (mot) i det meste av prosaen

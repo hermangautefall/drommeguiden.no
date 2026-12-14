@@ -1,5 +1,5 @@
 ---
-tittel: "Rêver de sa bouche — les mots qui ne sortent pas ?"
+tittel: "Rêver de la bouche — les mots qui ne sortent pas ?"
 slug: bouche
 nb_slug: munn
 fr_slug: bouche
@@ -18,7 +18,7 @@ oppdatert: 2026-08-24
 author: 'default'
 ---
 
-## Que signifie rêver de sa bouche ?
+## Que signifie rêver de la bouche ?
 
 La bouche est la porte de la communication du corps : c’est là que les mots prennent forme, que l’on mange et que l’on prend en soi, que l’on embrasse et que l’on exprime la proximité. Dans la symbolique des rêves, elle est liée à tout ce qui touche à l’expression de soi : ce que l’on laisse sortir, et ce que l’on garde en soi.
 
