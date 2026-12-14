@@ -27,7 +27,7 @@ Melatonin er ikke et sovemiddel. Det er et tidssignal.
 
 Melatonin er et hormon, der produceres af pinealkirtlen (koglekirtlen) i hjernen — den lille kirtelklump, som Descartes kaldte "sjælens sæde". Produktionen sker i mørke og undertrykkes af lys, især blåt lys.
 
-Melatonin fortæller kroppen, at det er nat — ikke at den skal sove. Det er en subtil, men vigtig forskel. Hormonet signalerer til kroppens biologiske ur, at det er tid til at forberede sig på søvn: kernetemperaturen sænkes, kortisolniveauet falder, og søvnigheden tiltager gradvist. Men det er ikke melatonin i sig selv, der skaber søvnen — det er den kaskade af biologiske processer, som melatonin sætter i gang.
+Melatonin fortæller kroppen, at det er nat — ikke at den skal sove. Det er en subtil, men vigtig forskel. Hormonet signalerer til kroppens [biologiske ur](/da/sovn/doegnrytme/), at det er tid til at forberede sig på søvn: kernetemperaturen sænkes, kortisolniveauet falder, og søvnigheden tiltager gradvist. Men det er ikke melatonin i sig selv, der skaber søvnen — det er den kaskade af biologiske processer, som melatonin sætter i gang.
 
 I Danmark behandles melatonin som lægemiddel og ikke som kosttilskud; Lægemiddelstyrelsen har begrundet det med, at der er tale om et hormon. Præparater som Circadin, Melatal og Slenyto udleveres mod recept. Melatonin, der sælges som kosttilskud i udlandet, bliver behandlet som medicin, når det kommer hertil, og Lægemiddelstyrelsen har ført konkrete melatoninprodukter op på listen over lægemidler, som er ulovlige at sælge i Danmark. Det afspejler en medicinskfaglig forsigtighed, som er værd at tage alvorligt: melatonin er sikkert, når det bruges rigtigt, men mange bruger det forkert.
 
@@ -43,7 +43,7 @@ Forsinket søvnfasesyndrom — hvor det biologiske ur naturligt er forskudt, så
 
 Skifteholdsarbejde — svarende til jetlag-problematikken, men kronisk.
 
-Søvnproblemer hos ældre — melatoninproduktionen aftager naturligt med alderen, og tilskud er dokumenteret nyttigt hos personer over 55 år.
+[Søvnproblemer hos ældre](/da/sovn/soevn-aeldre/) — melatoninproduktionen aftager naturligt med alderen, og tilskud er dokumenteret nyttigt hos personer over 55 år.
 
 **Det hjælper sjældent mod:**
 
@@ -65,7 +65,7 @@ Ved jetlag: start med lav dosis (0,5 mg) ved destinationens sengetid, ikke hjems
 
 ## Melatonin og drømmene
 
-En interessant bivirkning, som mange der tager melatonin, rapporterer: mere livagtige og intense drømme. Det hænger sandsynligvis sammen med, at melatonin kan forstærke REM-søvnen — den søvnfase, hvor de fleste drømme opstår.
+En interessant bivirkning, som mange der tager melatonin, rapporterer: mere livagtige og intense drømme. Det hænger sandsynligvis sammen med, at melatonin kan forstærke [REM-søvnen](/da/sovn/soevnfaser/) — den søvnfase, hvor de fleste drømme opstår.
 
 Nogle oplever det som en positiv effekt (mere mindeværdige og interessante drømme); andre finder det forstyrrende. Hvis du tager melatonin og mærker, at drømmene bliver meget intense eller urolige, kan det hjælpe at sænke dosis eller tage det lidt tidligere.
 
@@ -79,7 +79,7 @@ Melatonin er et tidssignal, ikke et sovemiddel:
 - Det hjælper lidet mod almindelig insomni, hvor problemet er grublerier og angst
 - Timing er afgørende: 30–60 minutter før ønsket sengetid
 
-Læs videre: Søvnfaser forklaret — Søvnproblemer og insomni — Søvnhygiejne
+Læs videre: [Søvnhygiejne](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om mørke](/da/dromme/moerke/)
 
 ## Kilder
 

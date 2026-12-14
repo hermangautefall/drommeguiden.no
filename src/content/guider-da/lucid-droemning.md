@@ -12,7 +12,7 @@ bilde: /bilder/guider/lucid-dromming.jpg
 
 ## Lucid drømning — sådan tager du kontrol
 
-Forestil dig, at du er midt i en drøm — måske vandrer du gennem en skov eller svæver over et bjerg — og pludselig går det op for dig, at du drømmer. Du er fuldt bevidst, men drømmen fortsætter. Og nu kan du vælge, hvad der skal ske videre. Det er lucid drømning, en tilstand, hvor du er klar over, at du drømmer, mens drømmen står på. Det er ikke bare science fiction eller mystik: Lucid drømning er et veldokumenteret fænomen, som forskningen har studeret i årtier. Og det bedste? De fleste kan lære det.
+Forestil dig, at du er midt i en drøm — måske vandrer du gennem en [skov](/da/dromme/skov/) eller svæver over et [bjerg](/da/dromme/bjerg/) — og pludselig går det op for dig, at du drømmer. Du er fuldt bevidst, men drømmen fortsætter. Og nu kan du vælge, hvad der skal ske videre. Det er lucid drømning, en tilstand, hvor du er klar over, at du drømmer, mens drømmen står på. Det er ikke bare science fiction eller mystik: Lucid drømning er et veldokumenteret fænomen, som forskningen har studeret i årtier. Og det bedste? De fleste kan lære det.
 
 ---
 
@@ -58,7 +58,7 @@ WILD står for Wake Initiated Lucid Dream og er en mere avanceret teknik, hvor d
 
 Teknikken går ud på at ligge stille og afslappet, mens du fokuserer opmærksomheden på et fast punkt — for eksempel din vejrtrækning eller billeder, der dukker op bag de lukkede øjenlåg. Efterhånden oplever du måske hypnagoge billeder — de levende, ofte abstrakte syner, der dukker op i overgangen mellem vågenhed og søvn. Hvis det lykkes dig at lade disse billeder udvikle sig uden at vågne helt, kan du glide ind i en drøm med fuld bevidsthed.
 
-WILD kræver tålmodighed og øvelse. Mange oplever søvnparalyse i overgangsfasen, hvilket kan være ubehageligt, hvis du ikke er forberedt. Kroppen bliver midlertidigt lammet, og du kan opleve en følelse af pres på brystet eller mærkelige lyde. Det er helt ufarligt — det er den samme muskelatoni, som normalt beskytter dig under REM-søvn — men det kan føles skræmmende første gang. Når du ved, at det kommer, er det langt lettere at håndtere.
+WILD kræver tålmodighed og øvelse. Mange oplever [søvnparalyse](/da/guider/soevnparalyse/) i overgangsfasen, hvilket kan være ubehageligt, hvis du ikke er forberedt. Kroppen bliver midlertidigt lammet, og du kan opleve en følelse af pres på brystet eller mærkelige lyde. Det er helt ufarligt — det er den samme muskelatoni, som normalt beskytter dig under [REM-søvn](/da/sovn/soevnfaser/) — men det kan føles skræmmende første gang. Når du ved, at det kommer, er det langt lettere at håndtere.
 
 ---
 
@@ -66,9 +66,9 @@ WILD kræver tålmodighed og øvelse. Mange oplever søvnparalyse i overgangsfas
 
 Lucid drømning er ikke blot en underholdende oplevelse. Der findes flere praktiske og terapeutiske anvendelser.
 
-**Overvinde mareridt.** For mennesker, der plages af gentagne mareridt, kan lucid drømning give mulighed for at ændre drømmens forløb. I stedet for at flygte fra en truende bjørn eller en mørk storm kan du vende dig mod truslen og konfrontere den. Forskning har vist, at det kan mindske hyppigheden og intensiteten af mareridt over tid.
+**Overvinde mareridt.** For mennesker, der plages af gentagne [mareridt](/da/guider/mareridt/), kan lucid drømning give mulighed for at ændre drømmens forløb. I stedet for at flygte fra en truende [bjørn](/da/dromme/bjoern/) eller en mørk [storm](/da/dromme/storm/) kan du vende dig mod truslen og konfrontere den. Forskning har vist, at det kan mindske hyppigheden og intensiteten af mareridt over tid.
 
-**Kreativ udforskning.** Drømmeverdenen har ingen fysiske begrænsninger. Du kan flyve over byer, udforske fantastiske landskaber eller møde hvem som helst. Kunstnere, musikere og forfattere har fortalt, at lucid drømning giver dem kreativ inspiration.
+**Kreativ udforskning.** Drømmeverdenen har ingen fysiske begrænsninger. Du kan [flyve](/da/dromme/at-flyve/) over byer, udforske fantastiske landskaber eller møde hvem som helst. Kunstnere, musikere og forfattere har fortalt, at lucid drømning giver dem kreativ inspiration.
 
 **Motorisk træning.** Studier har vist, at det at øve fysiske bevægelser i en lucid drøm kan forbedre den motoriske præstation i vågen tilstand. Idrætsudøvere og musikere har brugt teknikken som supplement til almindelig træning.
 
@@ -109,7 +109,9 @@ Som med de fleste færdigheder kræver lucid drømning tålmodighed og regelmæs
 - Mareridt — hvorfor vi har dem, og hvad vi kan gøre
 - Hvad er drømme? Det videnskaben faktisk siger
 
-> 💡 **Læs også fra søvnsektionen:** Søvnfaser · Polyfasisk søvn
+> 💡 **Læs også fra søvnsektionen:** [Søvnfaser](/da/sovn/soevnfaser/) · [Polyfasisk søvn](/da/sovn/polyfasisk-soevn/)
+
+Læs videre: [Drømmejournalen](/da/guider/droemmejournalen/) — [Søvnparalyse](/da/guider/soevnparalyse/) — [Falsk opvågnen](/da/guider/falsk-opvaagnen/) — [Astralprojektion og OBE](/da/sovn/astralprojektion/) — [Hvad er drømme?](/da/guider/hvad-er-droemme/)
 
 ## Kilder og videre læsning
 

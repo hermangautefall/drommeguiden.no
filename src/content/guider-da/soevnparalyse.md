@@ -12,13 +12,13 @@ bilde: /bilder/guider/sovnparalyse.jpg
 
 Du vågner — eller tror, at du vågner. Rummet er der, lyset er, som det skal være, alt er velkendt. Men du kan ikke bevæge dig. Ikke en finger, ikke et øjenlåg. Din krop adlyder dig ikke. Og så, næsten altid, er der noget derinde — en tyngde på brystet, en skygge i hjørnet, en tilstedeværelse, du ved er i rummet, selvom du ikke kan se den tydeligt.
 
-Søvnparalyse (også kaldet søvnlammelse) er en af de mest universelt skræmmende oplevelser, mennesker har. Den er beskrevet i kulturer over hele verden og gennem hele historien — og den har givet anledning til nogle af kulturens mest sejlivede myter om natlige dæmoner, hekseri og det overnaturlige. I nordisk folketro er det mareridtet — mareen — der rider den sovende og holder vedkommende nede.
+Søvnparalyse (også kaldet søvnlammelse) er en af de mest universelt skræmmende oplevelser, mennesker har. Den er beskrevet i kulturer over hele verden og gennem hele historien — og den har givet anledning til nogle af kulturens mest sejlivede myter om natlige dæmoner, hekseri og det overnaturlige. I [nordisk folketro](/da/guider/nordiske-droemmesymboler/) er det mareridtet — mareen — der rider den sovende og holder vedkommende nede.
 
 Men det er ikke overnaturligt. Det er fysiologi. Og det er vigtigt at forstå, hvad der faktisk sker.
 
 ## Hvad er søvnparalyse?
 
-Søvnparalyse opstår i overgangen mellem drøm og vågenhed. Under REM-søvn — den søvnfase, hvor de mest livagtige drømme opstår — er kroppen i en tilstand, der kaldes REM-atoni: en fysiologisk lammelse, som forhindrer os i fysisk at agere vores drømme ud. Det er normalt og nødvendigt. Uden den ville vi potentielt udføre drømmens handlinger i virkeligheden.
+Søvnparalyse opstår i overgangen mellem drøm og vågenhed. Under [REM-søvn](/da/sovn/soevnfaser/) — den søvnfase, hvor de mest livagtige drømme opstår — er kroppen i en tilstand, der kaldes REM-atoni: en fysiologisk lammelse, som forhindrer os i fysisk at agere vores drømme ud. Det er normalt og nødvendigt. Uden den ville vi potentielt udføre drømmens handlinger i virkeligheden.
 
 Søvnparalyse opstår, når bevidstheden aktiveres, mens kroppen stadig er i denne lammede tilstand. Du er bevidst nok til at opfatte omgivelserne, men ikke vågen nok til, at hjernens signal om at afslutte REM-atonien er nået frem. Resultatet er nogle sekunder til nogle minutter, hvor du kan se, høre og tænke — men ikke bevæge dig.
 
@@ -48,11 +48,11 @@ Søvnparalyse rammer mellem 8 og 50 procent af befolkningen mindst én gang i l�
 
 Den er hyppigere hos:
 
-Mennesker med uregelmæssig søvnrytme — natarbejdere, studerende med kaotisk søvnmønster, folk der rejser mellem tidszoner.
+Mennesker med uregelmæssig [søvnrytme](/da/sovn/doegnrytme/) — natarbejdere, studerende med kaotisk søvnmønster, folk der rejser mellem tidszoner.
 
 Dem med søvnmangel eller kronisk udmattelse — lammelsen er mere sandsynlig, når kroppen er presset.
 
-Folk med høj grad af angst eller PTSD — der er en tydelig sammenhæng mellem traumatisk stress og hyppig søvnparalyse, selvom retningen i forholdet er kompleks.
+Folk med høj grad af [angst](/da/sovn/angst-soevn/) eller [PTSD](/da/sovn/ptsd-droemme/) — der er en tydelig sammenhæng mellem traumatisk stress og hyppig søvnparalyse, selvom retningen i forholdet er kompleks.
 
 Dem, der sover på ryggen — denne sovestilling er forbundet med hyppigere episoder og er en af de letteste ting at ændre.
 
@@ -80,7 +80,7 @@ Sigmund Freud ville sandsynligvis have set den seksuelle symbolik i det at blive
 
 ## Forbindelsen til andre drømmefænomener
 
-Søvnparalyse hænger tæt sammen med to andre drømmefænomener, som det er værd at kende. Falsk opvågnen og søvnparalyse kan optræde i kombination — du tror, du er vågnet, men er lammet. Og lucid drømning deler den samme fysiologiske platform: begge dele sker i overgangen mellem REM-søvn og vågenhed, begge indebærer en form for bevidsthed, mens kroppen stadig er i drømmetilstand.
+Søvnparalyse hænger tæt sammen med to andre drømmefænomener, som det er værd at kende. [Falsk opvågnen](/da/guider/falsk-opvaagnen/) og søvnparalyse kan optræde i kombination — du tror, du er vågnet, men er lammet. Og [lucid drømning](/da/guider/lucid-droemning/) deler den samme fysiologiske platform: begge dele sker i overgangen mellem REM-søvn og vågenhed, begge indebærer en form for bevidsthed, mens kroppen stadig er i drømmetilstand.
 
 Nogle erfarne lucide drømmere bruger faktisk bevidst søvnparalyse som indgang til lucide drømme — ved at holde bevidstheden aktiv under episoden og derefter "gå ind i" drømmescenariet frem for at kæmpe sig ud af lammelsen. Det er ikke en teknik for alle og forudsætter, at man er tryg nok ved fænomenet til at møde det uden panik.
 
@@ -96,7 +96,7 @@ Skru ned for stress og søvnmangel. Let at sige, men grundlæggende: jo mere pre
 
 Undgå at sove på ryggen efter en kort lur i dagtimerne, især sent på eftermiddagen — det er en klassisk udløser.
 
-Før en drømmejournal. At skrive oplevelserne ned — herunder episoderne med søvnparalyse — hjælper mange med at blive mindre følsomme over for dem: det, der er skrevet ned, er ikke længere lige så ladet som det, der kun lever i den skræmmende erindring.
+Før en [drømmejournal](/da/guider/droemmejournalen/). At skrive oplevelserne ned — herunder episoderne med søvnparalyse — hjælper mange med at blive mindre følsomme over for dem: det, der er skrevet ned, er ikke længere lige så ladet som det, der kun lever i den skræmmende erindring.
 
 ## Opsummering
 
@@ -112,11 +112,13 @@ Søvnparalyse er skræmmende, men den er harmløs. Her er det vigtigste at tage 
 
 Måske er det mest befriende ved søvnparalyse at opdage, at millioner af mennesker gennem historien har oplevet nøjagtig det samme — og at de fleste kom igennem det uden andre skrammer end en god historie at fortælle.
 
-> 💡 **Læs også fra søvnsektionen:** Søvnfaser · Astralprojektion og søvn
+> 💡 **Læs også fra søvnsektionen:** [Søvnfaser](/da/sovn/soevnfaser/) · [Astralprojektion og søvn](/da/sovn/astralprojektion/)
+
+Læs videre: [Falsk opvågnen](/da/guider/falsk-opvaagnen/) — [Lucid drømning](/da/guider/lucid-droemning/) — [Natteskræk](/da/guider/natteskraek/) — [Norrøne drømmesagaer](/da/sovn/nordiske-droemmesagaer/) — [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Drømme om ikke at kunne trække vejret](/da/dromme/ikke-kunne-traekke-vejret/)
 
 ## Kilder og videre læsning
 
 - REM-atoni — den muskellammelse, der normalt holder kroppen i ro under REM-søvn, og som ved søvnparalyse varer nogle sekunder for længe.
 - Matthew Walker, *Why We Sleep* (2017) — REM-søvnens fysiologi og overgangene ind og ud af den.
 - Ernest Hartmann, *The Nature and Functions of Dreaming* (2011) — hvorfor tilstanden giver så stærke og skræmmende sanseindtryk.
-- Norsk Helseinformatikk — [Søvnforstyrrelser hos voksne](https://nhi.no/symptomer/psyke-og-sinn/sovnforstyrrelser-hos-voksne-veiviser)
+- Videnskab.dk — ["Søvnparalyse: Hvorfor vågner jeg uden at kunne bevæge mig?"](https://videnskab.dk/sporg-videnskaben/hvorfor-kan-jeg-vaere-vagen-og-sove-pa-samme-tid)

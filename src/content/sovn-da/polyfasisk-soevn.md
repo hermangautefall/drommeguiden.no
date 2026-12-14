@@ -45,15 +45,15 @@ Det er ikke helt forkert. Det er dokumenteret, at søvndepriverede individer fak
 
 Der findes meget begrænset kontrolleret forskning i langvarig polyfasisk søvn hos voksne. Det, der findes, er ikke opmuntrende for de mest ekstreme varianter:
 
-**Dybsøvn kan ikke komprimeres.** Slow-wave-søvn (NREM 3) — den fase, hvor hjernen renser sig for affaldsstoffer, væksthormoner udskilles, og fysisk genopbygning finder sted — er ikke fleksibel. Den kræver tid. Kortere søvnperioder giver dramatisk reduceret dybsøvn, uanset tilpasning.
+**[Dybsøvn](/da/sovn/soevnfaser/) kan ikke komprimeres.** Slow-wave-søvn (NREM 3) — den fase, hvor hjernen renser sig for affaldsstoffer, væksthormoner udskilles, og fysisk genopbygning finder sted — er ikke fleksibel. Den kræver tid. Kortere søvnperioder giver dramatisk reduceret dybsøvn, uanset tilpasning.
 
-**Kognitiv svækkelse opstår.** Selvrapporterede forbedringer i tidlige polyfasiske forsøg skyldes sandsynligvis, at søvndeprivationens subjektive ubehag gradvist dæmpes — ikke at kognitionen faktisk er god. Objektive tests viser gennemgående kognitiv svækkelse ved en samlet søvntid på under 6 timer.
+**Kognitiv svækkelse opstår.** Selvrapporterede forbedringer i tidlige polyfasiske forsøg skyldes sandsynligvis, at søvndeprivationens subjektive ubehag gradvist dæmpes — ikke at kognitionen faktisk er god. Objektive tests viser gennemgående kognitiv svækkelse ved en samlet søvntid på under 6 timer (se [søvnbehov](/da/sovn/soevnbehov/)).
 
 **Social og praktisk umulighed.** De mest ekstreme skemaer kræver, at du er klar til at sove præcis hver fjerde time, uanset hvor du er. Arbejde, socialt liv og rejser er næsten uforenelige med Uberman.
 
 ## Hvem polyfasisk søvn faktisk fungerer for
 
-Bifasisk søvn — én nattesøvn plus én siesta eller lur — er veldokumenteret som biologisk naturlig for mange mennesker. Eftermiddagssøvnigheden omkring kl. 13–15 er programmeret ind i det biologiske ur. Kulturer med middagssiesta har biologisk ret.
+Bifasisk søvn — én nattesøvn plus én siesta eller lur — er veldokumenteret som biologisk naturlig for mange mennesker. Eftermiddagssøvnigheden omkring kl. 13–15 er programmeret ind i det [biologiske ur](/da/sovn/doegnrytme/). Kulturer med middagssiesta har biologisk ret.
 
 En lur på 20–30 minutter tidligt på eftermiddagen er den eneste polyfasiske variant med solid støtte: den genopretter opmærksomheden, forbedrer den kognitive præstation og har ingen negativ effekt på nattesøvnen, hvis den tages tidligt nok.
 
@@ -61,7 +61,7 @@ En lur på 20–30 minutter tidligt på eftermiddagen er den eneste polyfasiske 
 
 Et faktum, der interesserer lucide drømmere: den hypnagoge tilstand — overgangen mellem vågenhed og søvn — er særligt rig på drømmefragmenter og hypnagoge hallucinationer. Polyfasiske sovere, som falder i søvn og vågner hyppigere, udsættes mere for denne tilstand.
 
-Nogle lucide drømmeteknikker (WILD — Wake Induced Lucid Dream) bruger bevidst opvågning fra REM til at udnytte denne tilstand. Det er en af grundene til, at polyfasisk søvn er populær i lucid dreaming-miljøer — men det adskiller sig fundamentalt fra at bruge det som en produktivitetsstrategi.
+Nogle [lucide drømmeteknikker](/da/guider/lucid-droemning/) (WILD — Wake Induced Lucid Dream) bruger bevidst opvågning fra REM til at udnytte denne tilstand. Det er en af grundene til, at polyfasisk søvn er populær i lucid dreaming-miljøer — men det adskiller sig fundamentalt fra at bruge det som en produktivitetsstrategi.
 
 ## Opsummering
 
@@ -73,7 +73,7 @@ Polyfasisk søvn er fascinerende, men de mest ekstreme varianter er ikke holdbar
 - En lur på 20–30 minutter tidligt på eftermiddagen er veldokumenteret og sikker
 - Polyfasisk søvn er interessant for lucide drømmere, ikke som produktivitetshack
 
-Læs videre: Søvnfaser forklaret — Dit søvnbehov — Lucid dreaming
+Læs videre: [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Dit søvnbehov](/da/sovn/soevnbehov/) — [Lucid drømning](/da/guider/lucid-droemning/) — [Døgnrytmen](/da/sovn/doegnrytme/) — [Uret passer aldrig](/da/dromme/uret-passer-aldrig/)
 
 ## Kilder
 

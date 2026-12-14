@@ -39,7 +39,7 @@ National Sleep Foundation (USA) anbefaler:
 - Voksne (18–64 år): 7–9 timer
 - Ældre (65+): 7–8 timer
 
-Læg mærke til, at unge har brug for mere søvn end voksne — og at teenageres biologiske ur naturligt forskydes mod at sove og stå op senere. Tidlig skolestart er biologisk ugunstig for teenagere, hvilket forskningen har dokumenteret i årevis.
+Læg mærke til, at unge har brug for mere søvn end voksne — og at [teenageres](/da/sovn/teenager-soevn/) biologiske ur naturligt forskydes mod at sove og stå op senere. Tidlig skolestart er biologisk ugunstig for teenagere, hvilket forskningen har dokumenteret i årevis.
 
 ## Er du en "kortsover"?
 
@@ -63,13 +63,13 @@ En anden indikator: hvis du er søvnig i løbet af dagen uden koffein, sover du 
 
 Søvnbehovet handler ikke kun om timer — det handler om søvnkvalitet. Otte timers fragmenteret, overfladisk søvn er ikke det samme som syv timers sammenhængende, dyb søvn.
 
-At øge søvnkvaliteten — gennem bedre søvnhygiejne, det rette søvnmiljø og en konsekvent rytme — kan få dig til at føle dig mere udhvilet på færre timer, ikke fordi behovet er blevet mindre, men fordi søvnen er mere effektiv.
+At øge søvnkvaliteten — gennem bedre [søvnhygiejne](/da/sovn/soevnhygiejne/), det rette søvnmiljø og en konsekvent rytme — kan få dig til at føle dig mere udhvilet på færre timer, ikke fordi behovet er blevet mindre, men fordi søvnen er mere effektiv.
 
 ## Søvnbehov og drømmene
 
 Drømmene er tæt koblet til søvnbehovet på en helt bestemt måde: de sidste 60–90 minutter af en nat med tilstrækkelig søvn er uforholdsmæssigt rige på REM-søvn — den fase, hvor de mest livagtige og fortællende drømme opstår.
 
-Hvis du skærer en time af søvnen, skærer du primært denne sidste REM-periode væk — og du mister ikke bare søvntid, men den mest drømmerige og følelsesmæssigt bearbejdende del af søvncyklussen. Se artiklen om søvnfaser for mere om dette.
+Hvis du skærer en time af søvnen, skærer du primært denne sidste REM-periode væk — og du mister ikke bare søvntid, men den mest drømmerige og følelsesmæssigt bearbejdende del af søvncyklussen. Se artiklen om [søvnfaser](/da/sovn/soevnfaser/) for mere om dette.
 
 ## Opsummering
 
@@ -81,11 +81,11 @@ Søvnbehovet er individuelt — men de fleste har brug for mere, end de tror:
 - Den bedste måde at finde sit søvnbehov på: lad kroppen sove uden vækkeur over nogle dage
 - Søvnkvalitet tæller lige så meget som timer — effektiv søvn giver mere end mange timers dårlig søvn
 
-Læs videre: Søvnfaser forklaret — Hvad er søvn? — Søvnhygiejne
+Læs videre: [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Hvad er søvn?](/da/sovn/hvad-er-soevn/) — [Søvnhygiejne](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om et ur der aldrig stemmer](/da/dromme/uret-passer-aldrig/)
 
 ## Kilder
 
 - Sleep Health (Hirshkowitz et al., 2015) — ["National Sleep Foundation's sleep time duration recommendations: methodology and results summary"](https://www.sleephealthjournal.org/article/s2352-7218(15)00015-7/fulltext)
-- Norsk Helseinformatikk (NHI.no) — ["Hva er søvn? — Søvnmengde og søvnmønster"](https://nhi.no/kroppen-var/funksjoner/hva-er-sovn/sovnmengde-og-sovnmonster)
-- Store medisinske leksikon (SNL) — ["søvn"](https://sml.snl.no/s%C3%B8vn)
-- Helsedirektoratet — ["Søvn og søvnvansker"](https://www.helsedirektoratet.no/tema/sovn/sovn-og-sovnvansker)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)
+- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)
+- Sundhedsstyrelsen — ["Anbefalinger for søvnlængde"](https://www.sst.dk/vidensbase/forebyggelse/anbefalinger-for-soevnlaengde)

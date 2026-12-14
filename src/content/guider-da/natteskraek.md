@@ -14,11 +14,11 @@ Du hører et skrig fra soveværelset. Barnet sidder op i sengen med åbne øjne,
 
 Eller det er dig selv: du "vågner" med hjertet hamrende, en overvældende rædsel i kroppen — men uden nogen drøm, du kan huske, uden noget billede at hæfte frygten på. Kun den nøgne, fysiologiske angst, uden forklaring.
 
-Det er natteskræk. Og det er anderledes end mareridt på næsten alle måder.
+Det er natteskræk. Og det er anderledes end [mareridt](/da/guider/mareridt/) på næsten alle måder.
 
 ## Hvad er natteskræk?
 
-Natteskræk — på engelsk "sleep terrors" eller "night terrors" — er en parasomni: en søvnforstyrrelse, der opstår under non-REM-søvn, primært under den dybe søvn i de første 1–3 timer af natten. Det er netop det, der adskiller natteskræk grundlæggende fra mareridt: mareridt opstår under REM-søvn, natteskræk opstår under dyb non-REM-søvn.
+Natteskræk — på engelsk "sleep terrors" eller "night terrors" — er en parasomni: en søvnforstyrrelse, der opstår under non-REM-søvn, primært under den [dybe søvn](/da/sovn/soevnfaser/) i de første 1–3 timer af natten. Det er netop det, der adskiller natteskræk grundlæggende fra mareridt: mareridt opstår under REM-søvn, natteskræk opstår under dyb non-REM-søvn.
 
 Konsekvensen er betydelig: da natteskræk opstår under dyb søvn og ikke under drømmesøvn, er der ingen drøm knyttet til oplevelsen. Ingen billeder, ingen handling, ingen fortælling, hjernen kan forklare frygten med. Kun den rene, umotiverede, fysiologiske angst.
 
@@ -36,7 +36,7 @@ Hos voksne er natteskræk sjældnere — mellem 1 og 2 procent af de voksne ople
 
 Højt stressniveau eller angst — stress er en af de tydeligste udløsere af natteskræk.
 
-Søvnmangel eller forstyrret døgnrytme — natteskræk er hyppigere, når søvnen er presset eller uregelmæssig.
+Søvnmangel eller forstyrret [døgnrytme](/da/sovn/doegnrytme/) — natteskræk er hyppigere, når søvnen er presset eller uregelmæssig.
 
 Feber eller sygdom — især hos børn udløser feber episoder med natteskræk.
 
@@ -68,13 +68,13 @@ Læg dem forsigtigt tilbage, og lad dem sove videre. De vil sove trygt og ikke h
 
 ## Hvad kan du gøre for at mindske hyppigheden?
 
-Stabiliser døgnrytmen. Regelmæssig sengetid og opvågningstid — især vigtigt for børn — mindsker hyppigheden betydeligt.
+Stabiliser døgnrytmen. Regelmæssig [sengetid](/da/sovn/sengetidsrutine/) og opvågningstid — især vigtigt for børn — mindsker hyppigheden betydeligt.
 
-Prioritér nok søvn. Søvnmangel er en af de tydeligste udløsere. Børn har brug for mere søvn, end mange forældre tror: 10–12 timer i skolealderen og op til 14 for de yngste.
+Prioritér nok søvn. Søvnmangel er en af de tydeligste udløsere. Børn har brug for [mere søvn](/da/sovn/soevnbehov/), end mange forældre tror: 10–12 timer i skolealderen og op til 14 for de yngste.
 
 Håndtér stress aktivt. For voksne med natteskræk er stressreduktion — hvile, mindfulness, terapi — ofte det mest effektive tiltag.
 
-Hold temperatur og omgivelser stabile. Et varmt værelse og feber er udløsere — sørg for en god soveværelsestemperatur.
+Hold temperatur og omgivelser stabile. Et varmt værelse og feber er udløsere — sørg for en god [soveværelsestemperatur](/da/sovn/sovevaerelse-soevn/).
 
 Undgå skærm og stimulation lige før sengetid. Overaktivering af nervesystemet øger risikoen.
 
@@ -106,11 +106,11 @@ Hvis natteskræk ledsages af søvngængeri — at personen ikke blot sætter sig
 
 ## Natteskræk hos voksne — følelsesmæssige og psykologiske faktorer
 
-Hos voksne er natteskræk sjældent bare et søvnteknisk problem. Forskning viser en tydelig sammenhæng mellem natteskræk og angstlidelser, PTSD og perioder med højt følelsesmæssigt pres. Hvor børns natteskræk som regel er en rent neurologisk umodenhed, de vokser fra, er voksnes oftere et signal om noget psykologisk, der trænger til opmærksomhed.
+Hos voksne er natteskræk sjældent bare et søvnteknisk problem. Forskning viser en tydelig sammenhæng mellem natteskræk og angstlidelser, [PTSD](/da/sovn/ptsd-droemme/) og perioder med højt følelsesmæssigt pres. Hvor børns natteskræk som regel er en rent neurologisk umodenhed, de vokser fra, er voksnes oftere et signal om noget psykologisk, der trænger til opmærksomhed.
 
 Det betyder ikke, at natteskræk hos voksne altid er tegn på en alvorlig psykisk lidelse — men det er værd at overveje, om noget i livet lige nu er uforløst og skaber et vedvarende stressniveau, som ikke finder andet udtryk.
 
-Kognitiv adfærdsterapi for søvnproblemer (CBT-I) og teknikker til stresshåndtering har vist gode resultater hos voksne med tilbagevendende natteskræk.
+Kognitiv adfærdsterapi for [søvnproblemer](/da/sovn/soevnproblemer/) (CBT-I) og teknikker til stresshåndtering har vist gode resultater hos voksne med tilbagevendende natteskræk.
 
 ## Sådan forklarer du natteskræk for et barn
 
@@ -132,12 +132,12 @@ Natteskræk er noget andet end mareridt og handler ikke om drømmenes indhold �
 - Stabil døgnrytme og tilstrækkelig søvn er de bedste forebyggende tiltag
 - Hos voksne kan det signalere noget psykologisk, der trænger til opmærksomhed
 
-Relateret: mareridt — søvnparalyse — falsk opvågnen
+> 💡 **Læs også fra søvnsektionen:** [Søvnproblemer](/da/sovn/soevnproblemer/)
 
-> 💡 **Læs også fra søvnsektionen:** Søvnproblemer
+Læs videre: [Mareridt](/da/guider/mareridt/) — [Søvnparalyse](/da/guider/soevnparalyse/) — [Falsk opvågnen](/da/guider/falsk-opvaagnen/) — [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Drømme om et mørkt rum](/da/dromme/moerkt-rum/)
 
 ## Kilder og videre læsning
 
 - Matthew Walker, *Why We Sleep* (2017) — søvnfaserne, og hvorfor natteskræk hører hjemme i dyb NREM-søvn og ikke i drømmesøvnen.
 - Ernest Hartmann, *The Nature and Functions of Dreaming* (2011) — skellet mellem mareridt og de tilstande, der kun udefra ligner mareridt.
-- Sundhed.dk — søvnforstyrrelser hos voksne (den offentlige sundhedsportal)
+- Den Store Danske (lex.dk) — ["søvnforstyrrelser"](https://lex.dk/søvnforstyrrelser)

@@ -53,11 +53,11 @@ Uafsluttet-effekten (Zeigarnik-effekten) er reel: hjernen holder aktivt fast i u
 
 Brug 5–10 minutter på at skrive de to vigtigste opgaver for i morgen ned og eventuelle bekymringer, der er aktive. Ikke for at løse dem — bare for at "parkere" dem. Forskning viser, at det konkret nedsætter indsovningstiden.
 
-Et alternativ er drømmejournalen: at skrive aftenens tanker ned og — over tid — refleksioner over drømmene.
+Et alternativ er [drømmejournalen](/da/guider/droemmejournalen/): at skrive aftenens tanker ned og — over tid — refleksioner over drømmene.
 
 ### Trin 4: Varmt bad eller brusebad (60–90 minutter før sengetid)
 
-Et varmt bad eller brusebad øger hudtemperaturen. Kroppen svarer med at øge varmetabet (køle sig ned). Det efterfølgende temperaturfald udløser søvnighed — samme mekanisme som det kølige soveværelse.
+Et varmt bad eller brusebad øger hudtemperaturen. Kroppen svarer med at øge varmetabet (køle sig ned). Det efterfølgende temperaturfald udløser søvnighed — samme mekanisme som i det kølige [soveværelse](/da/sovn/sovevaerelse-soevn/).
 
 Timing er afgørende: tag det 60–90 minutter før indsovning, så temperaturfaldet falder sammen med sengetid.
 
@@ -111,11 +111,11 @@ En god sengetidsrutine er hjernens nedtrapningsprotokol:
 6. Øv én afspændingsteknik konsekvent
 7. Gør det omtrent samme tid hver aften
 
-Videre læsning: Søvnhygiejne: 12 vaner — Drømmejournalen — Angst og søvn
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Angst og søvn](/da/sovn/angst-soevn/) — [Drømme om et ur der aldrig stemmer](/da/dromme/uret-passer-aldrig/)
 
 ## Kilder
 
-- Helsenorge — ["Gode råd for betre søvn"](https://www.helsenorge.no/sovnproblemer/rad-for-bedre-sovn/)
-- Norsk Helseinformatikk (NHI.no) — ["Gode råd for bedre søvn"](https://nhi.no/livsstil/egenomsorg/sovnhygieniske-rad/gode-rad-for-bedre-sovn)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
+- Sundhed.dk (Patienthåndbogen) — ["Afslapningsteknik"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/afslapningsteknik/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)
 - Sleep Medicine Reviews (Mindell & Williamson, 2018) — ["Benefits of a bedtime routine in young children: Sleep, development, and beyond"](https://pubmed.ncbi.nlm.nih.gov/29195725/)
-- Helse Bergen / Nasjonalt kompetansesenter for søvnsykdommer (SOVno) — ["Søvnhygiene — gode råd ved søvnproblemer"](https://www.helse-bergen.no/nasjonal-kompetansetjeneste-for-sovnsykdommer-sovno/sovn-og-sovnsykdommer/sovnhygiene---gode-rad-ved-sovnproblemer/)

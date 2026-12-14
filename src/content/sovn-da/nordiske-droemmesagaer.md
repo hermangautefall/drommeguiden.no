@@ -30,11 +30,11 @@ For nordboerne var drømmene opdelt i forskellige typer med forskellig troværdi
 
 **Draumar** — almindelige drømme, måske bare støj fra hverdagen.
 
-**Spádómar** — spådomsdrømme, som varslede om fremtiden og kom fra nornerne eller andre overnaturlige kræfter.
+**Spádómar** — [spådomsdrømme](/da/guider/profetiske-droemme/), som varslede om fremtiden og kom fra nornerne eller andre overnaturlige kræfter.
 
 **Sendings** — drømme sendt af fjender med magisk hensigt for at skade eller forstyrre.
 
-**Haugbuar-besøg** — drømme, hvor afdøde, herunder højboere (de døde i gravhøjene), vendte tilbage med budskaber.
+**Haugbuar-besøg** — drømme, hvor [afdøde](/da/guider/droemme-om-afdoede/), herunder højboere (de døde i gravhøjene), vendte tilbage med budskaber.
 
 At tyde drømme — "draumtyðning" — var en anerkendt kunst, og dem, der mestrede den, blev hørt på linje med andre vismænd.
 
@@ -48,7 +48,7 @@ Sagaen bruger drømmene som strukturelle varsler — de er ikke tilfældige drø
 
 ## Egils saga og Egils indsigtsdrøm
 
-Egil Skallagrimsson — Islands vigtigste skjald og en af sagalitteraturens mest komplekse personer — har en række drømme i sagaen, som alle viser sig at varsle præcist. Efter at sønnen Böðvar er druknet, drømmer Egil, at sønnen besøger ham og taler med ham — en trøstende og afklarende drøm, som Egil bruger som udgangspunkt for digtet "Sonatorrek" (Sønnetabet), et af den norrøne litteraturs mest personlige og dybtgående værker.
+Egil Skallagrimsson — Islands vigtigste skjald og en af sagalitteraturens mest komplekse personer — har en række drømme i sagaen, som alle viser sig at varsle præcist. Efter at sønnen Böðvar er [druknet](/da/dromme/at-drukne/), drømmer Egil, at sønnen besøger ham og taler med ham — en trøstende og afklarende drøm, som Egil bruger som udgangspunkt for digtet "Sonatorrek" (Sønnetabet), et af den norrøne litteraturs mest personlige og dybtgående værker.
 
 Drømmens besøg er her ikke bare et varsel, men en kilde til forståelse og kreativt materiale.
 
@@ -86,11 +86,11 @@ Norrøn drømmefundamentalisme er en af de rigeste og mest sofistikerede drømme
 - Draumkvæde er et unikt norsk litterært værk, hvor en julesøvn er en rejse til de dødes rige
 - Fælles med moderne psykologi: drømmene er meningsfulde og bærer information
 
-Læs videre: Profetiske drømme — Berømte drømme i historien — Troll — hvad det betyder at drømme om troll
+Læs videre: [Profetiske drømme](/da/guider/profetiske-droemme/) — [Berømte drømme i historien](/da/sovn/beroemte-droemme/) — [Nordiske drømmesymboler](/da/guider/nordiske-droemmesymboler/) — [Drømme om trolde](/da/dromme/trold/)
 
 ## Kilder
 
-- NDLA (Nasjonal digital læringsarena) — ["Sagaen om Gunnlaug Ormstunge"](https://ndla.no/nb/subject:1:50dfc86d-6566-4a45-a531-d32b82e8bfa1/topic:3:a4bf97c3-9daf-4587-bc9f-822855432151/topic:1:e013fa83-8015-4d7c-96e2-cd2c4d6d6ae3/resource:1:138926)
-- Store norske leksikon — ["islendingesaga"](https://snl.no/islendingesaga)
-- Store norske leksikon — ["Den eldre Edda"](https://snl.no/Den_eldre_Edda)
+- Den Store Danske (lex.dk) — ["saga"](https://lex.dk/sagalitteratur)
+- Den Store Danske (lex.dk) — ["islændingesagaer"](https://lex.dk/islændingesagaer)
+- Den Store Danske (lex.dk) — ["Ældre Edda"](https://lex.dk/Ældre_Edda)
 - Wikipedia (kildedokumentert) — ["Gunnlaugs saga ormstungu"](https://en.wikipedia.org/wiki/Gunnlaugs_saga_ormstungu)

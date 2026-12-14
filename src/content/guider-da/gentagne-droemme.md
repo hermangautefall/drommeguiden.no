@@ -12,13 +12,13 @@ bilde: /bilder/guider/gjentakende.jpg
 
 ## Gentagne drømme — hvad forsøger hjernen at sige?
 
-Du har drømt den drøm før. Måske handler den om at komme for sent til en eksamen, miste tænderne eller løbe uden at komme nogen vegne. Den dukker op igen og igen, nogle gange med små variationer, men kernen er den samme. Gentagne drømme er overraskende almindelige — studier tyder på, at omkring 60 til 75 procent af alle voksne oplever dem. Men hvad betyder det, når hjernen insisterer på at fortælle den samme historie om og om igen? Lad os se på, hvad forskningen siger, og hvad du selv kan gøre for at forstå disse drømme bedre.
+Du har drømt den drøm før. Måske handler den om at [komme for sent](/da/dromme/at-komme-for-sent/) til en [eksamen](/da/dromme/eksamen/), miste tænderne eller løbe uden at komme nogen vegne. Den dukker op igen og igen, nogle gange med små variationer, men kernen er den samme. Gentagne drømme er overraskende almindelige — studier tyder på, at omkring 60 til 75 procent af alle voksne oplever dem. Men hvad betyder det, når hjernen insisterer på at fortælle den samme historie om og om igen? Lad os se på, hvad forskningen siger, og hvad du selv kan gøre for at forstå disse drømme bedre.
 
 ---
 
 ## Hvad siger forskningen?
 
-Gentagne drømme har været et emne i drømmeforskningen siden de tidlige psykoanalytiske studier, men de seneste årtier har givet os et klarere billede. Et af de mest konsistente fund er, at gentagne drømme ofte er knyttet til ubearbejdede følelsesmæssige temaer. De dukker gerne op i perioder med stress, konflikter eller store forandringer i livet og har tendens til at forsvinde, når det underliggende problem er løst.
+Gentagne drømme har været et emne i drømmeforskningen siden de tidlige psykoanalytiske studier, men de seneste årtier har givet os et klarere billede. Et af de mest konsistente fund er, at gentagne drømme ofte er knyttet til ubearbejdede følelsesmæssige temaer. De dukker gerne op i perioder med [stress](/da/guider/stress-og-droemme/), konflikter eller store forandringer i livet og har tendens til at forsvinde, når det underliggende problem er løst.
 
 Forskeren Tore Nielsen ved Université de Montréal har udført banebrydende arbejde på feltet. Hans forskning tyder på, at gentagne drømme kan forstås som hjernens forsøg på at integrere følelsesmæssige erfaringer, som ikke er blevet tilstrækkeligt bearbejdet i vågen tilstand. Når vi møder udfordringer eller konflikter, vi ikke kan finde en løsning på, kan hjernen blive ved med at «arbejde med sagen» gennem drømmene — nat efter nat.
 
@@ -32,7 +32,7 @@ Der er altså meget, der tyder på, at gentagne drømme ikke blot er tilfældige
 
 Selvom gentagne drømme er personlige, findes der visse temaer, som går igen på tværs af kulturer og aldersgrupper. Her er nogle af de almindeligste.
 
-**Drømme om at falde.** En af de mest udbredte gentagne drømme. Mange oplever en pludselig følelse af at falde ind i søvnen, hvilket kaldes et hypnagogisk spjæt. Men gentagne drømme om at falde under REM-søvn kan pege på en følelse af manglende kontrol eller utryghed i livet. De dukker gerne op i perioder med usikkerhed — et nyt job, et brud, en stor beslutning.
+**Drømme om at falde.** En af de mest udbredte gentagne drømme. Mange oplever en pludselig følelse af at falde ind i søvnen, hvilket kaldes et hypnagogisk spjæt. Men gentagne drømme om at falde under [REM-søvn](/da/sovn/soevnfaser/) kan pege på en følelse af manglende kontrol eller utryghed i livet. De dukker gerne op i perioder med usikkerhed — et nyt job, et brud, en stor beslutning.
 
 **Drømme om at miste tænder.** At drømme om, at tænderne falder ud eller smuldrer, er forbavsende almindeligt. Drømmen tolkes ofte i sammenhæng med selvbillede, kommunikation eller frygt for tab. Nogle forskere har også foreslået, at den kan have en fysiologisk komponent — tænderskæren under søvn kan påvirke drømmenes indhold.
 
@@ -42,7 +42,7 @@ Selvom gentagne drømme er personlige, findes der visse temaer, som går igen p�
 
 **Drømme om at komme for sent.** Denne drøm handler ofte om at have en vigtig aftale — en eksamen, et fly, et bryllup — og ikke kunne nå frem i tide. Du løber, men benene vil ikke. Vejen er uendelig. Uret tikker. Drømme om at komme for sent i skole kan afspejle præstationsangst, frygt for ikke at slå til eller en generel følelse af at halse bagefter i livet.
 
-**Drømme om ekskæresten.** Gentagne drømme om ekskæresten kan være forvirrende, især hvis du føler, at du er færdig med forholdet. Men disse drømme handler ikke nødvendigvis om den specifikke person. De kan afspejle ubearbejdede følelser, et behov for afslutning eller egenskaber ved forholdet, som du endnu ikke har fået integreret.
+**Drømme om ekskæresten.** Gentagne drømme om [ekskæresten](/da/dromme/eksen/) kan være forvirrende, især hvis du føler, at du er færdig med forholdet. Men disse drømme handler ikke nødvendigvis om den specifikke person. De kan afspejle ubearbejdede følelser, et behov for afslutning eller egenskaber ved forholdet, som du endnu ikke har fået integreret.
 
 ---
 
@@ -64,11 +64,11 @@ Der findes ingen universel drømmeordbog, som giver dig «svaret» på, hvad din
 
 Fordi gentagne drømme ofte er knyttet til ubearbejdede følelsesmæssige temaer, er den mest effektive tilgang at arbejde med det underliggende problem i vågen tilstand. Men der findes også konkrete drømmerelaterede strategier.
 
-**Skriv drømmen ned i detaljer.** Brug din drømmejournal. Vær så konkret som muligt. Selve det at sætte ord på drømmen kan sætte en bearbejdelsesproces i gang.
+**Skriv drømmen ned i detaljer.** Brug din [drømmejournal](/da/guider/droemmejournalen/). Vær så konkret som muligt. Selve det at sætte ord på drømmen kan sætte en bearbejdelsesproces i gang.
 
 **Reflektér og udforsk.** Når du har skrevet drømmen ned, så brug tid på at reflektere over spørgsmålene ovenfor. Vær ikke for hurtig til at konkludere — lad indsigten komme gradvist.
 
-**Prøv Image Rehearsal Therapy.** Denne teknik, som er beskrevet i detaljer i vores guide om mareridt, går ud på, at du i løbet af dagen bevidst omskriver drømmens handling til et nyt, mere positivt udfald. Du visualiserer den nye version hver dag. Forskning har vist, at det kan bryde cirklen af gentagne drømme.
+**Prøv Image Rehearsal Therapy.** Denne teknik, som er beskrevet i detaljer i vores guide om [mareridt](/da/guider/mareridt/), går ud på, at du i løbet af dagen bevidst omskriver drømmens handling til et nyt, mere positivt udfald. Du visualiserer den nye version hver dag. Forskning har vist, at det kan bryde cirklen af gentagne drømme.
 
 **Tal med nogen.** Enten det er en ven, en partner eller en terapeut — at dele sine drømme og reflektere sammen med andre kan give nye perspektiver og gøre det lettere at forstå, hvad drømmene handler om.
 
@@ -84,20 +84,22 @@ Fordi gentagne drømme ofte er knyttet til ubearbejdede følelsesmæssige temaer
 - Tolkning handler mere om følelserne i drømmen end om de specifikke billeder.
 - At tage fat på det underliggende tema i vågen tilstand er den mest effektive måde at bryde cirklen på.
 
-Gentagne drømme er ikke en straf eller en fejl. De er invitationer til at se nærmere på noget, der betyder noget for dig. Når du lytter, har de ofte noget værdifuldt at fortælle. Nogle oplever også gentagne drømme, som føles forudsigende — læs mere om det fænomen i guiden om profetiske drømme.
+Gentagne drømme er ikke en straf eller en fejl. De er invitationer til at se nærmere på noget, der betyder noget for dig. Når du lytter, har de ofte noget værdifuldt at fortælle. Nogle oplever også gentagne drømme, som føles forudsigende — læs mere om det fænomen i guiden om [profetiske drømme](/da/guider/profetiske-droemme/).
 
 ---
 
 ## Relaterede symboler og emner
 
-- Drømme om at falde
-- Drømme om tænder
-- Drømme om at være nøgen
-- Drømme om ulv
-- Mareridt — hvorfor vi har dem, og hvad vi kan gøre
-- Drømmejournalen — sådan husker du dine drømme
+- [Drømme om at falde](/da/dromme/falde/)
+- [Drømme om tænder](/da/dromme/taender/)
+- [Drømme om at være nøgen](/da/dromme/at-vaere-noegen/)
+- [Drømme om ulv](/da/dromme/ulv/)
+- [Mareridt — hvorfor vi har dem, og hvad vi kan gøre](/da/guider/mareridt/)
+- [Drømmejournalen — sådan husker du dine drømme](/da/guider/droemmejournalen/)
 
-> 💡 **Læs også fra søvnsektionen:** PTSD og drømme
+> 💡 **Læs også fra søvnsektionen:** [PTSD og drømme](/da/sovn/ptsd-droemme/)
+
+Læs videre: [Stress og drømme](/da/guider/stress-og-droemme/) — [Angst og søvn](/da/sovn/angst-soevn/) — [Hvorfor drømmer vi?](/da/sovn/hvorfor-droemmer-vi/) — [Drømme om at blive forfulgt](/da/dromme/at-blive-forfulgt/)
 
 ## Kilder og videre læsning
 

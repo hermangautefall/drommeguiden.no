@@ -29,7 +29,7 @@ Guldstandarden for søvnmåling er polysomnografi (PSG) — en fuldstændig søv
 
 Det er EEG'en, der faktisk bestemmer søvnstadierne. Hjernebølgemønstrene er tydeligt forskellige for let søvn, dyb søvn og REM-søvn — og kun de kan bruges til at klassificere søvnfaserne nøjagtigt.
 
-Intet forbrugerprodukt bruger EEG. De måler noget andet og estimerer søvnfaser ud fra det.
+Intet forbrugerprodukt bruger EEG. De måler noget andet og estimerer [søvnfaser](/da/sovn/soevnfaser/) ud fra det.
 
 ## Hvad forbrugerprodukter faktisk måler
 
@@ -37,7 +37,7 @@ Intet forbrugerprodukt bruger EEG. De måler noget andet og estimerer søvnfaser
 
 **Pulsfrekvens (HR) og HRV** (heart rate variability) er tilgængelig på de fleste wearables. HRV — variationen i tid mellem hjerteslag — er faktisk en brugbar indikator for søvnkvalitet og stressbelastning. REM-søvn er forbundet med højere HRV.
 
-**Blodets iltmætning (SpO2)** er tilgængelig på avancerede wearables og er værdifuld til at opdage episoder med søvnapnø.
+**Blodets iltmætning (SpO2)** er tilgængelig på avancerede wearables og er værdifuld til at opdage episoder med [søvnapnø](/da/sovn/soevnapnoe/).
 
 **Hudtemperatur** bruges blandt andet af Oura Ring til at estimere søvnkvalitet og tegn på sygdom.
 
@@ -69,7 +69,7 @@ Whoop er primært rettet mod atleters restitutionsmåling, men har gode søvndat
 
 ## Hvad du bør være opmærksom på
 
-**Søvnscore er ikke medicin.** Lad ikke en dårlig søvnscore ødelægge din dag. Forskning viser, at overdreven fokus på søvndata kan give "orthosomnia" — søvnangst skabt af selve søvntrackingen. Brug dataene til at identificere mønstre over tid, ikke til at dømme enkelte indsovninger.
+**Søvnscore er ikke medicin.** Lad ikke en dårlig søvnscore ødelægge din dag. Forskning viser, at overdreven fokus på søvndata kan give "orthosomnia" — [søvnangst](/da/sovn/angst-soevn/) skabt af selve søvntrackingen. Brug dataene til at identificere mønstre over tid, ikke til at dømme enkelte indsovninger.
 
 **Faseestimering er upræcis.** At se, at du havde 1 time og 23 minutters dyb søvn, er tiltalende, men unøjagtigheden er stor nok til, at tallet bør tolkes med forsigtighed. Trendanalyse over uger og måneder er mere værdifuld end enkeltmålinger.
 
@@ -77,7 +77,7 @@ Whoop er primært rettet mod atleters restitutionsmåling, men har gode søvndat
 
 ## Søvnapps og drømmejournalen
 
-Her er en kobling, der bliver undervurderet: søvnapps og drømmejournalen er komplementære værktøjer, ikke konkurrenter.
+Her er en kobling, der bliver undervurderet: søvnapps og [drømmejournalen](/da/guider/droemmejournalen/) er komplementære værktøjer, ikke konkurrenter.
 
 Søvnappen giver dig kvantitative data — timer, estimerede faser, HRV-trends. Drømmejournalen giver dig kvalitativt materiale — hvad du faktisk oplevede, hvilke følelsesmæssige temaer der var aktive, hvilke symboler der dukkede op.
 
@@ -88,7 +88,7 @@ Brugt sammen giver de to et rigere billede af søvnens og drømmenes sundhed end
 **Umagen værd for:**
 - Dem, der er nysgerrige på egne søvnmønstre og vil bygge bedre vaner over tid
 - Dem, der har mistanke om søvnapnø og vil have data med til lægebesøget
-- Dem, der træner meget og vil optimere restitutionen
+- Dem, der [træner](/da/sovn/traening-soevn/) meget og vil optimere restitutionen
 - Dem, der bruger drømmejournalen og vil korrelere søvndata med drømmemateriale
 
 **Mindre nyttigt for:**
@@ -106,11 +106,11 @@ Søvnapps og wearables er nyttige værktøjer, brugt rigtigt:
 - Brug dataene til at se trends over tid — ikke til at vurdere enkelte indsovninger
 - Kombinér med drømmejournalen for et komplet billede
 
-Læs videre: Søvnfaser forklaret — Drømmejournalen — Dit søvnbehov
+Læs videre: [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Dit søvnbehov](/da/sovn/soevnbehov/) — [Uret passer aldrig](/da/dromme/uret-passer-aldrig/)
 
 ## Kilder
 
 - Sensors / Brigham and Women's Hospital (2024) — ["Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults"](https://pmc.ncbi.nlm.nih.gov/articles/PMC11511193/)
 - JMIR mHealth and uHealth (2023) — ["Accuracy of 11 Wearable, Nearable, and Airable Consumer Sleep Trackers: Prospective Multicenter Validation Study"](https://mhealth.jmir.org/2023/1/e50983)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnforstyrrelser hos voksne, veiviser"](https://nhi.no/symptomer/psyke-og-sinn/sovnforstyrrelser-hos-voksne-veiviser)
-- Helsenorge — ["Søvn og søvnproblemer"](https://www.helsenorge.no/sovnproblemer/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)

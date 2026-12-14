@@ -27,7 +27,7 @@ Her er en gennemgang baseret på, hvad forskningen faktisk viser — ikke hvad p
 
 Melatonin er det eneste søvntilskud med virkelig stærk dokumentation — men til specifikke tilstande. Det virker godt ved jetlag, forsinket søvnfasesyndrom og søvnproblemer hos ældre. Det virker dårligt som generelt sovemiddel ved almindelig insomni.
 
-Se den fulde artikel om melatonin for dosering og brugssituationer.
+Se den fulde artikel om [melatonin](/da/sovn/melatonin/) for dosering og brugssituationer.
 
 <!-- AFFILIATE: Tilføj anbefalet melatonin her -->
 
@@ -71,7 +71,7 @@ Vigtigt: valerian tager som regel 2–4 ugers regelmæssig brug, før en eventue
 
 Ashwagandha (Withania somnifera) er et adaptogen fra den ayurvediske tradition, som har fået øget opmærksomhed i vestlig forskning.
 
-Effekterne er primært knyttet til reduktion af kortisol og stressreaktion — ikke direkte til søvn. Men fordi angst og stress er blandt de almindeligste søvnrøvere, kan ashwagandha hjælpe indirekte: et lavere stressniveau giver lettere indsovning og bedre søvnkvalitet.
+Effekterne er primært knyttet til reduktion af kortisol og stressreaktion — ikke direkte til søvn. Men fordi [angst](/da/sovn/angst-soevn/) og stress er blandt de almindeligste søvnrøvere, kan ashwagandha hjælpe indirekte: et lavere stressniveau giver lettere indsovning og bedre søvnkvalitet.
 
 Studier viser nedsat kortisol, angst og selvrapporterede søvnproblemer. Effekten er gradvis og kræver som regel 4–8 ugers brug.
 
@@ -110,11 +110,11 @@ Ikke alle søvntilskud er lige gode — her er det korte svar:
 - Ashwagandha: god dokumentation for stressreduktion — indirekte søvneffekt
 - GABA: tvivlsomt optag i hjernen ved indtagelse gennem munden — begrænset direkte søvneffekt
 
-Læs videre: Melatonin — dosis og brug — Søvnhygiejne: 12 vaner — Angst og søvn
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Stress og drømme](/da/guider/stress-og-droemme/) — [Drømme om mad](/da/dromme/mad/)
 
 ## Kilder
 
 - BMC Complementary Medicine and Therapies / PubMed Central — ["Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053283/)
 - European Neuropsychopharmacology — ["Does valerian work for insomnia? An umbrella review of the evidence"](https://www.sciencedirect.com/science/article/pii/S0924977X24000294)
 - Psychiatry Investigation (2024) — ["Herbal and Natural Supplements for Improving Sleep: A Literature Review"](https://www.psychiatryinvestigation.org/upload/pdf/pi-2024-0121.pdf) (PDF)
-- Norsk Legemiddelhåndbok — ["L5.1.5.1 Melatonin"](https://www.legemiddelhandboka.no/L5.1.5.1/Melatonin)
+- Sundhed.dk (Patienthåndbogen) — ["Melatonin"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/melatonin/)

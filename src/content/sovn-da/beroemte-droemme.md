@@ -27,7 +27,7 @@ Kekulé, den tyske kemiker, havde længe søgt strukturen i benzen — et moleky
 
 Kekulé beskrev det selv i et foredrag i 1890: han drømte om atomer, der dansede og snoede sig, og som pludselig formede en slange, der bed sig selv i halen — ouroboros, det ældgamle symbol på cyklicitet. Kekulé vågnede med indsigten: benzen er ikke en kæde, men en ring.
 
-Benzens cykliske struktur var et af de vigtigste fremskridt i organisk kemi og lagde grunden til den moderne kemiske industri. Det kom fra en drøm om en slange.
+Benzens cykliske struktur var et af de vigtigste fremskridt i organisk kemi og lagde grunden til den moderne kemiske industri. Det kom fra en drøm om en [slange](/da/dromme/slange/).
 
 ## Abraham Lincoln og drømmen om hans egen begravelse (1865)
 
@@ -63,7 +63,7 @@ Mendelejev arbejdede intenst på at ordne grundstofferne efter atomvægt og egen
 
 Han vågnede og noterede tabellen med det samme — og fandt kun én fejl ved kontrol.
 
-Det periodiske system er kemiens mest grundlæggende organiserende princip. Det lader sig ikke gendrive, at løsningen kom i søvne — men det er i overensstemmelse med, hvad vi ved om hjernens evne til at omorganisere kompleks information under REM-søvn.
+Det periodiske system er kemiens mest grundlæggende organiserende princip. Det lader sig ikke gendrive, at løsningen kom i søvne — men det er i overensstemmelse med, hvad vi ved om hjernens evne til at omorganisere kompleks information under [REM-søvn](/da/sovn/soevnfaser/).
 
 ## Srinivasa Ramanujan og matematikken fra gudinden (1900-tallet)
 
@@ -83,7 +83,7 @@ For en hjerne, der allerede er ladet med et uløst problem, er det det perfekte 
 
 Drømmene er måske ikke magiske. Men de er heller ikke tomme.
 
-Læs mere om, hvad forskningen siger om drømmenes funktion, i guiden Hvorfor drømmer vi? og om profetiske drømme i Profetiske drømme.
+Læs mere om, hvad forskningen siger om drømmenes funktion, i artiklen [Hvorfor drømmer vi?](/da/sovn/hvorfor-droemmer-vi/) og om profetiske drømme i guiden [Profetiske drømme](/da/guider/profetiske-droemme/).
 
 ## Opsummering
 
@@ -96,7 +96,7 @@ Historiens mest dokumenterede drømmescenarier er fascinerende og lærerige:
 - Mendelejev så det periodiske system i søvne og noterede det med det samme
 - Fælles neurologisk forklaring: REM-søvnen tillader uventede associationer, som den rationelle hjerne ellers afviser
 
-Læs videre: Hvorfor drømmer vi? — Profetiske drømme — Drømmene og hjernen
+Læs videre: [Hvorfor drømmer vi?](/da/sovn/hvorfor-droemmer-vi/) — [Profetiske drømme](/da/guider/profetiske-droemme/) — [Drømmene og hjernen](/da/sovn/droemme-og-hjernen/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om slanger](/da/dromme/slange/)
 
 ## Kilder
 

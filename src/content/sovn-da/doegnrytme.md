@@ -55,7 +55,7 @@ Sene kronotyper ("natugler") har uret stillet lidt senere — de er naturligt s�
 
 Forskeren Till Roenneberg ved LMU München har kortlagt fordelingen af kronotyper i befolkningen og fundet, at sene kronotyper er i flertal blandt teenagere — det er biologisk programmeret, ikke teenagestædighed. Tidlig skolestart er af denne grund et folkesundhedsproblem.
 
-Ekstreme sene kronotyper kan have en klinisk tilstand kaldet "forsinket søvnfasesyndrom" — hvor uret er så sent faseforskudt, at normal sengetid er klokken 03:00, og naturlig opvågning er 11:00–12:00. Se artiklen om melatonin for behandlingsmuligheder.
+Ekstreme sene kronotyper kan have en klinisk tilstand kaldet "forsinket søvnfasesyndrom" — hvor uret er så sent faseforskudt, at normal sengetid er klokken 03:00, og naturlig opvågning er 11:00–12:00. Se artiklen om [melatonin](/da/sovn/melatonin/) for behandlingsmuligheder.
 
 ## Hvad der forstyrrer det biologiske ur
 
@@ -85,7 +85,7 @@ Det biologiske ur bestemmer ikke blot, hvornår du falder i søvn — det bestem
 
 Det betyder, at det biologiske urs faseposition direkte påvirker drømmekvaliteten. Sene kronotyper, der må op tidligt til skole eller arbejde, mister primært REM-søvn — den rigeste drømmesøvn. For dem er søvnmangel i høj grad drømmemangel.
 
-Forstyrret døgnrytme — som ved skifteholdsarbejde eller kronisk social jetlag — er forbundet med mere ubehagelige og fragmenterede drømmescenarier. Se guiden om stress og drømme for den fulde sammenhæng.
+Forstyrret døgnrytme — som ved skifteholdsarbejde eller kronisk social jetlag — er forbundet med mere ubehagelige og fragmenterede drømmescenarier. Se guiden om [stress og drømme](/da/guider/stress-og-droemme/) for den fulde sammenhæng.
 
 ## Opsummering
 
@@ -97,11 +97,11 @@ Det biologiske ur er et af kroppens vigtigste styringssystemer:
 - Social jetlag (forskellig søvnrytme i weekenden) er en undervurderet folkesundhedsudfordring
 - REM-søvnen og drømmene er de første, der forsvinder ved forstyrrelser i rytmen
 
-Læs videre: Melatonin — dosis og brug — Søvnfaser forklaret — Søvnhygiejne: 12 vaner
+Læs videre: [Melatonin — dosis og brug](/da/sovn/melatonin/) — [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Drømme om solen](/da/dromme/solen/)
 
 ## Kilder
 
-- Store medisinske leksikon (SNL) — ["circadiansk rytme"](https://sml.snl.no/circadiansk_rytme)
-- Store medisinske leksikon (SNL) — ["døgnrytmer — mennesket"](https://sml.snl.no/d%C3%B8gnrytmer_-_mennesket)
+- Den Store Danske (lex.dk) — ["døgnrytmer"](https://lex.dk/døgnrytmer)
+- Sundhed.dk (Patienthåndbogen) — ["Melatonin"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/melatonin/)
 - Tidsskrift for Norsk psykologforening — ["Forsinket søvnfasesyndrom"](https://www.psykologtidsskriftet.no/fagartikkel/2005/03/forsinket-sovnfasesyndrom)
-- Norsk Legemiddelhåndbok — ["L5.1.5.1 Melatonin"](https://www.legemiddelhandboka.no/L5.1.5.1/Melatonin)
+- Medicin.dk — ["Circadin®"](https://pro.medicin.dk/Medicin/Praeparater/4241)

@@ -40,10 +40,10 @@ Søvnapnø rammer personer i alle aldre, men er mest udbredt hos:
 - Mænd over 40 (mænd rammes hyppigere, men underdiagnosticering hos kvinder er et kendt problem)
 - Overvægtige (fedtvæv omkring halsen kan trykke luftvejene sammen)
 - Mennesker med tyk hals, tilbagetrukket kæbe eller store mandler
-- Rygere og hyppige alkoholbrugere
+- Rygere og hyppige [alkoholbrugere](/da/sovn/alkohol-soevn/)
 - Dem med familiehistorie med søvnapnø
 
-Kvinder underdiagnosticeres, fordi symptomerne ofte er mere diffuse: træthed, depression og hovedpine er fremtrædende, mens det klassiske snorkebillede er mindre udtalt.
+Kvinder underdiagnosticeres, fordi symptomerne ofte er mere diffuse: træthed, [depression](/da/sovn/depression-soevn/) og hovedpine er fremtrædende, mens det klassiske snorkebillede er mindre udtalt.
 
 ## Symptomer at kende igen
 
@@ -99,11 +99,11 @@ Søvnapnø er almindeligt, alvorligt og meget behandlingsbart:
 - CPAP er guldstandarden og giver mange en øjeblikkelig bedring
 - Søg læge, hvis du kan genkende dig selv i symptomerne — din egen læge kan bestille en søvnregistrering
 
-Læs videre: Søvnproblemer og insomni — Søvnfaser forklaret — Stress og drømmene
+Læs videre: [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Stress og drømmene](/da/guider/stress-og-droemme/) — [Drømme om at drukne](/da/dromme/at-drukne/)
 
 ## Kilder
 
-- Helsenorge — ["Søvnapné"](https://www.helsenorge.no/sykdom/sovnsykdommer/sovnapne/)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnapné hos voksne"](https://nhi.no/livsstil/egenomsorg/sovnapne-hos-voksne)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnapné hos voksne — Behandling"](https://nhi.no/livsstil/egenomsorg/sovnapne-hos-voksne/behandling)
-- Helse Bergen / Nasjonalt kompetansesenter for søvnsykdommer (SOVno) — ["Nasjonal anbefaling obstruktiv søvnapné"](https://www.helse-bergen.no/49b623/contentassets/4d21b6058a5247bcb5e9a1601989db5e/anbefaling-sovnapne.pdf) (PDF)
+- Sundhed.dk (Patienthåndbogen) — ["Obstruktiv søvnapnø syndrom"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/obstruktiv-soevnapnoe-syndrom/)
+- Sundhed.dk (Patienthåndbogen) — ["CPAP"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/cpap/)
+- Den Store Danske (lex.dk) — ["søvnforstyrrelser"](https://lex.dk/søvnforstyrrelser)
+- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)

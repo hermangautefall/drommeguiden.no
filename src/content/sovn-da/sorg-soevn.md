@@ -53,7 +53,7 @@ Drømmene efter et tab er blandt de mest intense og mindeværdige, mennesker ber
 
 Begge typer er normale. Begge er tegn på, at sorgen bearbejdes.
 
-Se guiden At drømme om afdøde for en grundigere gennemgang af, hvad disse drømme kan betyde, og hvad du kan gøre med dem.
+Se guiden [At drømme om afdøde](/da/guider/droemme-om-afdoede/) for en grundigere gennemgang af, hvad disse drømme kan betyde, og hvad du kan gøre med dem.
 
 ## Søvnproblemer i sorg — når det kræver mere opmærksomhed
 
@@ -61,9 +61,9 @@ En vis søvnforstyrrelse er forventelig og normal i sorgtiden. Det, der kræver 
 
 Langvarig alvorlig insomni — over tre måneder med søvnproblemer tre eller flere nætter om ugen. Det kan udvikle sig til kronisk insomni, som kræver behandling uafhængigt af sorgprocessen.
 
-Tegn på kompliceret sorg (prolonged grief disorder) — hvor sorgen er lige så intens efter seks til tolv måneder som i akutfasen, og hvor funktionsevnen er alvorligt svækket. Det er en klinisk tilstand, som reagerer på behandling.
+Tegn på kompliceret sorg (prolonged grief disorder) — hvor sorgen er lige så intens efter seks til tolv måneder som i akutfasen, og hvor funktionsevnen er alvorligt svækket. Det er en klinisk tilstand, som reagerer på behandling. Rammer sorgen så hårdt, at du har tanker om at tage dit eget liv, kan du ringe til [Livslinien](https://www.livslinien.dk/) på 70 201 201 — de har åbent hver dag.
 
-Tegn på depression — som adskiller sig fra almindelig sorg ved vedvarende manglende evne til at opleve glæde, generaliseret håbløshed og intens selvkritik.
+Tegn på [depression](/da/sovn/depression-soevn/) — som adskiller sig fra almindelig sorg ved vedvarende manglende evne til at opleve glæde, generaliseret håbløshed og intens selvkritik.
 
 ## Hvad der hjælper
 
@@ -73,7 +73,7 @@ Der er kun lidt specifik forskning i søvnbehandling ved sorg, men det, vi ved f
 
 **Ritualer omkring søvn.** Et lille ritual til minde om den afdøde — et lys, et billede, nogle ord — kan skabe en psykologisk ramme, der gør overgangen til søvn lettere.
 
-**Journalskrivning.** At skrive tanker og savn ned om aftenen giver dem et sted at være og "parkerer" dem, så de ikke cirkulerer under søvnen. En drømmejournal, der rummer aftentanker og morgendrømme, kan blive et værdifuldt redskab i sorgarbejdet.
+**Journalskrivning.** At skrive tanker og savn ned om aftenen giver dem et sted at være og "parkerer" dem, så de ikke cirkulerer under søvnen. En [drømmejournal](/da/guider/droemmejournalen/), der rummer aftentanker og morgendrømme, kan blive et værdifuldt redskab i sorgarbejdet.
 
 **Social støtte.** Isolation forværrer sorgens søvnproblemer. Menneskelig nærhed — ikke nødvendigvis samtaler om tabet, men bare nærvær — har dokumenteret positiv effekt på søvnkvaliteten hos sørgende.
 
@@ -87,11 +87,11 @@ Sorg og søvn hænger uadskilleligt sammen — og søvnen er en aktiv del af sor
 - Langvarig alvorlig insomni efter tab har brug for behandling som ved almindelig insomni
 - Journalskrivning, ritualer og social støtte er de mest effektive søvntiltag i sorgtiden
 
-Videre læsning: At drømme om afdøde — Søvnproblemer og insomni — Drømmejournalen
+Læs videre: [At drømme om afdøde](/da/guider/droemme-om-afdoede/) — [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om afdød person](/da/dromme/afdod-person/)
 
 ## Kilder
 
 - Sleep Medicine Reviews (Lancel et al., 2020) — ["Sleep disturbances in bereavement: A systematic review"](https://www.sciencedirect.com/science/article/pii/S1087079220300745)
 - Sleep Foundation — ["How Grief and Complicated Grief Affect Sleep"](https://www.sleepfoundation.org/mental-health/grief-and-sleep)
 - Death Studies / PubMed (Hardison et al., 2005) — ["Insomnia and complicated grief symptoms in bereaved college students"](https://pubmed.ncbi.nlm.nih.gov/15802260/)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnforstyrrelser hos voksne, veiviser"](https://nhi.no/symptomer/psyke-og-sinn/sovnforstyrrelser-hos-voksne-veiviser)
+- Sundhed.dk (Patienthåndbogen) — ["Krisehjælp"](https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/foerstehjaelpsprincipper/krisehjaelp/)

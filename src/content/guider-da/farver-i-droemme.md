@@ -18,7 +18,7 @@ Farver i drømmene fungerer i et symbolsprog, der både er kulturelt betinget og
 
 Rød er drømmenes mest intense og kraftfulde farve — og den mest flertydige. På den ene side repræsenterer den livsenergi, lidenskab, kærlighed og seksuel kraft — på den anden aggression, fare og vrede. Sammenhængen er afgørende.
 
-En rød blomst eller en rød kjole handler om kærlighed og livsglæde. Et rødt værelse eller rødt lys handler om fare, aggression eller noget intenst og ukontrolleret. Rødt blod er liv og tab på én gang.
+En rød blomst eller en rød [kjole](/da/dromme/kjole/) handler om kærlighed og livsglæde. Et rødt værelse eller rødt lys handler om fare, aggression eller noget intenst og ukontrolleret. Rødt [blod](/da/dromme/blod/) er liv og tab på én gang.
 
 Spørg dig selv: føltes det røde truende eller tiltrækkende? Det fortæller meget.
 
@@ -30,7 +30,7 @@ At drømme i blå toner afspejler gerne en periode med indre ro og eftertanke. E
 
 ## Grøn
 
-Grøn er vækst, naturens farve og det, der lever og fornyes. I drømmene er grønt generelt positivt: noget er i vækst, noget er friskt og levende, noget er i sin naturlige blomstring. Dyb grøn skov afspejler noget rigt og vildt. Lysegrønne spirer afspejler nye begyndelser.
+Grøn er vækst, naturens farve og det, der lever og fornyes. I drømmene er grønt generelt positivt: noget er i vækst, noget er friskt og levende, noget er i sin naturlige blomstring. Dyb grøn [skov](/da/dromme/skov/) afspejler noget rigt og vildt. Lysegrønne spirer afspejler nye begyndelser.
 
 Af og til bærer grøn på misundelse ("green-eyed monster") eller noget giftgrønt og negativt. Sammenhængen afgør det.
 
@@ -74,7 +74,7 @@ Hvad betyder farverne for dig, i din kulturelle baggrund og din personlige livsh
 
 ## Sådan arbejder du med dine farver
 
-Når du noterer dine drømme i drømmejournalen, så noter altid farver, der var særligt intense eller usædvanlige. Med tiden vil du opdage mønstre: måske dukker rød altid op i perioder med stress, eller blå i perioder med ro. Dine personlige farveassociationer er lige så vigtige som de kulturelle.
+Når du noterer dine drømme i [drømmejournalen](/da/guider/droemmejournalen/), så noter altid farver, der var særligt intense eller usædvanlige. Med tiden vil du opdage mønstre: måske dukker rød altid op i perioder med [stress](/da/guider/stress-og-droemme/), eller blå i perioder med ro. Dine personlige farveassociationer er lige så vigtige som de kulturelle.
 
 ## Opsummering
 
@@ -105,7 +105,7 @@ Usædvanligt intense farver i drømmene er gerne tegn på, at noget er særligt 
 
 ## Farver i tilbagevendende drømme
 
-Hvis du har tilbagevendende drømme, så læg mærke til, om farverne er de samme fra gang til gang. Et værelse, der altid er grønt, et hav, der altid er mørkeblåt, en skikkelse, der altid er hvid — disse tilbagevendende farvesymboler er personligt konsekvente og fortæller noget om et fast tema i underbevidstheden.
+Hvis du har [tilbagevendende drømme](/da/guider/gentagne-droemme/), så læg mærke til, om farverne er de samme fra gang til gang. Et værelse, der altid er grønt, et hav, der altid er mørkeblåt, en skikkelse, der altid er hvid — disse tilbagevendende farvesymboler er personligt konsekvente og fortæller noget om et fast tema i underbevidstheden.
 
 Med tiden vil du i drømmejournalen kunne se mønsteret: hvilke farver der dominerer i gode perioder, hvilke i krævende perioder, hvilke i overgange.
 
@@ -126,7 +126,7 @@ Farver i drømmene er et eget lag af symbolsprog, der beriger drømmens betydnin
 
 Unaturligt intense eller mættede farver er altid værd at lægge særligt mærke til — de er ofte de mest meningsfulde farveoptrædener i drømmene.
 
-Relateret: drømmejournalen — lucid drømning — hvad er drømme
+Læs videre: [Drømmejournalen](/da/guider/droemmejournalen/) — [Lucid drømning](/da/guider/lucid-droemning/) — [Hvad er drømme?](/da/guider/hvad-er-droemme/) — [Hvorfor drømmer vi?](/da/sovn/hvorfor-droemmer-vi/) — [Drømme om regnbue](/da/dromme/regnbue/)
 
 ## Kilder og videre læsning
 

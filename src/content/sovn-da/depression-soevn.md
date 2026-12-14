@@ -46,7 +46,7 @@ Drømmene ved depression er klinisk interessante og velbeskrevne i søvnforsknin
 
 Den kortere REM-latens betyder, at følelsesmæssigt ladet drømmestof bearbejdes i de første søvntimer — hvor søvnen normalt er præget af dyb, genopbyggende søvn. Det giver nætter, der begynder med intens følelsesmæssig bearbejdning frem for hvile.
 
-Drømmenes indhold ved depression er typisk præget af negative følelser, modgang, tab og hjælpeløshed. Mørke symboler dukker konsekvent op. Det er ikke overraskende — drømmene bearbejder det følelsesmæssige materiale, der er aktivt. Se symbolsiden om helvede og guiden om stress og drømme for mere om mørke drømmesymboler i en psykologisk kontekst.
+Drømmenes indhold ved depression er typisk præget af negative følelser, modgang, tab og hjælpeløshed. Mørke symboler dukker konsekvent op. Det er ikke overraskende — drømmene bearbejder det følelsesmæssige materiale, der er aktivt. Se symbolsiden om [helvede](/da/dromme/helvede/) og guiden om [stress og drømme](/da/guider/stress-og-droemme/) for mere om mørke drømmesymboler i en psykologisk kontekst.
 
 En fascinerende iagttagelse: nogle studier viser, at jo mere følelsesmæssigt aktivt drømmematerialet er ved depression, jo bedre er prognosen. Det kan tyde på, at hjernen aktivt bearbejder tilstanden frem for at lukke ned for den — og det er et bedre udgangspunkt for bedring.
 
@@ -54,7 +54,7 @@ En fascinerende iagttagelse: nogle studier viser, at jo mere følelsesmæssigt a
 
 Sammenhængen er ikke kun skade i én retning. Det betyder, at behandling af søvnproblemer kan have direkte positiv effekt på depressionen — og omvendt.
 
-**CBT-I** (kognitiv adfærdsterapi for insomni) er dokumenteret effektiv ikke kun for søvnen, men også for depressionssymptomerne hos dem med samtidig depression og insomni. Søvnbehandling bør indgå som en del af behandlingen af depressionen og ikke behandles separat, efter at depressionen er overstået.
+**CBT-I** (kognitiv adfærdsterapi for insomni; se [søvnproblemer og insomni](/da/sovn/soevnproblemer/)) er dokumenteret effektiv ikke kun for søvnen, men også for depressionssymptomerne hos dem med samtidig depression og insomni. Søvnbehandling bør indgå som en del af behandlingen af depressionen og ikke behandles separat, efter at depressionen er overstået.
 
 **Lysterapi** er dokumenteret effektiv ikke kun ved sæsonbetinget depression (SAD), men hos nogle også ved depression, der ikke er sæsonbetinget. Det virker delvis ved at nulstille det forskudte biologiske ur, som er almindeligt ved depression.
 
@@ -64,7 +64,7 @@ Sammenhængen er ikke kun skade i én retning. Det betyder, at behandling af sø
 
 Denne artikel er informativ, ikke diagnostisk eller terapeutisk. Hvis du genkender dig selv i det, der beskrives her — alvorlig søvnforstyrrelse kombineret med vedvarende nedstemthed, manglende interesse, energimangel eller følelse af håbløshed — er der grund til at søge læge.
 
-Depression er en tilstand, der kan behandles, og søvnbehandling er en del af den effektive behandling.
+Depression er en tilstand, der kan behandles, og søvnbehandling er en del af den effektive behandling. Har du det så svært, at du har tanker om at tage dit eget liv, kan du ringe til [Livslinien](https://www.livslinien.dk/) på 70 201 201 — de har åbent hver dag.
 
 ## Opsummering
 
@@ -78,11 +78,11 @@ Depression og søvn er dybt sammenflettede i en selvforstærkende spiral:
 
 *Vedvarende søvnproblemer kombineret med depressive symptomer bør udredes af en læge.*
 
-Læs videre: Søvnproblemer og insomni — Angst og søvn — Stress og drømmene
+Læs videre: [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Angst og søvn](/da/sovn/angst-soevn/) — [Stress og drømmene](/da/guider/stress-og-droemme/) — [Drømme om ensomhed](/da/dromme/ensomhed/)
 
 ## Kilder
 
-- Helsenorge — ["Depresjon"](https://www.helsenorge.no/sykdom/psykiske-lidelser/depresjon/)
-- Norsk Helseinformatikk (NHI.no) — ["Depresjon — en oversikt"](https://nhi.no/sykdommer/psykisk-helse/depresjon/depresjon-en-oversikt)
+- Sundhed.dk (Patienthåndbogen) — ["Depressionsfølelse"](https://www.sundhed.dk/borger/patienthaandbogen/psyke/symptomer/depressionsfoelelse/)
+- Psykiatrifonden — ["Psykiatrifonden"](https://www.psykiatrifonden.dk/)
 - Tidsskrift for Norsk psykologforening — ["Søvnforstyrrelser ved psykiske lidelser"](https://www.psykologtidsskriftet.no/artikkel/2007as04ae-Sovnforstyrrelser-ved-psykiske-lidelser)
 - Tidsskrift for Norsk psykologforening — ["Behandling av depresjon med søvndeprivasjon og søvnfaseforskyvning"](https://psykologtidsskriftet.no/fagbulletin/2013/12/behandling-av-depresjon-med-sovndeprivasjon-og-sovnfaseforskyvning)

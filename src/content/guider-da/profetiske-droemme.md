@@ -18,7 +18,7 @@ Profetiske drømme er et af de mest fascinerende og omdiskuterede fænomener i d
 
 En profetisk drøm — eller precognitive dream, som det kaldes i forskningen — er en drøm, der tilsyneladende forudsiger en fremtidig begivenhed, uden at det kan forklares med kendt information, drømmeren havde adgang til. Det er den sidste del af definitionen, der er afgørende og sværest at efterprøve.
 
-Profetiske drømme er rapporteret i alle kulturer og til alle tider. Abraham Lincolns drøm om sin egen begravelse dage før attentatet. Mark Twains drøm om sin brors død i en dampskibsulykke. Historien er fuld af dem. Og i dag rapporterer store dele af befolkningen, at de har haft mindst én drøm, der syntes at forudsige noget.
+Profetiske drømme er rapporteret i alle kulturer og til alle tider. [Abraham Lincolns drøm](/da/sovn/beroemte-droemme/) om sin egen begravelse dage før attentatet. Mark Twains drøm om sin brors død i en dampskibsulykke. Historien er fuld af dem. Og i dag rapporterer store dele af befolkningen, at de har haft mindst én drøm, der syntes at forudsige noget.
 
 ## Hvorfor træfferne føles så sjældne og så stærke
 
@@ -44,13 +44,13 @@ Nogle forskere har taget profetiske drømme alvorligt som studieobjekt. Resultat
 
 En undersøgelse fra University of Hertfordshire (Richard Wiseman) fandt, at folk i vid udstrækning oplever deres drømme som mere profetiske, end de statistisk set er — og at hukommelsens selektivitet er den primære forklaring.
 
-Samtidig har forskning i REM-søvn vist, at hjernen under drømning bearbejder enorme mængder information — herunder subtile signaler fra kroppen og omgivelserne, som ikke registreres bevidst i vågen tilstand. En drøm om sygdom kan i nogle tilfælde afspejle tidlige fysiologiske signaler, som hjernen registrerer, men endnu ikke har meddelt bevidstheden. Det er ikke mystik — det er avanceret biologisk databehandling.
+Samtidig har forskning i [REM-søvn](/da/sovn/soevnfaser/) vist, at hjernen under drømning bearbejder enorme mængder information — herunder subtile signaler fra kroppen og omgivelserne, som ikke registreres bevidst i vågen tilstand. En drøm om [sygdom](/da/dromme/at-blive-syg/) kan i nogle tilfælde afspejle tidlige fysiologiske signaler, som hjernen registrerer, men endnu ikke har meddelt bevidstheden. Det er ikke mystik — det er avanceret biologisk databehandling.
 
 Det er i disse tilfælde — hvor kroppen ved noget, bevidstheden endnu ikke ved — at begrebet "prophetic dream" måske er mest præcist, om end ikke i overnaturlig forstand.
 
 ## Drømme om afdøde som "varsler" om deres bortgang
 
-En særligt almindelig kategori er drømme, hvor nogen besøger dig kort før, de dør — uden at du vidste, at de var syge eller i fare. Disse drømme er meget almindelige i sorgforskningen og er rapporteret på tværs af kulturer.
+En særligt almindelig kategori er [drømme, hvor nogen besøger dig kort før, de dør](/da/guider/droemme-om-afdoede/) — uden at du vidste, at de var syge eller i fare. Disse drømme er meget almindelige i sorgforskningen og er rapporteret på tværs af kulturer.
 
 En mulig forklaring: vi mærker ofte subtile ændringer hos mennesker, vi står nær — i tonefald, adfærd, energi — som hjernen registrerer og bearbejder i drømmene, uden at vi er bevidste om det. Drømmen er da ikke profetisk i streng forstand, men den er præcis: den afspejler information, der findes, men som ikke er blevet bevidst.
 
@@ -60,11 +60,11 @@ En anden forklaring: at disse drømme sker, men at vi først husker dem bagefter
 
 Uanset hvad man tror om profetiske drømmes natur, er der nogle praktiske råd:
 
-Skriv dem ned. En drømmejournal er det eneste redskab, der lader dig faktisk teste, om dine drømme rammer — fordi du dokumenterer dem før begivenheden, ikke efter. Det er den eneste måde at modvirke hukommelsens selektivitet på.
+Skriv dem ned. En [drømmejournal](/da/guider/droemmejournalen/) er det eneste redskab, der lader dig faktisk teste, om dine drømme rammer — fordi du dokumenterer dem før begivenheden, ikke efter. Det er den eneste måde at modvirke hukommelsens selektivitet på.
 
 Tag dem alvorligt som information — ikke som skæbne. Selv om en drøm afspejler et reelt signal, du ikke har været bevidst om, betyder det ikke, at udfaldet er givet. Det betyder, at noget i dig ved noget, du ikke har tænkt igennem.
 
-Undgå at handle impulsivt på grundlag af én drøm. Tilbagevendende drømme med et tydeligt tema fortjener mere opmærksomhed end en enkelt, stærk drøm.
+Undgå at handle impulsivt på grundlag af én drøm. [Tilbagevendende drømme](/da/guider/gentagne-droemme/) med et tydeligt tema fortjener mere opmærksomhed end en enkelt, stærk drøm.
 
 Spørg dig selv: hvad ville jeg gøre, hvis det her var sandt? Svaret kan give værdifuld information om, hvad du egentlig ønsker og frygter.
 
@@ -79,7 +79,7 @@ Profetiske drømme er et reelt fænomen i den forstand, at rigtig mange oplever 
 
 Det, der er sikkert, er, at disse drømme fortjener at blive taget alvorligt — ikke som varsler at frygte, men som signaler at undersøge. Begynd med at skrive dem ned, og se, hvad mønstrene afslører over tid.
 
-Relateret: lucid drømning — drømmejournalen — gentagne drømme
+Læs videre: [Lucid drømning](/da/guider/lucid-droemning/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Gentagne drømme](/da/guider/gentagne-droemme/) — [Drømme om afdød person](/da/dromme/afdod-person/)
 
 ## Kilder og videre læsning
 

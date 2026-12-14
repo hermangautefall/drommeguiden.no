@@ -40,7 +40,7 @@ Hormoner reguleres. Leptin og ghrelin (sulthormonerne), kortisol, insulin og en 
 
 To biologiske systemer samarbejder om at regulere din søvn.
 
-Det første er den **cirkadiske rytme** — dit indre biologiske ur, styret af et område i hjernen, der kaldes den suprachiasmatiske kerne. Den følger en cyklus på omtrent 24 timer og er primært synkroniseret med lys. Lys signalerer "dag" til hjernen og hæmmer udskillelsen af melatonin; mørket signalerer "nat" og udløser melatoninproduktion.
+Det første er den [**cirkadiske rytme**](/da/sovn/doegnrytme/) — dit indre biologiske ur, styret af et område i hjernen, der kaldes den suprachiasmatiske kerne. Den følger en cyklus på omtrent 24 timer og er primært synkroniseret med lys. Lys signalerer "dag" til hjernen og hæmmer udskillelsen af melatonin; mørket signalerer "nat" og udløser melatoninproduktion.
 
 Det andet system er **søvntrykket** — en gradvis ophobning af søvnfremmende stoffer, især adenosin, i løbet af den tid, du er vågen. Jo længere du er vågen, jo mere adenosin samler sig, og jo stærkere bliver søvntrykket. Koffein virker ved at blokere adenosinreceptorerne — det mindsker ikke det faktiske søvntryk, kun din oplevelse af det.
 
@@ -54,7 +54,7 @@ Fase 1 og 2 er let søvn, hvor du let kan vækkes, og hjernen begynder at sætte
 
 Dyb søvn dominerer i nattens første halvdel, REM-søvn i den anden. En hel nat giver dig begge dele — og det er grunden til, at konsekvent for lidt søvn er så skadeligt: du skærer altid fra den del, du har mest brug for.
 
-Læs mere i vores detaljerede guide: Søvnfaser — hvad sker der i REM, let og dyb søvn.
+Læs mere i vores detaljerede guide: [Søvnfaser — hvad sker der i REM, let og dyb søvn](/da/sovn/soevnfaser/).
 
 ## Drømmene — søvnens dybeste lag
 
@@ -62,7 +62,7 @@ Drømmene er søvnens mest fascinerende dimension. De opstår primært under REM
 
 Carl Jung og Sigmund Freud mente begge, at drømmene kommunikerer noget væsentligt fra det ubevidste. Moderne søvnforskning bekræfter ikke al mytologien, men det, den bekræfter, er, at drømmene har en reel funktion: uden tilstrækkelig REM-søvn er den følelsesmæssige bearbejdning kraftigt nedsat, og risikoen for angst og depression stiger.
 
-Ønsker du at forstå drømmenes symbolsprog dybere? Læs vores guide til, hvad drømmene betyder, og hvordan du tolker dem.
+Ønsker du at forstå drømmenes symbolsprog dybere? Læs vores guide til, [hvad drømmene betyder](/da/guider/hvad-er-droemme/), og hvordan du tolker dem.
 
 ## Konsekvenserne af for lidt søvn
 
@@ -91,11 +91,11 @@ Søvn er ikke passivt — det er en af kroppens mest avancerede biologiske proce
 - Kronisk søvnmangel øger risikoen for alvorlige helbredstilstande
 - Drømmene er søvnens psykologiske kerne — og de har en dokumenteret funktion
 
-Videre læsning: Søvnfaser i detaljer — Hvorfor drømmer vi? — Søvnhygiejne: 12 vaner for bedre søvn
+Læs videre: [Søvnfaser i detaljer](/da/sovn/soevnfaser/) — [Hvorfor drømmer vi?](/da/sovn/hvorfor-droemmer-vi/) — [Søvnhygiejne: 12 vaner for bedre søvn](/da/sovn/soevnhygiejne/) — [Drømme om at falde](/da/dromme/falde/)
 
 ## Kilder
 
-- Norsk Helseinformatikk (NHI.no) — ["Hva er søvn?"](https://nhi.no/kroppen-var/funksjoner/hva-er-sovn)
-- Store medisinske leksikon (SNL) — ["søvn"](https://sml.snl.no/s%C3%B8vn)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)
+- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)
 - Tidsskrift for Norsk psykologforening (Bjorvatn, 2020) — ["Hva er søvn?"](https://www.psykologtidsskriftet.no/artikkel/2020as07ae-Hva-er-sovn-)
-- Helsedirektoratet — ["Søvn og søvnvansker"](https://www.helsedirektoratet.no/tema/sovn/sovn-og-sovnvansker)
+- Sundhedsstyrelsen — ["Anbefalinger for søvnlængde"](https://www.sst.dk/vidensbase/forebyggelse/anbefalinger-for-soevnlaengde)

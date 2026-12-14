@@ -35,7 +35,7 @@ Det er ikke magi. Det er akustik.
 
 **Hvid støj** er det traditionelle valg — alle frekvenser lige meget. Mange oplever den som skarp og anstrengende ved høj lydstyrke.
 
-**Lyserød støj** har mere energi i de lavere frekvenser end i de høje — den lyder blødere, som regn på et tag. Forskning fra 2017 (Northwestern University) viste, at lyserød støj synkroniseret med hjernebølger under dyb søvn øgede hukommelseskonsolideringen hos ældre. Det er forsigtige, lovende fund.
+**Lyserød støj** har mere energi i de lavere frekvenser end i de høje — den lyder blødere, som regn på et tag. Forskning fra 2017 (Northwestern University) viste, at lyserød støj synkroniseret med hjernebølger under dyb søvn øgede hukommelseskonsolideringen hos ældre (se [søvn efter 60](/da/sovn/soevn-aeldre/)). Det er forsigtige, lovende fund.
 
 **Brun støj** (også kaldet rød støj) har endnu mere energi i de lave frekvenser og lyder som kraftigt regn, torden i det fjerne eller en å. Mange oplever den som den mest behagelige af de tre.
 
@@ -82,7 +82,7 @@ Klassisk musik, ambient elektronika, akustisk guitar og klaver er blandt de beds
 
 Hvid støj og lydmaskering reducerer opvågninger om natten, hvilket betyder mere sammenhængende søvncyklusser. For erindring af drømme er det positivt: du afbrydes sjældnere fra REM-søvnen midt i en drøm og husker derfor mere sammenhængende drømmescenarier.
 
-Nogle rapporterer også, at bestemte naturlyde — hav, regn, skov — påvirker drømmenes setting. Det er ikke veldokumenteret videnskabeligt, men det er et spændende fænomen at eksperimentere med i drømmejournalen.
+Nogle rapporterer også, at bestemte naturlyde — hav, regn, skov — påvirker drømmenes setting. Det er ikke veldokumenteret videnskabeligt, men det er et spændende fænomen at eksperimentere med i [drømmejournalen](/da/guider/droemmejournalen/).
 
 ## Opsummering
 
@@ -95,7 +95,7 @@ Lydmaskering er et enkelt og effektivt søvntiltag — især i støjende miljøe
 - Hold lydstyrken lav (50–65 dB) og brug den konsekvent for betingningseffekt
 - Giver mere sammenhængende søvn og bedre erindring af drømme
 
-Læs videre: Soveværelset for bedre søvn — Søvnhygiejne: 12 vaner — Drømmejournalen
+Læs videre: [Soveværelset for bedre søvn](/da/sovn/sovevaerelse-soevn/) — [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om havet](/da/dromme/hav/)
 
 ## Kilder
 

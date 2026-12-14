@@ -53,7 +53,7 @@ Mange siger: "kaffe påvirker mig ikke". Forskning viser, at koffein forstyrrer 
 
 Alkohol gør mange søvnige og forkorter indsovningstiden. Men det ødelægger søvnkvaliteten. Alkohol undertrykker REM-søvn og dybsøvn, giver mere overfladisk og fragmenteret søvn i anden halvdel af natten og forstyrrer søvnarkitekturen markant — selv i moderate mængder.
 
-Resultatet er, at du sover længere, men vågner mere udmattet. Se artiklen om alkohol og søvn for detaljer.
+Resultatet er, at du sover længere, men vågner mere udmattet. Se artiklen om [alkohol og søvn](/da/sovn/alkohol-soevn/) for detaljer.
 
 ## 6. Køligt soveværelse
 
@@ -71,7 +71,7 @@ Hjernen er god til at skabe associationer. Hvis du bruger mange timer i sengen p
 
 En fast nedtrapningsrutine på 20–45 minutter før sengetid fungerer som et signal til nervesystemet om, at det er tid til at skifte gear. Det gør ikke nødvendigvis, at du falder hurtigere i søvn — men det sænker aktiveringsniveauet, hvilket gør det lettere at sove ind.
 
-Hvad rutinen indeholder, er mindre vigtigt end, at den er konsekvent. Nogle varianter, der virker for mange: dæmpet belysning, rolig musik, lette udstrækninger, læsning (papirbog), et par minutters mindfulness eller dagbogsskrivning. Se artiklen om sengetidsrutine for konkrete forslag.
+Hvad rutinen indeholder, er mindre vigtigt end, at den er konsekvent. Nogle varianter, der virker for mange: dæmpet belysning, rolig musik, lette udstrækninger, læsning (papirbog), et par minutters mindfulness eller dagbogsskrivning. Se artiklen om [sengetidsrutine](/da/sovn/sengetidsrutine/) for konkrete forslag.
 
 ## 9. Drømmejournalen som sengetidsritual
 
@@ -89,13 +89,13 @@ Træning om morgenen eller tidligt på eftermiddagen er optimalt. Let gang om af
 
 Ud over temperaturen: soveværelset bør ideelt set være mørkt og stille. Lys under søvn — selv svagt lys fra en ladeindikator — kan forstyrre søvndybden. Støj fra trafik, partner eller børn er en almindelig søvntyv.
 
-Løsninger: mørklægningsgardiner, ørepropper, hvidstøjsmaskine (som maskerer uregelmæssige lyde), sovemaske. Se artiklen om soveværelset for en fuldstændig gennemgang.
+Løsninger: mørklægningsgardiner, ørepropper, hvidstøjsmaskine (som maskerer uregelmæssige lyde), sovemaske. Se artiklen om [soveværelset](/da/sovn/sovevaerelse-soevn/) for en fuldstændig gennemgang.
 
 ## 12. Håndtér bekymringer i dagtimerne
 
 Af alle søvntyve er grublerierne om natten blandt de værste. Det hjælper ikke at prøve at stoppe tankerne i sengen — det forstærker dem. Det, der hjælper, er at tage hånd om bekymringerne i dagtimerne.
 
-Konkrete teknikker: afsæt 20 minutter om eftermiddagen til aktivt at bekymre dig (ja, med vilje) og skrive bekymringerne og mulige handlingsplaner ned. Når bekymringen dukker op om natten, kan hjernen "henvise" til, at den allerede er håndteret. Se guiden om stress og drømme for en dybere gennemgang af sammenhængen mellem stress, bekymring og søvnkvalitet.
+Konkrete teknikker: afsæt 20 minutter om eftermiddagen til aktivt at bekymre dig (ja, med vilje) og skrive bekymringerne og mulige handlingsplaner ned. Når bekymringen dukker op om natten, kan hjernen "henvise" til, at den allerede er håndteret. Se guiden om [stress og drømme](/da/guider/stress-og-droemme/) for en dybere gennemgang af sammenhængen mellem stress, bekymring og søvnkvalitet.
 
 ## Søvnhygiejne og drømmekvalitet
 
@@ -122,11 +122,11 @@ De 12 vigtigste søvnhygiejnetiltag, rangeret efter effekt:
 11. Mørkt og stille soveværelse
 12. Håndtér bekymringer aktivt i dagtimerne
 
-Videre læsning: Søvnproblemer og insomni — Angst og søvn — Drømmejournalen
+Læs videre: [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Angst og søvn](/da/sovn/angst-soevn/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om et mørkt rum](/da/dromme/moerkt-rum/)
 
 ## Kilder
 
-- Helsenorge — ["Gode råd for betre søvn"](https://www.helsenorge.no/sovnproblemer/rad-for-bedre-sovn/)
-- Norsk Helseinformatikk (NHI.no) — ["Gode råd for bedre søvn"](https://nhi.no/livsstil/egenomsorg/sovnhygieniske-rad/gode-rad-for-bedre-sovn)
-- Helsedirektoratet — ["Søvn og søvnvansker"](https://www.helsedirektoratet.no/tema/sovn/sovn-og-sovnvansker)
-- Helse Bergen / Nasjonalt kompetansesenter for søvnsykdommer (SOVno) — ["Søvnhygiene — gode råd ved søvnproblemer"](https://www.helse-bergen.no/nasjonal-kompetansetjeneste-for-sovnsykdommer-sovno/sovn-og-sovnsykdommer/sovnhygiene---gode-rad-ved-sovnproblemer/)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)
+- Den Store Danske (lex.dk) — ["døgnrytmer"](https://lex.dk/døgnrytmer)
+- Sundhed.dk (Patienthåndbogen) — ["Afslapningsteknik"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/afslapningsteknik/)

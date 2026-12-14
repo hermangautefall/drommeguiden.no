@@ -32,13 +32,13 @@ Posttraumatisk stresslidelse er en psykisk lidelse, der kan udvikles efter udsæ
 
 PTSD kendetegnes af fire typer symptomer: genoplevelse (flashbacks, mareridt), undgåelse (af triggersituationer og minder), negativ kognition og stemning samt hyperaktivering (forstærket forskrækkelsesreaktion, søvnproblemer, koncentrationsbesvær).
 
-Søvnproblemer er et af de to kernesymptomer ved PTSD — og traumatiske mareridt er den søvnmanifestation, flest forbinder med tilstanden.
+[Søvnproblemer](/da/sovn/soevnproblemer/) er et af de to kernesymptomer ved PTSD — og traumatiske mareridt er den søvnmanifestation, flest forbinder med tilstanden.
 
 ## PTSD-mareridtet — anderledes end almindelige mareridt
 
 Der er en vigtig skelnen mellem almindelige mareridt og PTSD-relaterede traumemareridt.
 
-Almindelige mareridt er symbolske, sammensatte og metaforiske — de bruger billeder og fortællinger, der ikke nødvendigvis er direkte kopier af virkelige hændelser. De er hjernens normale bearbejdning af angst og stress i et trygt følelsesmæssigt laboratorium.
+Almindelige [mareridt](/da/guider/mareridt/) er symbolske, sammensatte og metaforiske — de bruger billeder og fortællinger, der ikke nødvendigvis er direkte kopier af virkelige hændelser. De er hjernens normale bearbejdning af angst og stress i et trygt følelsesmæssigt laboratorium.
 
 PTSD-drømmene er anderledes. De er ofte direkte gengivelser af traumehændelsen — samme scene, samme sanseindtryk, samme rædsel. Eller de er variationer, hvor traumets elementer dukker op i andre scenarier, men med samme følelsesmæssige intensitet. De efterlader ikke bare ubehag — de gentraumatiserer.
 
@@ -70,7 +70,7 @@ Efter vellykket EMDR-behandling ændrer drømmenes karakter sig ofte: traumedrø
 
 ## Forskellen på mareridt og traumemareridt
 
-PTSD er en klinisk tilstand, der kræver professionel behandling — ikke kun justeringer af søvnhygiejnen. Denne artikel er informativ. Hvis du genkender dig selv i de symptomer, der beskrives — især tilbagevendende traumatiske mareridt, undgåelse og kronisk hyperaktivering — er det vigtigt at søge læge eller psykolog.
+PTSD er en klinisk tilstand, der kræver professionel behandling — ikke kun justeringer af søvnhygiejnen. Denne artikel er informativ. Hvis du genkender dig selv i de symptomer, der beskrives — især tilbagevendende traumatiske mareridt, undgåelse og kronisk hyperaktivering — er det vigtigt at søge læge eller psykolog. Har du det så svært, at du har tanker om at tage dit eget liv, kan du ringe til [Livslinien](https://www.livslinien.dk/) på 70 201 201 — de har åbent hver dag.
 
 ## Opsummering
 
@@ -84,11 +84,11 @@ PTSD og traumatiske drømme er blandt de bedst forståede — og mest belastende
 
 *PTSD kræver professionel behandling. Søg læge eller psykolog.*
 
-Læs videre: Mareridt — årsager og behandling — Gentagne drømme — Depression og søvn
+Læs videre: [Mareridt — årsager og behandling](/da/guider/mareridt/) — [Gentagne drømme](/da/guider/gentagne-droemme/) — [Depression og søvn](/da/sovn/depression-soevn/) — [Drømme om at blive skudt](/da/dromme/at-blive-skudt/)
 
 ## Kilder
 
-- Helsenorge — ["Posttraumatisk stresslidelse (PTSD)"](https://www.helsenorge.no/sykdom/psykiske-lidelser/angst/posttraumatisk-stresslidelse/)
-- Folkehelseinstituttet (FHI, 2025) — ["Ikke-medikamentelle behandlinger for voksne med posttraumatisk stresslidelse (PTSD) — hurtigoversikt"](https://www.fhi.no/contentassets/edf8a971059d44949ed0bade465b4298/ikke-medikamentelle-behandlinger-for-voksne-med-posttraumatisk-stresslidelse-ptsd-rapport-2025-.pdf) (PDF)
-- Norsk Legemiddelhåndbok — ["T5.1.1.5 Posttraumatisk stresslidelse (PTSD)"](https://www.legemiddelhandboka.no/T5.1.1.5/Posttraumatisk_stresslidelse_(PTSD_))
-- Nasjonalt kunnskapssenter om vold og traumatisk stress (NKVTS) — ["Behandlingsforløp for posttraumatisk stresslidelse (PTSD) for voksne"](https://www.nkvts.no/ressurser-og-verktoy/behandlingsforlop-for-posttraumatisk-stresslidelse-ptsd/)
+- Sundhed.dk (Patienthåndbogen) — ["Posttraumatisk stressforstyrrelse (PTSD)"](https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/oevrige-sygdomme/posttraumatisk-stressforstyrrelse/)
+- Den Store Danske (lex.dk) — ["mareridt"](https://lex.dk/mareridt)
+- Videnskab.dk — ["Hvad er mareridt, og hvorfor får vi dem?"](https://videnskab.dk/krop-sundhed/hvad-er-mareridt-og-hvorfor-faar-vi-dem/)
+- Psykiatrifonden — ["Psykiatrifonden"](https://www.psykiatrifonden.dk/)

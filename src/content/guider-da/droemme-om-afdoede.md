@@ -28,11 +28,11 @@ Den første type er de enkle fortsættelsesdrømme — hvor den afdøde er der, 
 
 Den anden type er besøgsdrømmene — hvor noget ved mødet føles anderledes og betydningsfuldt. Den afdøde siger noget, giver noget eller er bare til stede på en måde, der efterlader en følelse af ro og retning. Mange beskriver dem som de mest virkelige drømme, de nogensinde har haft. De kommer gerne, når sorgen er mere bearbejdet.
 
-Den tredje type er de angstfyldte drømme — hvor den afdøde er i fare, eller hvor du ved, at de er væk, men ikke kan finde dem, eller hvor mødet er forvirret og sønderrevet. De afspejler gerne en ubearbejdet sorg eller uafsluttede sider af relationen. Nogle oplever også en variant, hvor de tror, de er vågnet, og ser den afdøde i værelset — en oplevelse, der kan minde om en falsk opvågnen, hvor grænsen mellem drøm og virkelighed er uklar.
+Den tredje type er de angstfyldte drømme — hvor den afdøde er i fare, eller hvor du ved, at de er væk, men ikke kan finde dem, eller hvor mødet er forvirret og sønderrevet. De afspejler gerne en ubearbejdet sorg eller uafsluttede sider af relationen. Nogle oplever også en variant, hvor de tror, de er vågnet, og ser den afdøde i værelset — en oplevelse, der kan minde om en [falsk opvågnen](/da/guider/falsk-opvaagnen/), hvor grænsen mellem drøm og virkelighed er uklar.
 
 ## Hvad siger psykologien?
 
-Fra et psykologisk perspektiv er drømme om afdøde en naturlig og sund del af sorgprocessen. Hjernen bearbejder hele tiden relationer — og i drømmene fortsætter denne bearbejdning efter tabet. Den afdøde er ikke væk fra psyken, selv om vedkommende er væk fra livet.
+Fra et psykologisk perspektiv er drømme om afdøde en naturlig og sund del af [sorgprocessen](/da/sovn/sorg-soevn/). Hjernen bearbejder hele tiden relationer — og i drømmene fortsætter denne bearbejdning efter tabet. Den afdøde er ikke væk fra psyken, selv om vedkommende er væk fra livet.
 
 Nyere sorgforskning (især William Worden og Tonkin-modellen for sorg) har bevæget sig væk fra tanken om, at sorg er noget, der "afsluttes". I stedet beskrives sorg som noget, vi integrerer — hvor den afdøde fortsat har en plads i det indre liv, også efter at det akutte smertepunkt er passeret. Drømmene er et af de steder, hvor denne fortsættelse finder sted.
 
@@ -56,11 +56,11 @@ Traumatisk tab — hvor omstændighederne omkring dødsfaldet var voldsomme, plu
 
 I disse tilfælde kan drømmene ses som psykens forsøg på at bearbejde det, der er ufuldstændigt. Drømmemøderne med den afdøde giver en scene, hvor det uafsluttede kan udforskes — selv om det er smertefuldt.
 
-At føre en drømmejournal kan hjælpe med at få øje på mønstre over tid. Og for mange er det nyttigt at tale med en terapeut, der har erfaring med sorgarbejde.
+At føre en [drømmejournal](/da/guider/droemmejournalen/) kan hjælpe med at få øje på mønstre over tid. Og for mange er det nyttigt at tale med en terapeut, der har erfaring med sorgarbejde. Rammer sorgen så hårdt, at du har tanker om at tage dit eget liv, kan du ringe til [Livslinien](https://www.livslinien.dk/) på 70 201 201 — de har åbent hver dag.
 
 ## Om børns drømme om afdøde
 
-Børn drømmer ofte om afdøde bedsteforældre og slægtninge, og de drømme er som regel ikke uhyggelige — det er enkle besøgsdrømme, hvor den afdøde er der, som om intet var hændt. Børn har ofte en mere umiddelbar og ufiltreret adgang til drømmenes besøgsdimension.
+Børn drømmer ofte om [afdøde bedsteforældre og slægtninge](/da/dromme/afdoede-slaegtninge/), og de drømme er som regel ikke uhyggelige — det er enkle besøgsdrømme, hvor den afdøde er der, som om intet var hændt. Børn har ofte en mere umiddelbar og ufiltreret adgang til drømmenes besøgsdimension.
 
 Det er vigtigt at lade børn fortælle om disse drømme uden at affærdige dem som "bare drømme". De er en del af barnets sorgforløb og fortjener plads og nysgerrighed.
 
@@ -84,9 +84,9 @@ Drømme om afdøde er normale, almindelige og psykologisk værdifulde. De er teg
 
 Du savner dem. Det er naturligt, at de besøger dig i drømmene. Det er et af sjælens mest menneskelige svar på tab.
 
-Relateret: afdød person — drømmejournalen — profetiske drømme
+> 💡 **Læs også fra søvnsektionen:** [Sorg og søvn](/da/sovn/sorg-soevn/)
 
-> 💡 **Læs også fra søvnsektionen:** Sorg og søvn
+Læs videre: [Afdød person](/da/dromme/afdod-person/) — [At tale med en afdød](/da/dromme/at-tale-med-en-afdoed/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Profetiske drømme](/da/guider/profetiske-droemme/) — [Sorg og søvn](/da/sovn/sorg-soevn/)
 
 ## Kilder og videre læsning
 

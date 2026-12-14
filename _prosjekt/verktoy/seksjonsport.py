@@ -9,7 +9,7 @@ et faktisk soek ga 200. En agent som skriver 33 slike artikler paa rad vil
 gjette paa akkurat samme maate, og ingen vil oppdage det foer lenken er ute.
 
 Derfor er regelen: en URL er tillatt bare hvis den enten staar i
-_prosjekt/kilder-fransk.tsv (verifisert med curl) eller staar ordrett i den
+kildetabellen for spraaket (verifisert med curl) eller staar ordrett i den
 norske kildeartikkelen (de internasjonale fagartiklene, som beholdes paa
 tvers av spraak). Alt annet er HARD. Det gjoer det umulig aa konstruere en
 kildelenke, uten aa hindre at ekte kilder brukes.
@@ -17,9 +17,13 @@ kildelenke, uten aa hindre at ekte kilder brukes.
 Porten melder ogsaa fra om struktur: paakrevde felt, slug mot filnavn,
 nb_slug mot slugkartet, og at relaterte_* peker paa noe som finnes.
 
+For dansk gjelder i tillegg at de norske myndighetsdomenene er forbudt selv
+om de staar i den norske filen. Se NORSKE_MYNDIGHETER.
+
 Bruk:
     python3 _prosjekt/verktoy/seksjonsport.py fr
-    python3 _prosjekt/verktoy/seksjonsport.py fr src/content/sovn-fr/melatonine.md
+    python3 _prosjekt/verktoy/seksjonsport.py da
+    python3 _prosjekt/verktoy/seksjonsport.py da src/content/sovn-da/melatonin.md
 """
 
 import pathlib
@@ -36,7 +40,41 @@ PAAKREVD = ('tittel', 'slug', 'kortbeskrivelse')
 # lenke i broedteksten er det eneste som naar leseren her.
 SENSITIVE_NB = {'depresjon-sovn', 'ptsd-drommer', 'sorg-sovn', 'angst-sovn',
                 'drommer-om-avdode', 'mareritt'}
-KRISELENKE = 'https://3114.fr/'
+
+# Norske helsemyndigheter, allmennleksikon og laeringsressurser. Disse
+# skal ALDRI staa i en
+# oversatt utgave, selv om de staar ordrett i den norske kildeartikkelen —
+# og det gjoer de, for det er derfra de er kopiert. Uten denne lista ville
+# regelen «en URL fra den norske filen er tillatt» tillatt nettopp de 79
+# lenkene som sendte danske lesere til norsk helsevesen.
+#
+# Norske fagtidsskrifter staar bevisst IKKE her: psykologtidsskriftet.no og
+# filer.uib.no siteres som kildemateriale, slik tysk og engelsk utgave ogsaa
+# siterer norske kilder der innholdet faktisk er norsk.
+NORSKE_MYNDIGHETER = (
+    'nhi.no', 'helsenorge.no', 'fhi.no', 'helsedirektoratet.no',
+    'legemiddelhandboka.no', 'helsebiblioteket.no', 'helse-bergen.no',
+    'kognitiv.no', 'nkvts.no', 'bufdir.no', 'ndla.no', 'snl.no',
+)
+
+SPRAAK = {
+    'fr': {
+        'kilder': 'kilder-fransk.tsv',
+        'slugkart': 'slugkart-fransk-sovn.tsv',
+        'kolonner': ('sek', 'nb', 'maal'),
+        'kriselenke': 'https://3114.fr/',
+        'krisenavn': '3114',
+        'forbudte': (),
+    },
+    'da': {
+        'kilder': 'kilder-dansk.tsv',
+        'slugkart': 'slugkart-dansk-guider-sovn.tsv',
+        'kolonner': ('nb', 'maal', 'sek'),
+        'kriselenke': 'https://www.livslinien.dk/',
+        'krisenavn': 'Livslinien',
+        'forbudte': NORSKE_MYNDIGHETER,
+    },
+}
 
 URL = re.compile(r'https?://[^\s)\]<>"]+')
 
@@ -60,8 +98,8 @@ def frontmatter(tekst):
     return felt, tekst[slutt + 4:]
 
 
-def les_kilder():
-    sti = ROT / '_prosjekt' / 'kilder-fransk.tsv'
+def les_kilder(cfg):
+    sti = ROT / '_prosjekt' / cfg['kilder']
     ut = set()
     for linje in sti.read_text().split('\n'):
         if linje.strip() and not linje.startswith('#'):
@@ -69,17 +107,21 @@ def les_kilder():
     return ut
 
 
-def les_slugkart():
-    sti = ROT / '_prosjekt' / 'slugkart-fransk-sovn.tsv'
+def les_slugkart(cfg):
+    """Kolonnerekkefoelgen er ikke den samme i de to slugkartene — det franske
+    har (seksjon, nb, maal), det danske (nb, maal, seksjon). Det er ikke verdt
+    aa skrive om et kart som allerede virker, saa rekkefoelgen staar i SPRAAK."""
+    sti = ROT / '_prosjekt' / cfg['slugkart']
+    navn = cfg['kolonner']
     kart = {}
     for linje in sti.read_text().split('\n'):
         if linje.strip() and not linje.startswith('#'):
-            sek, nb, fr = linje.split('\t')
-            kart[(sek, fr.strip())] = nb.strip()
+            rad = dict(zip(navn, [d.strip() for d in linje.split('\t')]))
+            kart[(rad['sek'], rad['maal'])] = rad['nb']
     return kart
 
 
-def sjekk(sti, seksjon, kilder, slugkart):
+def sjekk(sti, seksjon, kilder, slugkart, cfg):
     hard, myk = [], []
     tekst = sti.read_text()
     felt, brod = frontmatter(tekst)
@@ -106,11 +148,14 @@ def sjekk(sti, seksjon, kilder, slugkart):
     tillatt = kilder | fra_norsk
     for u in sorted(set(URL.findall(brod))):
         ren = u.rstrip('.,;:')
-        if ren not in tillatt:
+        vert = re.sub(r'^https?://', '', ren).split('/')[0]
+        if any(vert == d or vert.endswith('.' + d) for d in cfg['forbudte']):
+            hard.append(f'norsk kilde skal lokaliseres: {ren}')
+        elif ren not in tillatt:
             hard.append(f'ukjent kilde-URL: {ren}')
 
-    if nb_slug in SENSITIVE_NB and KRISELENKE not in brod:
-        myk.append('sensitiv artikkel uten lenke til 3114')
+    if nb_slug in SENSITIVE_NB and cfg['kriselenke'] not in brod:
+        myk.append(f'sensitiv artikkel uten lenke til {cfg["krisenavn"]}')
 
     if felt.get('seksjon') and felt['seksjon'] != 'sovn' and seksjon == 'sovn':
         hard.append(f'seksjon skal vaere «sovn», ikke «{felt["seksjon"]}»')
@@ -131,7 +176,10 @@ if __name__ == '__main__':
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     LANG = sys.argv[1]
-    kilder, slugkart = les_kilder(), les_slugkart()
+    if LANG not in SPRAAK:
+        sys.exit(f'ukjent spraak «{LANG}». Kjent: {", ".join(sorted(SPRAAK))}')
+    cfg = SPRAAK[LANG]
+    kilder, slugkart = les_kilder(cfg), les_slugkart(cfg)
 
     if len(sys.argv) > 2:
         filer = [pathlib.Path(a) for a in sys.argv[2:]]
@@ -142,7 +190,7 @@ if __name__ == '__main__':
     n_hard = n_myk = 0
     for f in filer:
         seksjon = 'sovn' if f.parent.name.startswith('sovn') else 'guider'
-        hard, myk = sjekk(f, seksjon, kilder, slugkart)
+        hard, myk = sjekk(f, seksjon, kilder, slugkart, cfg)
         for m in hard:
             print(f'HARD  {f.name}: {m}')
         for m in myk:

@@ -25,7 +25,7 @@ Det er indsatsen værd. Lys under søvn er ikke en triviel sag.
 
 ## Hvorfor mørket er biologisk nødvendigt
 
-Melatoninproduktionen er direkte koblet til mørke. Koglekirtlen producerer melatonin, når det er mørkt, og stopper produktionen ved lys — selv svagt lys gennem lukkede øjenlåg. Blåt lys er den kraftigste undertrykker, men alle lysspektre kan forstyrre søvnen.
+[Melatoninproduktionen](/da/sovn/melatonin/) er direkte koblet til mørke. Koglekirtlen producerer melatonin, når det er mørkt, og stopper produktionen ved lys — selv svagt lys gennem lukkede øjenlåg. Blåt lys er den kraftigste undertrykker, men alle lysspektre kan forstyrre søvnen.
 
 Studier viser, at selv moderat belysning (60 lux — svarende til en lav bordlampe) under søvn reducerer melatoninniveauerne signifikant og forkorter andelen af dyb søvn. Hjernen registrerer lys, selvom du "sover", og justerer søvndybden derefter.
 
@@ -48,7 +48,7 @@ Vask regelmæssigt — masken samler hudceller og sved.
 
 **Begrænsninger:**
 
-Nogle oplever klaustrofobi eller ubehag. For dem med søvnapnø kan en maske, der trykker mod næsen, potentielt forværre vejrtrækningsproblemer.
+Nogle oplever klaustrofobi eller ubehag. For dem med [søvnapnø](/da/sovn/soevnapnoe/) kan en maske, der trykker mod næsen, potentielt forværre vejrtrækningsproblemer.
 
 ## Mørklægningsgardiner — den effektive løsning
 
@@ -89,11 +89,11 @@ Mørke er en af søvnens vigtigste forudsætninger:
 - Montering er afgørende — lys langs kanterne underminerer effekten
 - Bedre mørke giver bedre REM og mere levende drømme
 
-Læs videre: Soveværelset for bedre søvn — Søvnhygiejne: 12 vaner — Melatonin — dosis og brug
+Læs videre: [Soveværelset for bedre søvn](/da/sovn/sovevaerelse-soevn/) — [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Melatonin — dosis og brug](/da/sovn/melatonin/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om et mørkt rum](/da/dromme/moerkt-rum/)
 
 ## Kilder
 
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
+- Sundhed.dk (Patienthåndbogen) — ["Indeklima, oversigt"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/indeklima/indeklima-oversigt/)
 - Critical Care / PubMed Central (Hu et al., 2015) — ["Effects of earplugs and eye masks combined with relaxing music on sleep, melatonin and cortisol levels in ICU patients: a randomized controlled trial"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4391192/)
 - Australian Critical Care / PubMed Central — ["The Efficacy of Eye Masks and Earplugs Interventions for Sleep Promotion in Critically Ill Patients: A Systematic Review and Meta-Analysis"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8678458/)
-- Helsenorge — ["Gode råd for betre søvn"](https://www.helsenorge.no/sovnproblemer/rad-for-bedre-sovn/)
-- Folkehelseinstituttet (FHI, 2015) — ["Anbefalte faglige normer for inneklima"](https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2015/anbefalte-faglige-normer-for-inneklima-pdf.pdf) (PDF)

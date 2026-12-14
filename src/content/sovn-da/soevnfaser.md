@@ -72,7 +72,7 @@ Forskeren Rosalind Cartwright dokumenterede det helt konkret: sørgende patiente
 
 **Hukommelseskonsolidering af procedurehukommelse.** Hvor dybsøvn styrker faktahukommelsen, styrker REM-søvn primært procedurehukommelsen — motoriske færdigheder, mønstre og regler. Musikere, idrætsudøvere og skakspillere præsterer bedre efter god REM-søvn.
 
-Læs mere: Hvorfor drømmer vi — hvad siger forskningen?
+Læs mere: [Hvorfor drømmer vi — hvad siger forskningen?](/da/sovn/hvorfor-droemmer-vi/)
 
 ## Søvncyklussen gennem natten
 
@@ -108,7 +108,7 @@ De drømme, du husker — levende, fortællende, følelsesmæssigt intense — s
 
 Grunden til, at du husker drømmene bedst om morgenen, er ikke, at det er dér, flest drømme foregår — det er, at du typisk vågner fra eller lige efter en lang REM-periode, hvor erindringerne stadig er tilgængelige.
 
-Vores drømmejournal kan hjælpe dig med at fange og forstå dine drømme bedre: læs om drømmejournalen. Og hvis du er nysgerrig efter, hvad de enkelte billeder i dine drømme betyder, har vi over 170 sider med drømmesymboler og tolkninger.
+Vores drømmejournal kan hjælpe dig med at fange og forstå dine drømme bedre: læs om [drømmejournalen](/da/guider/droemmejournalen/). Og hvis du er nysgerrig efter, hvad de enkelte billeder i dine drømme betyder, har vi over 170 sider med [drømmesymboler](/da/dromme/) og tolkninger.
 
 ## Opsummering
 
@@ -120,11 +120,11 @@ Søvnfaserne er ikke tilfældige. De er en nøje orkestreret proces, hvor krop o
 - Dybsøvn dominerer tidligt på natten; REM dominerer sent
 - Alkohol undertrykker REM; sen sengetid skærer dybsøvn væk; tidlig opvågning skærer REM væk
 
-Læs videre: Hvad er søvn? — Hvorfor drømmer vi? — Søvnhygiejne
+Læs videre: [Hvad er søvn?](/da/sovn/hvad-er-soevn/) — [Hvorfor drømmer vi?](/da/sovn/hvorfor-droemmer-vi/) — [Søvnhygiejne](/da/sovn/soevnhygiejne/)
 
 ## Kilder
 
-- Store medisinske leksikon (SNL) — ["søvn"](https://sml.snl.no/s%C3%B8vn)
-- Store medisinske leksikon (SNL) — ["REM-søvn"](https://sml.snl.no/REM-s%C3%B8vn)
-- Norsk Helseinformatikk (NHI.no) — ["Hva er søvn?"](https://nhi.no/kroppen-var/funksjoner/hva-er-sovn)
+- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)
+- Den Store Danske (lex.dk) — ["REM-søvn"](https://lex.dk/REM-søvn)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)
 - Tidsskrift for Norsk psykologforening (Bjorvatn, 2020) — ["Hva er søvn?"](https://www.psykologtidsskriftet.no/artikkel/2020as07ae-Hva-er-sovn-)

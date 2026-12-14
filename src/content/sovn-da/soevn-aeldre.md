@@ -24,11 +24,11 @@ Men det er vigtigt at skelne mellem det, der er normal aldersbetinget søvnændr
 
 ## Hvad der faktisk ændrer sig biologisk
 
-**Dybsøvnen reduceres.** Den mest dramatiske aldersbetingede søvnændring er reduktionen i slow-wave-søvn (NREM 3). I tyverne udgør dybsøvn gerne 20–25 procent af søvntiden. I halvfjerdserne kan den hos nogle være reduceret til under 5 procent. Det er biologisk programmeret — det er ikke en følge af livsstil.
+**Dybsøvnen reduceres.** Den mest dramatiske aldersbetingede søvnændring er reduktionen i [slow-wave-søvn](/da/sovn/soevnfaser/) (NREM 3). I tyverne udgør dybsøvn gerne 20–25 procent af søvntiden. I halvfjerdserne kan den hos nogle være reduceret til under 5 procent. Det er biologisk programmeret — det er ikke en følge af livsstil.
 
 **Søvnen fragmenteres.** Hyppigere natlige opvågninger er et konsistent fund ved aldring. Hjernen overvåger omgivelserne mere aktivt og er lettere at vække. Det gælder især mænd fra 40-årsalderen og kvinder efter overgangsalderen.
 
-**Søvnfasen forskydes fremad.** Ældre oplever gerne, at de bliver søvnige tidligere om aftenen og vågner tidligere om morgenen — det er "fremskudt søvnfasesyndrom". Det er det modsatte af teenagernes forsinkede fase og lige så biologisk.
+**Søvnfasen forskydes fremad.** Ældre oplever gerne, at de bliver søvnige tidligere om aftenen og vågner tidligere om morgenen — det er "fremskudt søvnfasesyndrom". Det er det modsatte af [teenagernes forsinkede fase](/da/sovn/teenager-soevn/) og lige så biologisk.
 
 **Melatoninproduktionen aftager.** Koglekirtlen producerer gradvis mindre melatonin med alderen. Det bidrager til den forsinkede og reducerede søvnighed om aftenen.
 
@@ -38,7 +38,7 @@ Men det er vigtigt at skelne mellem det, der er normal aldersbetinget søvnændr
 
 Det er afgørende ikke at acceptere dårlig søvn som "bare noget, der sker, når man bliver gammel". Disse tilstande er behandlelige:
 
-**Søvnapnø** forekommer langt hyppigere efter de 60. Mange ældre er underdiagnosticerede, fordi træthed tilskrives alderen.
+**[Søvnapnø](/da/sovn/soevnapnoe/)** forekommer langt hyppigere efter de 60. Mange ældre er underdiagnosticerede, fordi træthed tilskrives alderen.
 
 **Rastløse ben (RLS)** forekommer hyppigere og er en af de almindeligste årsager til søvnfragmentering hos ældre.
 
@@ -64,7 +64,7 @@ CBT-I (kognitiv adfærdsterapi for insomni) er dokumenteret effektiv også hos �
 
 Drømmenes indhold ændrer sig med alderen på interessante måder. Ældre beretter generelt om mere positive drømme end yngre voksne — mindre angstfyldte, mere rolige og nostalgiske. Det er i overensstemmelse med den følelsesmæssige "modning", der er dokumenteret i alderspsykologien: ældre prioriterer positive oplevelser og er generelt bedre til at regulere negative følelser.
 
-Drømme om afdøde nære og kære er hyppigere i høj alder — af naturlige grunde — og opleves af mange som trøstende besøg. Se guiden om drømme om afdøde for mere.
+[Drømme om afdøde nære og kære](/da/dromme/afdoede-slaegtninge/) er hyppigere i høj alder — af naturlige grunde — og opleves af mange som trøstende besøg. Se [guiden om drømme om afdøde](/da/guider/droemme-om-afdoede/) for mere.
 
 ## Opsummering
 
@@ -76,11 +76,11 @@ Søvnen ændrer sig biologisk med alderen — men meget kan behandles:
 - Sovemedicin er særlig risikabel for ældre — CBT-I er et sikrere alternativ
 - Ældre drømmer mere positivt og roligt — men drømme om afdøde er hyppigere og ofte trøstende
 
-Videre læsning: Melatonin — dosis og brug — Søvnproblemer og insomni — Drømme om afdøde
+Læs videre: [Melatonin — dosis og brug](/da/sovn/melatonin/) — [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Drømme om afdøde](/da/guider/droemme-om-afdoede/)
 
 ## Kilder
 
-- Helsedirektoratet — ["Søvnplager hos eldre bør kartlegges, vurderes og følges opp"](https://www.helsedirektoratet.no/faglige-rad/psykiske-lidelser-hos-eldre/sovn-og-sovnvansker/sovnplager-hos-eldre-bor-kartlegges-vurderes-og-folges-opp-og-ikke-bare-oppfattes-som-en-naturlig-del-av-aldring)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnløshet blant eldre"](https://nhi.no/livsstil/egenomsorg/sovnloshet-blant-eldre)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnløshet blant eldre — Behandling"](https://nhi.no/livsstil/egenomsorg/sovnloshet-blant-eldre/behandling)
-- Norsk Helseinformatikk (NHI.no) — ["Aldring og alderdom, alderdomssvekkelse"](https://nhi.no/kroppen-var/kropp/geriatri)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed blandt ældre"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed-blandt-aeldre/)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)
+- Sundhed.dk (Patienthåndbogen) — ["Melatonin"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/melatonin/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)

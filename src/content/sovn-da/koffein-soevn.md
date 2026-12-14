@@ -45,9 +45,9 @@ Halveringstiden varierer mellem individer — genetiske faktorer (CYP1A2-genet) 
 
 ## Koffein og søvnarkitekturen
 
-Koffein påvirker søvnfaserne forskelligt:
+Koffein påvirker [søvnfaserne](/da/sovn/soevnfaser/) forskelligt:
 
-**Dybsøvn** er den mest følsomme — selv moderate koffeinniveauer nedsætter andelen af dybsøvn (NREM 3) markant. Dybsøvn er afgørende for fysisk genopbygning, immunforsvar og hjernens selvrensning.
+**Dybsøvn** er den mest følsomme — selv moderate koffeinniveauer nedsætter andelen af dybsøvn (NREM 3) markant. Dybsøvn er afgørende for fysisk genopbygning, [immunforsvar](/da/sovn/soevn-immunforsvar/) og hjernens selvrensning.
 
 **REM-søvn** er noget mere robust, men forstyrres ved høje koffeinniveauer.
 
@@ -88,11 +88,11 @@ Koffein er en effektiv søvntyv, fordi halveringstiden er meget længere, end de
 - Cutoff kl. 14:00 er et godt udgangspunkt for de fleste
 - Uden koffein giver søvnen mere sammenhængende REM og bedre drømmeerindring
 
-Videre læsning: Søvnhygiejne: 12 vaner — Alkohol og søvn — Søvnfaser forklaret
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om at komme for sent](/da/dromme/at-komme-for-sent/)
 
 ## Kilder
 
-- Folkehelseinstituttet (FHI) — ["Koffein og koffeinholdige drikker"](https://www.fhi.no/le/kosthold/koffein-koffeinholdige-drikker/)
-- Norsk Helseinformatikk (NHI.no) — ["Hvor lenge varer effekten av en kopp kaffe?"](https://nhi.no/kosthold/forebyggende-kost-og-sykdom/hvor-lenge-varer-effekten-av-en-kopp-kaffe)
-- Norsk Helseinformatikk (NHI.no) — ["Kaffe, koffein og helse — koffeinets effekter"](https://nhi.no/for-helsepersonell/fra-vitenskapen/kaffe-kaffein-og-helse/koffeinets-effekter)
+- Sundhed.dk (Patienthåndbogen) — ["Koffein"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/kost/koffein/)
+- Fødevarestyrelsen — ["Energidrikke"](https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/om-de-officielle-kostraad/sluk-toersten-i-vand/energidrikke)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
 - Sleep Medicine Reviews (Gardiner et al., 2023) — ["The effect of caffeine on subsequent sleep: A systematic review and meta-analysis"](https://www.sciencedirect.com/science/article/pii/S1087079223000205)

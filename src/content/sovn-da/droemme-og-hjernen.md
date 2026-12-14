@@ -48,7 +48,7 @@ Under REM-søvn sender hjernestammen aktive signaler, som lammer de fleste frivi
 
 Uden REM-atoni ville du fysisk slås, løbe og tale i søvne på en måde, der ville være farlig. Der findes en søvnlidelse kaldet REM-søvnadfærdsforstyrrelse (RBD), hvor denne lammelse svigter — og de berørte agerer faktisk drømmene ud, med potentielt skadelige konsekvenser.
 
-Paradokset er, at REM-atonien til tider varer ved nogle sekunder ind i opvågningstilstanden — det er mekanismen bag søvnparalyse.
+Paradokset er, at REM-atonien til tider varer ved nogle sekunder ind i opvågningstilstanden — det er mekanismen bag [søvnparalyse](/da/guider/soevnparalyse/).
 
 ## Neurokemien under drøm
 
@@ -84,7 +84,7 @@ Den højaktiverede amygdala forklarer drømmenes følelsesmæssige kraft — og 
 
 Hippocampus-aktiviteten under REM understreger, at drømme er tæt koblet til hukommelsesarbejde — og at de symboler, der dukker op, ofte er knyttet til aktuelle livserfaringer.
 
-Læs mere om, hvad forskning og psykologi siger om drømmes betydning, i guiden Hvad er drømme?
+Læs mere om, hvad forskning og psykologi siger om drømmes betydning, i guiden [Hvad er drømme?](/da/guider/hvad-er-droemme/)
 
 ## Opsummering
 
@@ -96,11 +96,11 @@ Drømmenes neurologiske grundlag er godt kortlagt og dybt fascinerende:
 - Noradrenalin er nær nul under REM — et trygt kemisk miljø for følelsesmæssig bearbejdning
 - Lucide drømmere aktiverer præfrontal cortex under REM — et neurologisk enestående fænomen
 
-Læs videre: Søvnfaser forklaret — Lucid drømning — Søvnparalyse
+Læs videre: [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Lucid drømning](/da/guider/lucid-droemning/) — [Søvnparalyse](/da/guider/soevnparalyse/) — [Drømme om at flyve](/da/dromme/at-flyve/)
 
 ## Kilder
 
-- Store medisinske leksikon (SNL) — ["REM-søvn"](https://sml.snl.no/REM-s%C3%B8vn)
+- Den Store Danske (lex.dk) — ["REM-søvn"](https://lex.dk/REM-søvn)
 - Tidsskrift for Norsk psykologforening — ["Nye funn om drøm som fenomen"](https://www.psykologtidsskriftet.no/artikkel/2007as04ae-Nye-funn-om-drom-som-fenomen)
 - Tidsskrift for Norsk psykologforening (Bjorvatn, 2020) — ["Hva er søvn?"](https://www.psykologtidsskriftet.no/artikkel/2020as07ae-Hva-er-sovn-)
 - American Journal of Psychiatry (Hobson & McCarley, 1977) — ["The brain as a dream state generator: an activation-synthesis hypothesis of the dream process"](https://www.semanticscholar.org/paper/The-brain-as-a-dream-state-generator:-an-hypothesis-Hobson-McCarley/f1af886bfac2ee058ddaf1a6fb61dabe08e19b08) (Semantic Scholar — primærsitering)

@@ -18,7 +18,7 @@ Søvnforskningen har dokumenteret en række mønstre, der er karakteristiske for
 
 Flere angstdrømme og mareridt. At blive forfulgt, falde, miste noget, komme for sent, dumpe — alle disse klassiske angstdrømme bliver hyppigere under stress. Hjernen bearbejder det følelsesmæssige pres, og det tager form i drømmenes billedsprog.
 
-Mere levende og intense drømme. Paradoksalt nok husker mange stressede drømmere mere — drømmene er kraftigere, mere følelsesmæssigt intense og sætter sig bedre fast i erindringen. Det skyldes, at stresshormoner som kortisol påvirker REM-søvnen og gør den mere intens.
+Mere levende og intense drømme. Paradoksalt nok husker mange stressede drømmere mere — drømmene er kraftigere, mere følelsesmæssigt intense og sætter sig bedre fast i erindringen. Det skyldes, at stresshormoner som kortisol påvirker [REM-søvnen](/da/sovn/soevnfaser/) og gør den mere intens.
 
 Fragmenteret og forstyrret søvn. Stress forstyrrer søvnarkitekturen — det bliver sværere at nå dyb søvn, og man vågner oftere i løbet af natten. Det betyder, at du husker flere drømmefragmenter, men at de samlet set giver en mere urolig nat.
 
@@ -28,15 +28,15 @@ Tematisk overlap med stresskilden. Drømmene er sjældent bogstavelige — din c
 
 Nogle drømme er så konsekvent knyttet til stress, at de nærmest er universelle:
 
-Eksamen, du ikke er forberedt til. En af de mest almindelige stressdrømme på tværs af kulturer og aldersgrupper. Du er tilbage i skolen, eksamen begynder om fem minutter, og du har ikke læst. Det drømmer folk om længe efter, at de er færdige med deres uddannelse — fordi drømmens eksamen ikke handler om skole, men om følelsen af at blive vurderet og fundet mangelfuld. Se symbolsiden for eksamen.
+Eksamen, du ikke er forberedt til. En af de mest almindelige stressdrømme på tværs af kulturer og aldersgrupper. Du er tilbage i skolen, eksamen begynder om fem minutter, og du har ikke læst. Det drømmer folk om længe efter, at de er færdige med deres uddannelse — fordi drømmens eksamen ikke handler om skole, men om følelsen af at blive vurderet og fundet mangelfuld. Se symbolsiden for [eksamen](/da/dromme/eksamen/).
 
 At miste tænder. En af de mest almindelige stressdrømme — tænderne løsner sig, smuldrer eller falder ud. Drømmen kobles ofte til selvbillede, kontrol og frygt for tab og er særligt hyppig i perioder med højt pres.
 
-At komme for sent. Bussen kører, toget kører, flyet letter — uden dig. En af de tydeligste drømme om, at du oplever livet som for travlt, at du ikke når det hele, at noget vigtigt glipper. Se symbolsiden for at komme for sent.
+At komme for sent. Bussen kører, toget kører, flyet letter — uden dig. En af de tydeligste drømme om, at du oplever livet som for travlt, at du ikke når det hele, at noget vigtigt glipper. Se symbolsiden for [at komme for sent](/da/dromme/at-komme-for-sent/).
 
-At blive forfulgt. Klassisk angstdrøm, hvor noget truer, og du ikke kan slippe væk. Under stress er den især almindelig — det, der forfølger dig, er gerne en personificering af det pres, du bærer på. Se symbolsiden for at blive forfulgt.
+At blive forfulgt. Klassisk angstdrøm, hvor noget truer, og du ikke kan slippe væk. Under stress er den især almindelig — det, der forfølger dig, er gerne en personificering af det pres, du bærer på. Se symbolsiden for [at blive forfulgt](/da/dromme/at-blive-forfulgt/).
 
-At falde. Pludseligt frit fald, kontrol, der forsvinder. Under stress er faldedrømmene hyppigere og mere intense — de afspejler en følelse af at miste grebet, af at underlaget ikke er trygt. Se symbolsiden for at falde.
+At falde. Pludseligt frit fald, kontrol, der forsvinder. Under stress er faldedrømmene hyppigere og mere intense — de afspejler en følelse af at miste grebet, af at underlaget ikke er trygt. Se symbolsiden for [at falde](/da/dromme/falde/).
 
 Ikke at kunne tale. Munden vil ikke forme ord, stemmen er væk, ingen hører efter. En drøm om ikke at nå ud, om ikke at blive hørt — meget almindelig i perioder med stor arbejdsbyrde og for meget støj omkring dig.
 
@@ -62,13 +62,13 @@ Stressdrømmene er med andre ord et tegn på, at hjernen gør sit arbejde. De er
 
 Selv om stressdrømmene har en funktion, er der meget, du kan gøre for at forbedre søvnkvaliteten og mindske de mest plagsomme virkninger:
 
-**Søvnhygiejne er fundamentet.** Regelmæssig sengetid og opvågningstid, mørkt værelse, kølig temperatur, ingen skærm de sidste 60 minutter. Det er kedeligt at læse — men det er det, der faktisk virker.
+**[Søvnhygiejne](/da/sovn/soevnhygiejne/) er fundamentet.** Regelmæssig sengetid og opvågningstid, mørkt værelse, kølig temperatur, ingen skærm de sidste 60 minutter. Det er kedeligt at læse — men det er det, der faktisk virker.
 
 **Sænk kortisolniveauet om aftenen.** Intens træning lige før sengetid, aftennyheder og arbejdsmails holder kortisolen oppe. Erstat dem med noget roligt: en gåtur, en bog, musik, et bad.
 
 **Skriv bekymringerne ned.** Forskning i "worry journaling" viser, at det at skrive bekymringer ned — ikke løse dem, bare skrive dem ned — mindsker den kognitive belastning under søvn. Hjernen slipper for at "holde" på det, fordi det står på papir.
 
-**Brug drømmejournalen aktivt.** At skrive stressdrømmene ned efter opvågnen hjælper med at bearbejde dem bevidst og få øje på mønstre. Hvad dukker op igen og igen? Hvad er stresskilden, drømmene peger mod?
+**Brug [drømmejournalen](/da/guider/droemmejournalen/) aktivt.** At skrive stressdrømmene ned efter opvågnen hjælper med at bearbejde dem bevidst og få øje på mønstre. Hvad dukker op igen og igen? Hvad er stresskilden, drømmene peger mod?
 
 **Overvej, hvad stresset egentlig handler om.** Drømmene er ofte mere præcise, end vi giver dem kredit for. Hvis du drømmer om at komme for sent, handler det sjældent om deadlines — det handler om noget i livet, der føles for meget. Hvad er det?
 
@@ -89,13 +89,13 @@ Stress og drømme hænger nøje sammen — og sammenhængen er veldokumenteret:
 - God søvnhygiejne, worry journaling og drømmejournalen hjælper
 - Vedvarende stressdrømme over lang tid kan pege mod udbrændthed eller angst
 
-Relateret: mareridt — drømmejournalen — gentagne drømme
+> 💡 **Læs også fra søvnsektionen:** [Angst og søvn](/da/sovn/angst-soevn/) · [Søvnhygiejne](/da/sovn/soevnhygiejne/)
 
-> 💡 **Læs også fra søvnsektionen:** Angst og søvn · Søvnhygiejne
+Læs videre: [Mareridt](/da/guider/mareridt/) — [Gentagne drømme](/da/guider/gentagne-droemme/) — [PTSD og drømme](/da/sovn/ptsd-droemme/) — [Drømme om arbejde](/da/dromme/arbejde/)
 
 ## Kilder og videre læsning
 
 - G. William Domhoff, *The Scientific Study of Dreams* (2003) — kontinuitetshypotesen: at det, der tynger dig om dagen, følger med ind i drømmene.
 - Ernest Hartmann, *The Nature and Functions of Dreaming* (2011) — hvordan psyken giver de stærkeste følelser de stærkeste billeder.
 - Matthew Walker, *Why We Sleep* (2017) — REM-søvn, følelsesregulering og hvad stress gør ved søvnkvaliteten.
-- Sundhed.dk — stress (den offentlige sundhedsportal)
+- Sundhed.dk (Lægehåndbogen) — ["Stress"](https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/sundhedsoplysning/sundhedsoplysning/diverse/stress/)

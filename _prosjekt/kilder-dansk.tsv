@@ -1,0 +1,79 @@
+# Verifiserte danske kilder for soevnartikler og guider.
+#
+# Hver URL her er sjekket med curl og svarte 200 den 14. desember 2026, med
+# ett unntak som er merket nederst: sst.dk ligger bak Vercels botsperre og
+# svarer 429 paa curl uansett hvor lenge man venter. Den ene sst-adressen er
+# derfor aapnet i en ekte nettleser i stedet, og sida kom opp med riktig
+# tittel og innhold. Forskjellen er verdt aa vite om: 429 betyr «for mange
+# foresporsler», ikke «finnes ikke», og sier i seg selv ingenting om at sida
+# er der. En annen sst-adresse fra samme soek saa like riktig ut, men ga ekte
+# 404 i nettleseren («Ikke fundet»). En soeketreffs tittel er ikke bevis.
+#
+# Bakgrunnen for at denne fila finnes: under det franske arbeidet gjettet jeg
+# meg til aatte adresser hos franske helsemyndigheter. Alle aatte ga 404. Alle
+# adressene som kom fra et faktisk soek ga 200. En oppdiktet kildelenke paa en
+# helseartikkel er verre enn ingen lenke, saa agenter skal velge fra denne
+# tabellen og aldri konstruere en URL selv.
+#
+# Hvorfor dansk trengte den: 27 av 33 danske soevnartikler, og 2 av 14 guider,
+# sendte danske lesere til nhi.no, helsenorge.no og fhi.no — norske
+# helsemyndigheter, med norske henvisningsregler og norske telefonnumre.
+# 79 lenker i alt. Bare melatonin.md var lokalisert fra foer. Tysk og engelsk
+# utgave lokaliserer kildene; dansk var unntaket, ikke moensteret.
+#
+# Merk at seksjonsport.py for dansk ogsaa FORBYR de norske myndighetsdomenene,
+# selv om de staar i den norske kildeartikkelen. Uten det ville regelen om at
+# «en URL som staar ordrett i den norske filen er tillatt» tillate nettopp de
+# lenkene som skal bort. Norske fagtidsskrifter (psykologtidsskriftet.no) og
+# universitetskilder er ikke forbudt — de siteres som kildemateriale, slik
+# tysk og engelsk utgave ogsaa gjoer.
+#
+# emne-feltet er stikkord for hvilke artikler kilden passer til.
+# Format: URL<TAB>emner<TAB>etikett
+
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/	soevnproblemer insomni soevnhygiejne soevnapps alkohol	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/	soevnhygiejne sovevaerelse sengetidsrutine traening soevnmaske	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/	hvad-er-soevn soevnfaser soevnbehov immunforsvar droemme-og-hjernen	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/melatonin/	melatonin soevntilskud doegnrytme	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/obstruktiv-soevnapnoe-syndrom/	soevnapnoe snorken	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/cpap/	soevnapnoe cpap	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed-blandt-aeldre/	soevn-aeldre aeldre	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/afslapningsteknik/	sengetidsrutine afslapning angst soevnproblemer	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/psyke/symptomer/angst/	angst	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/angsttilstande/angsttilstande/	angst	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/angsttilstande/generaliseret-angst-behandling/	angst behandling	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/oevrige-sygdomme/posttraumatisk-stressforstyrrelse/	ptsd traume mareridt	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/psyke/symptomer/depressionsfoelelse/	depression	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/foerstehjaelpsprincipper/krisehjaelp/	sorg krise droemme-om-afdoede	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/kvindesygdomme/sygdomme/hormonbehandling/overgangsalderen/	overgangsalder hedeture	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/graviditet/graviditet-foedsel-barsel/levevis-i-graviditeten/gravid-diverse-raad/	graviditet	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/graviditet/graviditet-foedsel-barsel/levevis-i-graviditeten/fysisk-traening-under-graviditeten/	graviditet traening	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/kost/koffein/	koffein kaffe	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/alkohol/om-alkohol/	alkohol	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/alkohol/gode-raad/	alkohol	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/indeklima/indeklima-oversigt/	sovevaerelse indeklima soevnmaske	Sundhed.dk (Patienthåndbogen)
+https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/sundhedsoplysning/sundhedsoplysning/diverse/stress/	stress stress-og-droemme	Sundhed.dk (Lægehåndbogen)
+https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/om-de-officielle-kostraad/sluk-toersten-i-vand/energidrikke	koffein energidrik teenager	Fødevarestyrelsen
+https://lex.dk/søvn	hvad-er-soevn soevnfaser	Den Store Danske (lex.dk)
+https://lex.dk/REM-søvn	soevnfaser droemme-og-hjernen hvorfor-droemmer-vi	Den Store Danske (lex.dk)
+https://lex.dk/drøm	droemme hvorfor-droemmer-vi	Den Store Danske (lex.dk)
+https://lex.dk/døgnrytmer	doegnrytme	Den Store Danske (lex.dk)
+https://lex.dk/søvnforstyrrelser	soevnproblemer parasomni soevnparalyse	Den Store Danske (lex.dk)
+https://lex.dk/mareridt	mareridt	Den Store Danske (lex.dk)
+https://lex.dk/hamskifte	nordiske-droemmesagaer mytologi	Den Store Danske (lex.dk)
+https://lex.dk/islændingesagaer	nordiske-droemmesagaer saga	Den Store Danske (lex.dk)
+https://lex.dk/Ældre_Edda	nordiske-droemmesagaer edda	Den Store Danske (lex.dk)
+https://lex.dk/sagalitteratur	nordiske-droemmesagaer saga	Den Store Danske (lex.dk)
+https://lex.dk/depersonalisation	astralprojektion ud-af-kroppen	Den Store Danske (lex.dk)
+https://symbolleksikon.lex.dk/drøm	droemme symbol	Symbolleksikon (lex.dk)
+https://symbolleksikon.lex.dk/søvn	soevn symbol	Symbolleksikon (lex.dk)
+https://videnskab.dk/krop-sundhed/hvad-er-mareridt-og-hvorfor-faar-vi-dem/	mareridt	Videnskab.dk
+https://videnskab.dk/sporg-videnskaben/hvorfor-kan-jeg-vaere-vagen-og-sove-pa-samme-tid	soevnparalyse	Videnskab.dk
+https://www.livslinien.dk/	krise sensitiv selvmordstanker	Livslinien
+https://www.psykiatrifonden.dk/	angst depression psykisk-helbred	Psykiatrifonden
+https://laegemiddelstyrelsen.dk/da/godkendelse/laegemidler-eller-ej/liste-over-laegemidler,-som-er-ulovlige-at-saelge-i-danmark/	melatonin soevntilskud	Lægemiddelstyrelsen
+https://laegemiddelstyrelsen.dk/da/apoteker/medicin-indfoert-fra-udlandet/	melatonin soevntilskud	Lægemiddelstyrelsen
+https://pro.medicin.dk/Specielleemner/Emner/318103	melatonin udlevering	Medicin.dk
+https://pro.medicin.dk/Medicin/Praeparater/4241	melatonin circadin	Medicin.dk
+# Sjekket i nettleser, ikke med curl (Vercel-botsperre gir 429 paa curl):
+https://www.sst.dk/vidensbase/forebyggelse/anbefalinger-for-soevnlaengde	soevnbehov teenager boern soevnlaengde	Sundhedsstyrelsen

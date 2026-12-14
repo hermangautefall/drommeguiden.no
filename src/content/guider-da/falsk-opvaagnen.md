@@ -18,13 +18,13 @@ Falsk opvågnen er et af de mest desorienterende fænomener i drømmeverdenen �
 
 En falsk opvågnen er en drøm, hvor du oplever, at du vågner — og hvor den nye "vågne" tilstand er lige så overbevisende og detaljeret som det faktiske liv. Du kan stå op, gå ud på badeværelset, lave kaffe og begynde morgenen — alt sammen mens du stadig sover. Nogle oplever det i flere lag: du "vågner" igen og igen, tror, at du endelig er vågen, og opdager, at du stadig drømmer.
 
-Fænomenet blev formelt beskrevet af den britiske forfatter og drømmeforsker Oliver Fox i begyndelsen af 1900-tallet og er siden blevet grundigt dokumenteret i søvnforskningen. Det sker primært under REM-søvn — den søvnfase, hvor de mest livagtige og fortællende drømme opstår.
+Fænomenet blev formelt beskrevet af den britiske forfatter og drømmeforsker Oliver Fox i begyndelsen af 1900-tallet og er siden blevet grundigt dokumenteret i søvnforskningen. Det sker primært under [REM-søvn](/da/sovn/soevnfaser/) — den søvnfase, hvor de mest livagtige og fortællende drømme opstår.
 
 ## Hvorfor sker det?
 
 Svaret ligger i overgangen mellem søvn og vågenhed. Hjernen er ikke en kontakt, der tændes og slukkes — den er en gradvis dæmper. Når vi nærmer os at vågne, begynder dele af hjernen at blive aktive, mens andre stadig er i drømmetilstand. Resultatet er, at bevidstheden "tror", at den er vågen, fordi den behandler stimuli, der ligner den virkelige verden, men scenariet er stadig skabt af drømmens logik.
 
-Moderne søvnforskning peger på, at falsk opvågnen er særlig almindelig hos mennesker, der er gode til at huske deres drømme og har en stærk visuel fantasi — og hos dem, der er bevidste om drømmeprocessen, for eksempel dem, der dyrker lucid drømning. Det er med andre ord ikke tegn på dårlig søvn eller psykisk uro — det er tegn på et aktivt og engageret sind.
+Moderne søvnforskning peger på, at falsk opvågnen er særlig almindelig hos mennesker, der er gode til at huske deres drømme og har en stærk visuel fantasi — og hos dem, der er bevidste om drømmeprocessen, for eksempel dem, der dyrker [lucid drømning](/da/guider/lucid-droemning/). Det er med andre ord ikke tegn på dårlig søvn eller psykisk uro — det er tegn på et aktivt og engageret sind.
 
 ## To typer falsk opvågnen
 
@@ -32,7 +32,7 @@ Søvnforskere har traditionelt beskrevet to varianter:
 
 Den første er den trivielle variant — hvor alt ser normalt ud, og du bare tror, at du er vågnet. Du gennemlever en helt almindelig morgen, indtil noget afslører, at du stadig sover: en detalje, der ikke stemmer, en person, der pludselig er der uden grund, et rum, der er forkert. Disse drømme er som regel ubevidst korrekte — de spejler dit liv så nøjagtigt, at hjernen ikke finder anledning til at stille spørgsmål.
 
-Den anden variant er mere intens — hvor der er noget mærkbart galt med omgivelserne. Rummet er mørkt og trykkende, noget er i ubalance, en uhyggelig stemning hænger i luften. Disse drømme grænser til tider til det mareridtsagtige og er mere ubehagelige at opleve. De kan hænge sammen med søvnparalyse og hypnagoge hallucinationer — fænomener, hvor kroppen er lammet, mens bevidstheden er aktiv.
+Den anden variant er mere intens — hvor der er noget mærkbart galt med omgivelserne. Rummet er [mørkt](/da/dromme/moerkt-rum/) og trykkende, noget er i ubalance, en uhyggelig stemning hænger i luften. Disse drømme grænser til tider til det [mareridtsagtige](/da/guider/mareridt/) og er mere ubehagelige at opleve. De kan hænge sammen med [søvnparalyse](/da/guider/soevnparalyse/) og hypnagoge hallucinationer — fænomener, hvor kroppen er lammet, mens bevidstheden er aktiv.
 
 ## Forbindelsen til lucid drømning
 
@@ -52,11 +52,11 @@ Moderne forskning er mere pragmatisk: falsk opvågnen er et naturligt biprodukt 
 
 Nogle oplever falsk opvågnen som noget, der gentager sig — igen og igen i samme nat eller som et mønster over tid. Det kan føles meget frustrerende og endda skræmmende. Den gode nyhed er, at det næsten aldrig er tegn på noget alvorligt.
 
-Gentagne falske opvågninger er mest almindelige i perioder med meget stress, forstyrret søvnrytme eller hos dem, der er særligt bevidste om deres drømmeproces. Praktiske tiltag, der hjælper:
+Gentagne falske opvågninger er mest almindelige i perioder med meget [stress](/da/guider/stress-og-droemme/), forstyrret søvnrytme eller hos dem, der er særligt bevidste om deres drømmeproces. Praktiske tiltag, der hjælper:
 
-**Bedre søvnhygiejne.** Regelmæssig sengetid, et mørkt rum og at undgå skærm de sidste timer før søvn mindsker hyppigheden for mange.
+**Bedre søvnhygiejne.** Regelmæssig [sengetid](/da/sovn/sengetidsrutine/), et mørkt rum og at undgå skærm de sidste timer før søvn mindsker hyppigheden for mange.
 
-**Drømmejournalen.** At skrive sine drømme ned — herunder falske opvågninger — giver psyken en arena, hvor disse oplevelser kan bearbejdes bevidst. Se guiden om drømmejournalen for praktiske tips.
+**Drømmejournalen.** At skrive sine drømme ned — herunder falske opvågninger — giver psyken en arena, hvor disse oplevelser kan bearbejdes bevidst. Se guiden om [drømmejournalen](/da/guider/droemmejournalen/) for praktiske tips.
 
 **Realitetstjek i hverdagen.** Paradoksalt nok hjælper det at gøre realitetstjek til en daglig vane: se på dine hænder, læs en tekst, tjek uret to gange. Det gør hjernen mere opmærksom på overgange mellem tilstande — og kan gøre de falske opvågninger kortere og mindre forvirrende.
 
@@ -83,7 +83,9 @@ Falsk opvågnen er et normalt og fascinerende fænomen, som fortæller dig, at d
 
 De fleste, der jævnligt oplever falsk opvågnen, begynder efterhånden at se på det med en slags humor og fascination. Det er et af drømmenes mere excentriske fænomener — og en af de mest levende demonstrationer af, at det, vi kalder "virkelighed", er mere konstrueret, end vi normalt tillader os at tænke.
 
-> 💡 **Læs også fra søvnsektionen:** Søvnfaser
+> 💡 **Læs også fra søvnsektionen:** [Søvnfaser](/da/sovn/soevnfaser/)
+
+Læs videre: [Søvnparalyse](/da/guider/soevnparalyse/) — [Lucid drømning](/da/guider/lucid-droemning/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Søvnhygiejne](/da/sovn/soevnhygiejne/)
 
 ## Kilder og videre læsning
 

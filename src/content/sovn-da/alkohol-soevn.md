@@ -43,11 +43,11 @@ Det mest konsistente fund i forskningen i alkohol og søvn er, at alkohol undert
 
 Selv moderate mængder — et til to glas vin — reducerer REM-søvnen målbart den første nat efter indtagelsen. Kronisk alkoholforbrug giver vedvarende REM-deprivation og alvorlig forstyrret søvnarkitektur.
 
-REM-søvn er dit følelsesmæssige immunforsvar. Uden tilstrækkelig REM er du mere følelsesmæssigt reaktiv, mere stresset og dårligere rustet til at håndtere udfordringer næste dag. Det er blandt grundene til, at alkohol og depression hænger så tæt sammen — alkohol underminerer den søvnproces, der regulerer humøret.
+REM-søvn er dit følelsesmæssige immunforsvar. Uden tilstrækkelig REM er du mere følelsesmæssigt reaktiv, mere stresset og dårligere rustet til at håndtere udfordringer næste dag. Det er blandt grundene til, at alkohol og [depression](/da/sovn/depression-soevn/) hænger så tæt sammen — alkohol underminerer den søvnproces, der regulerer humøret.
 
 ## Snorken og søvnapnø forværres
 
-Alkohol afslapper musklerne i luftvejene. For dem, der allerede snorker eller har mild søvnapnø, kan alkohol gøre det dramatisk værre — og øge antallet af apnøepisoder pr. nat.
+Alkohol afslapper musklerne i luftvejene. For dem, der allerede snorker eller har mild [søvnapnø](/da/sovn/soevnapnoe/), kan alkohol gøre det dramatisk værre — og øge antallet af apnøepisoder pr. nat.
 
 Hvis din partner siger, at du snorker særligt meget efter drikkeweekender, er det denne mekanisme.
 
@@ -83,11 +83,11 @@ Alkohol er ikke et sovemiddel — det er en søvntyv:
 - Alkohol som fast sovemiddel kan hurtigt udvikle sig til et afhængighedsmønster
 - At droppe alkohol de sidste 3–6 timer før søvn giver mærkbar forbedring
 
-Videre læsning: Søvnhygiejne: 12 vaner — Søvnfaser forklaret — Søvnproblemer og insomni
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Mareridt](/da/guider/mareridt/) — [Drømme om alkohol](/da/dromme/alkohol/)
 
 ## Kilder
 
-- Norsk Helseinformatikk (NHI.no) — ["Et glass alkohol før sengetid forstyrrer søvnen"](https://nhi.no/livsstil/egenomsorg/et-glass-alkohol-for-sengetid-forstyrrer-sovnen)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnforstyrrelser hos voksne, veiviser"](https://nhi.no/symptomer/psyke-og-sinn/sovnforstyrrelser-hos-voksne-veiviser)
+- Sundhed.dk (Patienthåndbogen) — ["Om alkohol"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/alkohol/om-alkohol/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)
 - Sleep Medicine Reviews (2024) — ["The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis"](https://www.sciencedirect.com/science/article/pii/S1087079224001345)
 - European Respiratory Review / PubMed Central — ["Alcohol and the risk of sleep apnoea: a systematic review and meta-analysis"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5840512/)

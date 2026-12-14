@@ -28,7 +28,7 @@ Teenageårene er et af de mest dramatiske søvnfysiologiske skift, vi gennemgår
 
 ## Den forsinkede søvnfase — biologisk, ikke adfærdsmæssig
 
-I puberteten sker der en veldokumenteret forskydning af den cirkadiske rytme — det biologiske ur stilles gradvis senere. Melatoninproduktionen starter senere om aftenen hos teenagere end hos voksne og børn. Søvntrykket (ophobningen af adenosin) bygger sig langsommere op.
+I puberteten sker der en veldokumenteret forskydning af den [cirkadiske rytme](/da/sovn/doegnrytme/) — det biologiske ur stilles gradvis senere. [Melatoninproduktionen](/da/sovn/melatonin/) starter senere om aftenen hos teenagere end hos voksne og børn. Søvntrykket (ophobningen af adenosin) bygger sig langsommere op.
 
 Resultatet: det er biologisk umuligt for de fleste teenagere at falde i søvn tidligt, selv om de prøver. Og om morgenen er melatoninniveauerne stadig høje længe efter, at de er nødt til at stå op.
 
@@ -49,7 +49,7 @@ Konsekvenserne er veldokumenterede:
 
 ## Skærmtid er en forstærkende faktor
 
-Den biologisk forsinkede søvnfase forstærkes af skærmbrug. Teenagere er de tungeste brugere af sociale medier og skærmindhold om aftenen — og blåt lys om aftenen undertrykker melatoninproduktionen yderligere.
+Den biologisk forsinkede søvnfase forstærkes af skærmbrug. Teenagere er de tungeste brugere af [sociale medier](/da/dromme/sociale-medier/) og skærmindhold om aftenen — og blåt lys om aftenen undertrykker melatoninproduktionen yderligere.
 
 Det skaber en dobbelt effekt: biologi og adfærd trækker i samme retning, og sengetiden forskydes stadig senere.
 
@@ -79,7 +79,7 @@ Søvnmangel og forsinket søvnfase hos teenagere har konsekvenser for drømmene.
 
 Teenageres drømmescenarier er typisk mere socialt og følelsesmæssigt ladede end børns og voksnes drømme — identitet, tilhørsforhold, kærlighed, skyld og præstationsangst er gennemgående temaer. Det er i overensstemmelse med den følelsesmæssige udviklingsproces, som teenageårene udgør.
 
-Se guiden om børn og drømme for mere om drømmenes rolle i forskellige livsfaser.
+Se [guiden om børn og drømme](/da/guider/boern-og-droemme/) for mere om drømmenes rolle i forskellige livsfaser.
 
 ## Opsummering
 
@@ -91,11 +91,11 @@ Teenageres søvnproblemer er biologisk forankrede — ikke adfærdsmæssig doven
 - Konsekvent opvågningstid — uden for stor weekendforskel — hjælper
 - Sen skolestart er det bedst dokumenterede strukturelle tiltag
 
-Videre læsning: Dit søvnbehov — Søvnhygiejne: 12 vaner — Børn og drømme
+Læs videre: [Dit søvnbehov](/da/sovn/soevnbehov/) — [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Børn og drømme](/da/guider/boern-og-droemme/) — [Drømme om skole](/da/dromme/skole/)
 
 ## Kilder
 
-- Folkehelseinstituttet (FHI) — ["Søvnvansker i Norge"](https://www.fhi.no/he/fr/folkehelserapporten/psykisk-helse/sovnvansker-folkehelserapporten/)
-- Bufdir (Barne-, ungdoms- og familiedirektoratet) — ["Søvn og tenåringer"](https://www.bufdir.no/foreldrehverdag/ungdom/utvikling-selvfolelse-og-kommunikasjon/sovn-og-tenaringer/)
-- Norsk Helseinformatikk (NHI.no) — ["Ungdom og søvn — 8 tips til god søvn"](https://nhi.no/familie/barn/ungdom-og-sovn-8-tips-til-god-sovn)
+- Sundhedsstyrelsen — ["Anbefalinger for søvnlængde"](https://www.sst.dk/vidensbase/forebyggelse/anbefalinger-for-soevnlaengde)
+- Fødevarestyrelsen — ["Energidrikke: Det skal du vide"](https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/om-de-officielle-kostraad/sluk-toersten-i-vand/energidrikke)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
 - Universitetet i Bergen / WALOSS (2022) — ["Søvn og skolestart — en undersøkelse blant elever i videregående skole"](https://filer.uib.no/psyfa/ISP/W4/WALOSS_rapport_skolestart_og_sovn_2022.pdf) (PDF)

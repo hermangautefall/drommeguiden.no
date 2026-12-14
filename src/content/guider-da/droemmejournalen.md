@@ -18,7 +18,7 @@ De fleste af os drømmer flere gange hver nat, men inden vi når at drikke morge
 
 ## Hvorfor glemmer vi drømmene?
 
-For at forstå, hvordan du kan huske drømmene bedre, er det nyttigt at vide, hvorfor vi overhovedet glemmer dem. Under REM-søvn, hvor de mest levende drømme opstår, er hjernen i en særlig tilstand. Prefrontal cortex, som er med til at danne bevidste minder, er mindre aktiv end normalt. Samtidig er niveauet af signalstoffet noradrenalin lavt, og det gør det sværere at gemme nye minder.
+For at forstå, hvordan du kan huske drømmene bedre, er det nyttigt at vide, hvorfor vi overhovedet glemmer dem. Under [REM-søvn](/da/sovn/soevnfaser/), hvor de mest levende drømme opstår, er hjernen i en særlig tilstand. Prefrontal cortex, som er med til at danne bevidste minder, er mindre aktiv end normalt. Samtidig er niveauet af signalstoffet noradrenalin lavt, og det gør det sværere at gemme nye minder.
 
 Når du vågner, begynder hjernen hurtigt at orientere sig mod den virkelige verden. Tanker om dagens gøremål, lyden af et vækkeur eller bare det at rejse sig fra sengen kan overskrive de skrøbelige drømmeminder. Forskning tyder på, at vi kun har et vindue på nogle få minutter efter opvågningen til at fange drømmene, før de forsvinder.
 
@@ -46,7 +46,7 @@ Det er let at tænke, at kun den ydre handling i drømmen er vigtig — hvad der
 
 **Sanseindtryk.** Hvad så du? Var det mørkt eller lyst? Var det varmt eller koldt? Kunne du lugte eller smage noget? Sanselige detaljer gør drømmeminderne rigere og lettere at arbejde med senere.
 
-**Symboler og genstande.** Visse ting i drømmen kan have en symbolsk betydning. Drømte du om en slange? En hund? Et spejl? Disse elementer er værd at notere, fordi de ofte dukker op igen i andre drømme og kan danne et mønster over tid.
+**Symboler og genstande.** Visse ting i drømmen kan have en symbolsk betydning. Drømte du om en [slange](/da/dromme/slange/)? En hund? Et [spejl](/da/dromme/spejl/)? Disse elementer er værd at notere, fordi de ofte dukker op igen i andre drømme og kan danne et mønster over tid.
 
 **Mennesker.** Hvem var med i drømmen? Var det nogen, du kender, eller fremmede? Forholdet til menneskene i drømmen kan sige noget om dine relationer i vågen tilstand. Drømme om din ekskæreste kan for eksempel handle om ubearbejdede følelser, men også om andre ting end selve personen.
 
@@ -56,11 +56,11 @@ Det er let at tænke, at kun den ydre handling i drømmen er vigtig — hvad der
 
 ## Sådan opdager du mønstre over tid
 
-Den virkelige værdi af en drømmejournal viser sig først efter nogle uger eller måneder. Når du har samlet en vis mængde drømme, kan du begynde at lede efter gentagne temaer.
+Den virkelige værdi af en drømmejournal viser sig først efter nogle uger eller måneder. Når du har samlet en vis mængde drømme, kan du begynde at lede efter [gentagne temaer](/da/guider/gentagne-droemme/).
 
 Læs journalen igennem med jævne mellemrum — måske en gang om måneden. Stil dig selv nogle enkle spørgsmål: Dukker bestemte steder op igen og igen? Drømmer du ofte om vand eller om at være i et hus? Er der en bestemt følelse, der går igen?
 
-Mange opdager, at deres drømme afspejler ting, de er optaget af eller bekymrede for i vågen tilstand, men på en indirekte og symbolsk måde. En stresset periode på arbejdet kan give sig udslag i drømme om at komme for sent i skole eller om at køre en bil, der er ude af kontrol. Når du ser disse mønstre, får du mulighed for at tage fat på det, der ligger bag.
+Mange opdager, at deres drømme afspejler ting, de er optaget af eller bekymrede for i vågen tilstand, men på en indirekte og symbolsk måde. En [stresset periode](/da/guider/stress-og-droemme/) på arbejdet kan give sig udslag i drømme om at [komme for sent](/da/dromme/at-komme-for-sent/) i skole eller om at køre en bil, der er ude af kontrol. Når du ser disse mønstre, får du mulighed for at tage fat på det, der ligger bag.
 
 Du kan også mærke drømmene med nøgleord, så det bliver lettere at søge efter temaer: «vand», «jagt», «flyvning», «konflikt» og lignende. Nogle bruger farvekoder eller symboler i margenen til at markere følelsestoner.
 
@@ -70,9 +70,9 @@ Du kan også mærke drømmene med nøgleord, så det bliver lettere at søge eft
 
 Ud over selve skrivningen er der flere ting, du kan gøre for at styrke drømmehukommelsen.
 
-**Sov nok.** De længste og mest levende drømme kommer i nattens sidste REM-perioder, som du kun når, hvis du sover længe nok. Hvis du sigter efter syv til otte timer, øges chancen for rige drømme betydeligt.
+**Sov nok.** De længste og mest levende drømme kommer i nattens sidste REM-perioder, som du kun når, hvis du sover længe nok. Hvis du sigter efter [syv til otte timer](/da/sovn/soevnbehov/), øges chancen for rige drømme betydeligt.
 
-**Undgå alkohol og skærmbrug sent.** Alkohol undertrykker REM-søvn, hvilket betyder færre og mindre levende drømme. Kraftigt skærmlys sent om aftenen kan forstyrre søvnkvaliteten generelt.
+**Undgå alkohol og skærmbrug sent.** [Alkohol](/da/sovn/alkohol-soevn/) undertrykker REM-søvn, hvilket betyder færre og mindre levende drømme. Kraftigt skærmlys sent om aftenen kan forstyrre søvnkvaliteten generelt.
 
 **Vågn naturligt.** Hvis du har mulighed for det, så prøv at vågne uden vækkeur nogle gange. Et vækkeur river dig brat ud af søvnen, og det kan ødelægge drømmeminderne. Når du vågner naturligt, glider du blødere over i vågen tilstand og har bedre adgang til det, du lige har drømt.
 
@@ -102,6 +102,8 @@ Dine drømme er en ressource, der allerede findes i dig. Alt, du behøver, er en
 - Gentagne drømme — hvad forsøger hjernen at sige?
 - Hvad er drømme? Det videnskaben faktisk siger
 - Lucid drømning — sådan tager du kontrol
+
+Læs videre: [Drømmene og hjernen](/da/sovn/droemme-og-hjernen/) — [Søvnhygiejne](/da/sovn/soevnhygiejne/) — [Hvad er drømme?](/da/guider/hvad-er-droemme/) — [Gentagne drømme](/da/guider/gentagne-droemme/) — [Lucid drømning](/da/guider/lucid-droemning/)
 
 ## Kilder og videre læsning
 

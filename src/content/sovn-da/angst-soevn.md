@@ -44,9 +44,9 @@ Søvnforskere kalder det "betinget hyperarousal" — og det er den primære meka
 
 Angst forstyrrer ikke kun indsovningen og søvnkvaliteten — den ændrer drømmenes indhold direkte.
 
-Under angst er amygdala mere aktiv, også i søvne. REM-søvnen — hvor følelsesmæssige minder bearbejdes — bearbejder angstens materiale. Resultatet er hyppigere mareridt, mere angstfyldte drømmescenarier og drømme, hvor man bliver forfulgt, ikke når frem, mister kontrollen eller fejler.
+Under angst er amygdala mere aktiv, også i søvne. REM-søvnen — hvor følelsesmæssige minder bearbejdes — bearbejder angstens materiale. Resultatet er hyppigere [mareridt](/da/guider/mareridt/), mere angstfyldte drømmescenarier og drømme, hvor man bliver forfulgt, ikke når frem, mister kontrollen eller fejler.
 
-Disse drømme er ikke tilfældige — de er direkte spejlinger af det aktive angststof, som hjernen arbejder med. Se guiden om stress og drømme for den fulde mekanisme.
+Disse drømme er ikke tilfældige — de er direkte spejlinger af det aktive angststof, som hjernen arbejder med. Se [guiden om stress og drømme](/da/guider/stress-og-droemme/) for den fulde mekanisme.
 
 Paradoksalt nok er disse drømme — ubehagelige, som de er — en del af hjernens forsøg på at bearbejde angsten. At forstå dem i stedet for at frygte dem er et skridt mod helbredelse.
 
@@ -84,9 +84,9 @@ At acceptere, at du er vågen — frem for at kæmpe imod det — er paradoksalt
 
 ## Når angsten er for stor
 
-Nogle gange er angsten for stærk til, at søvntiltag alene er tilstrækkelige. Generaliseret angstlidelse, panikanfald og PTSD kræver behandling i sig selv — søvnen følger med, når angsten bliver behandlet.
+Nogle gange er angsten for stærk til, at søvntiltag alene er tilstrækkelige. Generaliseret angstlidelse, panikanfald og [PTSD](/da/sovn/ptsd-droemme/) kræver behandling i sig selv — søvnen følger med, når angsten bliver behandlet.
 
-Søg hjælp hos din egen læge, hvis angsten er gennemgående, påvirker dagligdagen og ikke bliver bedre med de tiltag, der er beskrevet her.
+Søg hjælp hos din egen læge, hvis angsten er gennemgående, påvirker dagligdagen og ikke bliver bedre med de tiltag, der er beskrevet her. Har du det så svært, at du har tanker om at tage dit eget liv, kan du ringe til [Livslinien](https://www.livslinien.dk/) på 70 201 201 — de har åbent hver dag.
 
 ## Opsummering
 
@@ -98,11 +98,11 @@ Angst og søvn er låst i en selvforstærkende spiral — men cirklen kan brydes
 - CBT-I er den mest effektive behandling, mere varig end sovemedicin
 - Vejrtrækningsøvelser, progressiv muskelafspænding og planlagt bekymringstid er enkle tiltag med god dokumentation
 
-Læs videre: Søvnproblemer og insomni — Søvnhygiejne: 12 vaner — Mareridt — årsager og behandling
+Læs videre: [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Mareridt — årsager og behandling](/da/guider/mareridt/) — [Drømme om at blive forfulgt](/da/dromme/at-blive-forfulgt/)
 
 ## Kilder
 
-- Helsedirektoratet — ["Søvn og søvnvansker"](https://www.helsedirektoratet.no/tema/sovn/sovn-og-sovnvansker)
-- Helse Bergen / Nasjonalt kompetansesenter for søvnsykdommer (SOVno) — ["Nasjonal anbefaling for utredning og behandling av insomni"](https://www.helse-bergen.no/49cddc/siteassets/seksjon/sovno/documents/nasjonal-anbefaling-for-utredning-og-behandling-av-insomni.pdf) (PDF)
-- Norsk forening for kognitiv atferdsterapi — ["Ferdige behandlingsopplegg — fritt tilgjengelig"](https://kognitiv.no/ferdige-behandlingsopplegg-fritt-tilgjengelig/)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnforstyrrelser hos voksne, veiviser"](https://nhi.no/symptomer/psyke-og-sinn/sovnforstyrrelser-hos-voksne-veiviser)
+- Sundhed.dk (Patienthåndbogen) — ["Angsttilstande"](https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/angsttilstande/angsttilstande/)
+- Sundhed.dk (Patienthåndbogen) — ["Generaliseret angst, behandling"](https://www.sundhed.dk/borger/patienthaandbogen/psyke/sygdomme/angsttilstande/generaliseret-angst-behandling/)
+- Sundhed.dk (Patienthåndbogen) — ["Afslapningsteknik"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/afslapningsteknik/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)

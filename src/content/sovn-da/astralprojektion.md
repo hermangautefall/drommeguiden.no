@@ -42,9 +42,9 @@ Den videnskabelige forklaring på OBE er ikke "det sker ikke" — det er "det er
 
 **Den temporo-parietale overgang (TPJ).** Forskeren Olaf Blanke ved EPFL har vist, at elektrisk stimulation af et bestemt område i hjernen — temporoparietal junction — fremkalder OBE-lignende oplevelser hos patienter. TPJ er det hjerneområde, der integrerer sensorisk information om kroppen i rummet (proprioception, vestibulære signaler, syn) til en sammenhængende kropsoplevelse. Forstyrrelse af denne integration kan give oplevelsen af at være "uden for" kroppen.
 
-**Søvnparalyse og hypnagog tilstand.** De allerfleste spontane OBE'er opstår i grænsezonen mellem søvn og vågenhed — typisk under søvnparalyse eller i hypnagog/hypnopomp tilstand. Det er det samme neurologiske terræn, som søvnparalyse og falsk opvågning opererer i.
+**Søvnparalyse og hypnagog tilstand.** De allerfleste spontane OBE'er opstår i grænsezonen mellem søvn og vågenhed — typisk under søvnparalyse eller i hypnagog/hypnopomp tilstand. Det er det samme neurologiske terræn, som [søvnparalyse](/da/guider/soevnparalyse/) og [falsk opvågning](/da/guider/falsk-opvaagnen/) opererer i.
 
-**REM-søvnens aktiverede hjerne.** Nogle OBE'er opstår under REM-søvn, hvor hjernen er højaktiv, men kroppen er lammet. Det projicerede "astrallegeme" kan være hjernens måde at danne en motorisk repræsentation af en bevægelse, som kroppen ikke udfører — en form for "motorisk hallucination".
+**REM-søvnens aktiverede hjerne.** Nogle OBE'er opstår under [REM-søvn](/da/sovn/soevnfaser/), hvor hjernen er højaktiv, men kroppen er lammet. Det projicerede "astrallegeme" kan være hjernens måde at danne en motorisk repræsentation af en bevægelse, som kroppen ikke udfører — en form for "motorisk hallucination".
 
 ## Bevidst fremkaldt OBE — Wake-Induced Lucid Dream (WILD)
 
@@ -52,7 +52,7 @@ I den lucide drømmetradition er bevidst fremkaldt OBE en kendt teknik, der kald
 
 Teknisk set er WILD og OBE neurologisk meget ens: begge sker i grænselandet mellem REM-søvn og vågenhed, begge indebærer aktiv bevidsthed i en normalt lammet krop, og begge opleves som mere virkelige end almindelige drømme.
 
-Se guiden om lucid dreaming for mere om teknikker.
+Se guiden om [lucid dreaming](/da/guider/lucid-droemning/) for mere om teknikker.
 
 ## Nærdødsoplevelser og OBE
 
@@ -66,7 +66,7 @@ Hvad det betyder — om det er et bevis på bevidsthed uden for hjernen, eller e
 
 For dem, der arbejder med drømmene, er det nyttigt at vide, at OBE-territoriet og drømmeterritoriet overlapper kraftigt. Mange af teknikkerne til at fremkalde OBE er de samme som dem, der bruges til at fremkalde lucide drømme — og grænsen mellem en "ægte" OBE og en meget levende lucid drøm er subjektivt næsten umulig at trække.
 
-Det er en praktisk indsigt: hvis du er interesseret i at udforske disse tilstande, er arbejde med drømmedagbog og lucid dreaming-praksis det bedste udgangspunkt. Hjernen er i stand til at skabe oplevelser af ekstraordinær intensitet og overbevisende virkelighed — og søvnens grænseland er der, hvor de er lettest tilgængelige.
+Det er en praktisk indsigt: hvis du er interesseret i at udforske disse tilstande, er arbejde med [drømmedagbog](/da/guider/droemmejournalen/) og lucid dreaming-praksis det bedste udgangspunkt. Hjernen er i stand til at skabe oplevelser af ekstraordinær intensitet og overbevisende virkelighed — og søvnens grænseland er der, hvor de er lettest tilgængelige.
 
 ## Opsummering
 
@@ -78,11 +78,11 @@ OBE og astralprojektion er reelle oplevelser med en neurologisk forklaring:
 - OBE og meget levende lucide drømme er neurologisk og subjektivt meget ens
 - Nærdødsoplevelsers status er videnskabeligt kontroversiel, men faktisk dokumenteret
 
-Læs videre: Lucid dreaming — Søvnparalyse — Falsk opvågning
+Læs videre: [Lucid drømning](/da/guider/lucid-droemning/) — [Søvnparalyse](/da/guider/soevnparalyse/) — [Falsk opvågning](/da/guider/falsk-opvaagnen/) — [Drømmene og hjernen](/da/sovn/droemme-og-hjernen/) — [Drømme om at flyve](/da/dromme/at-flyve/)
 
 ## Kilder
 
 - Brain: A Journal of Neurology (Blanke et al., 2004) — ["Out-of-body experience and autoscopy of neurological origin"](https://academic.oup.com/brain/article-abstract/127/2/243/347826)
 - New England Journal of Medicine (Blanke, 2007) — ["Visualizing Out-of-Body Experience in the Brain"](https://www.nejm.org/doi/full/10.1056/NEJMoa070010)
 - Cureus / PubMed Central — ["Astral Projection: A Strange Out-of-Body Experience in Dissociative Disorder"](https://pmc.ncbi.nlm.nih.gov/articles/PMC8425774/)
-- Store medisinske leksikon (SNL) — ["depersonalisasjonsfenomen"](https://sml.snl.no/depersonalisasjonsfenomen)
+- Den Store Danske (lex.dk) — ["depersonalisation"](https://lex.dk/depersonalisation)

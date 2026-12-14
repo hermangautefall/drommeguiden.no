@@ -24,7 +24,7 @@ Søvn og immunforsvar er så tæt koblet, at det næsten ikke er muligt at forst
 
 ## Hvad immunforsvaret gør under søvn
 
-Under søvn — især under dybsøvn — foregår der en række immunologiske processer, som ikke kan gennemføres effektivt i vågen tilstand:
+Under søvn — især under [dybsøvn](/da/sovn/soevnfaser/) — foregår der en række immunologiske processer, som ikke kan gennemføres effektivt i vågen tilstand:
 
 **Produktion af cytokiner.** Cytokiner er signalmolekyler, der koordinerer immunresponsen — de kommunikerer mellem immunforsvarets celler og dirigerer angreb på patogener. Mange cytokiner produceres primært under søvn. Interleukin-1 og TNF-alfa, der begge er søvnfremmende og immunstimulerende, er blandt dem.
 
@@ -58,9 +58,9 @@ Det er en af mekanismerne bag de epidemiologiske fund om, at kronisk søvnmangel
 
 ## Søvn og drømmene under sygdom
 
-Mange lægger mærke til, at drømmene er særligt intense og bizarre under sygdom — især ved feber. Det er ikke tilfældigt. Feber forhøjer hjernens aktivitet og kan give mere livagtige, hyperrealistiske og til tider hallucinatoriske drømmescenarier. Nogle kulturelle forestillinger om visionære drømme under sygdom har sandsynligvis rod i dette fænomen.
+Mange lægger mærke til, at drømmene er særligt intense og bizarre under sygdom — især ved feber. Det er ikke tilfældigt. Feber forhøjer hjernens aktivitet og kan give mere livagtige, hyperrealistiske og til tider hallucinatoriske drømmescenarier. Nogle kulturelle forestillinger om [visionære drømme](/da/guider/profetiske-droemme/) under sygdom har sandsynligvis rod i dette fænomen.
 
-Se symbolsiden om sygdom for mere om, hvad drømme under sygdomsperioder kan betyde.
+Se symbolsiden om [sygdom](/da/dromme/at-blive-syg/) for mere om, hvad drømme under sygdomsperioder kan betyde.
 
 ## Praktiske konsekvenser
 
@@ -80,11 +80,11 @@ Søvn og immunforsvar er biologisk uadskillelige:
 - Kronisk søvnmangel giver forhøjet systemisk inflammation
 - Søvn er aktiv behandling under sygdom, ikke passivitet
 
-Læs videre: Hvad er søvn? — Dit søvnbehov — Søvnproblemer og insomni
+Læs videre: [Hvad er søvn?](/da/sovn/hvad-er-soevn/) — [Dit søvnbehov](/da/sovn/soevnbehov/) — [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Drømme om at blive syg](/da/dromme/at-blive-syg/)
 
 ## Kilder
 
-- Norsk Helseinformatikk (NHI.no) — ["En god natts søvn — Kan påvirke vekt og immunforsvar"](https://nhi.no/livsstil/egenomsorg/en-god-natts-sovn/kan-pavirke-vekt-og-immunforsvar)
-- Folkehelseinstituttet (FHI) — ["Immunitet og hvordan vaksiner virker — håndbok for helsepersonell"](https://www.fhi.no/va/vaksinasjonshandboka/vaksinasjon/immunitet-og-hvordan-vaksiner-virker/)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)
+- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)
 - Tidsskrift for Norsk psykologforening (Bjorvatn, 2020) — ["Hva er søvn?"](https://www.psykologtidsskriftet.no/artikkel/2020as07ae-Hva-er-sovn-)
-- Folkehelseinstituttet (FHI) — ["Søvnvansker i Norge"](https://www.fhi.no/he/fr/folkehelserapporten/psykisk-helse/sovnvansker-folkehelserapporten/)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)

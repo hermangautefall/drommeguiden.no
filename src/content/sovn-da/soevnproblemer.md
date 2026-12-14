@@ -60,7 +60,7 @@ Negativ konditionering: sengen forbindes mere og mere med frustration og vågenh
 
 Søvnproblemer og drømmenes kvalitet hænger tæt sammen. Fragmenteret og overfladisk søvn giver sjældnere, men mere intense og ubehagelige drømme — og de drømme, man husker ved hyppige opvågninger, er ofte de mest negative, da de stammer fra tidlige REM-episoder.
 
-Kronisk insomni er forbundet med øget forekomst af mareridt og angstdrømme. Paradoksalt nok er selve søvnangsten — frygten for ikke at sove — et af de stærkeste materialer, hjernen bruger til at producere ubehagelige drømmescenarier. Se guiden om stress og drømme for mere om dette forhold.
+Kronisk insomni er forbundet med øget forekomst af mareridt og angstdrømme. Paradoksalt nok er selve søvnangsten — frygten for ikke at sove — et af de stærkeste materialer, hjernen bruger til at producere ubehagelige drømmescenarier. Se guiden om [stress og drømme](/da/guider/stress-og-droemme/) for mere om dette forhold.
 
 ## Hvad virker — og hvad virker ikke?
 
@@ -76,7 +76,7 @@ Sundhedsmyndighederne anbefaler kun sovemedicin ved akutte søvnproblemer og i k
 
 Melatonin er ikke et klassisk sovemiddel — det er et signalhormon, der fortæller kroppen, at det er nat. Det er nyttigt ved forstyrrelser af døgnrytmen (jetlag, skiftearbejde), hos ældre (hvor melatoninproduktionen er nedsat) og hos børn med ADHD og autisme.
 
-Ved almindelig insomni er effekten mere begrænset, end mange tror. Se den fulde artikel om melatonin for dosering og anvendelsessituationer.
+Ved almindelig insomni er effekten mere begrænset, end mange tror. Se den fulde artikel om [melatonin](/da/sovn/melatonin/) for dosering og anvendelsessituationer.
 
 ### CBT-I: det, der faktisk virker
 
@@ -106,7 +106,7 @@ Mens du overvejer mere systematisk behandling, er der nogle enkle tiltag, der hj
 
 **Morgenlys.** Kraftigt lys om morgenen er det stærkeste signal, du kan give kroppen om, hvad klokken er — og det sætter gang i søvntimerne.
 
-Se den fulde guide om søvnhygiejne for 12 konkrete tiltag.
+Se den fulde guide om [søvnhygiejne](/da/sovn/soevnhygiejne/) for 12 konkrete tiltag.
 
 ## Hvornår bør du søge læge?
 
@@ -128,11 +128,11 @@ Søvnproblemer rammer hver tredje nordmand — og de lader sig ofte behandle:
 - CBT-I er den bedst dokumenterede langsigtede behandling og anbefales af sundhedsmyndighederne
 - Søvnproblemer forstyrrer drømmekvaliteten direkte — og viser sig i øget forekomst af mareridt
 
-Læs videre: Søvnhygiejne: 12 vaner — Angst og søvn — Stress og drømmene
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Angst og søvn](/da/sovn/angst-soevn/) — [Stress og drømme](/da/guider/stress-og-droemme/) — [Drømme om alkohol](/da/dromme/alkohol/)
 
 ## Kilder
 
-- Helsenorge — ["Søvn og søvnproblemer"](https://www.helsenorge.no/sovnproblemer/)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnløshet"](https://nhi.no/livsstil/egenomsorg/sovnloshet)
-- Norsk Helseinformatikk (NHI.no) — ["Søvnløshet — Ikke-medikamentell behandling"](https://nhi.no/livsstil/egenomsorg/sovnloshet/ikke-medikamentell-behandling)
-- Helse Bergen / Nasjonalt kompetansesenter for søvnsykdommer (SOVno) — ["Nasjonal anbefaling for utredning og behandling av insomni"](https://www.helse-bergen.no/49cddc/siteassets/seksjon/sovno/documents/nasjonal-anbefaling-for-utredning-og-behandling-av-insomni.pdf) (PDF)
+- Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)
+- Den Store Danske (lex.dk) — ["søvnforstyrrelser"](https://lex.dk/søvnforstyrrelser)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
+- Sundhed.dk (Patienthåndbogen) — ["Afslapningsteknik"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/afslapningsteknik/)

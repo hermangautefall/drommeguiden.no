@@ -45,7 +45,7 @@ Løsninger:
 
 <!-- AFFILIATE: Tilføj anbefalet mørklægningsgardin her -->
 
-**Sovemaske** er et billigt og effektivt alternativ, især for dem, der rejser eller deler soveværelse.
+[**Sovemaske**](/da/sovn/soevnmaske/) er et billigt og effektivt alternativ, især for dem, der rejser eller deler soveværelse.
 
 <!-- AFFILIATE: Tilføj anbefalet sovemaske her -->
 
@@ -57,7 +57,7 @@ Det er ikke nødvendigvis lydniveauet, der forstyrrer søvnen mest — det er uf
 
 To effektive tilgange:
 
-**Hvid støj** (og beslægtede varianter — lyserød støj, brun støj, naturlyde) maskerer pludselige lydskift ved at skabe et jævnt lydtæppe. Forskning viser, at hvid støj kan nedsætte indsovningstiden og øge søvndybden — især i støjende miljøer.
+**Hvid støj** (og beslægtede varianter — lyserød støj, brun støj, naturlyde) maskerer pludselige lydskift ved at skabe et jævnt lydtæppe. Forskning viser, at [hvid støj](/da/sovn/hvid-stoej-soevn/) kan nedsætte indsovningstiden og øge søvndybden — især i støjende miljøer.
 
 <!-- AFFILIATE: Tilføj anbefalet støjmaskine / hvidstøjsmaskine her -->
 
@@ -109,11 +109,11 @@ Miljøet i soveværelset er en undervurderet søvnfaktor:
 - God luftkvalitet og korrekt fugtighed (40–60%) reducerer snorken og urolig søvn
 - Et optimalt soveværelsesmiljø giver mere sammenhængende REM-søvn og bedre drømmeerindring
 
-Videre læsning: Søvnhygiejne: 12 vaner — Tyngdedyne — guide og anbefalinger — Søvnproblemer og insomni
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Tyngdedyne — guide og anbefalinger](/da/sovn/tyngdedyne/) — [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om et mørkt rum](/da/dromme/moerkt-rum/)
 
 ## Kilder
 
-- Helsenorge — ["Gode råd for betre søvn"](https://www.helsenorge.no/sovnproblemer/rad-for-bedre-sovn/)
-- Norsk Helseinformatikk (NHI.no) — ["Gode råd for bedre søvn"](https://nhi.no/livsstil/egenomsorg/sovnhygieniske-rad/gode-rad-for-bedre-sovn)
-- Folkehelseinstituttet (FHI, 2015) — ["Anbefalte faglige normer for inneklima"](https://www.fhi.no/globalassets/dokumenterfiler/rapporter/2015/anbefalte-faglige-normer-for-inneklima-pdf.pdf) (PDF — temperatur og luftfuktighet i boliger)
-- Helse Bergen / Nasjonalt kompetansesenter for søvnsykdommer (SOVno) — ["Søvnhygiene — gode råd ved søvnproblemer"](https://www.helse-bergen.no/nasjonal-kompetansetjeneste-for-sovnsykdommer-sovno/sovn-og-sovnsykdommer/sovnhygiene---gode-rad-ved-sovnproblemer/)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
+- Sundhed.dk (Patienthåndbogen) — ["Indeklima, oversigt"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/indeklima/indeklima-oversigt/)
+- Sundhed.dk (Patienthåndbogen) — ["Den normale søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/den-normale-soevn/)
+- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)

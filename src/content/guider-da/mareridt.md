@@ -32,9 +32,9 @@ Der findes ikke én enkelt årsag til mareridt. Oftest er der tale om et samspil
 
 **Stress og bekymringer.** Den hyppigste udløser af mareridt er hverdagsstress. Perioder med meget pres — det være sig job, skole, økonomi eller relationer — kan give sig udslag i urolige drømme. Hjernen bruger REM-søvn til at bearbejde følelsesmæssige oplevelser, og når det følelsesmæssige tryk er højt, kan processen tage form af skræmmende drømme. Drømme om at køre en bil uden kontrol eller sidde fast i et mørkt rum dukker ofte op i stressede perioder.
 
-**Traumer.** Mennesker, der har oplevet traumatiske begivenheder — ulykker, overgreb, krig, pludselige tab — har en markant højere risiko for gentagne mareridt. Traumerelaterede mareridt kan gengive den oprindelige begivenhed ret præcist eller vise den i forklædt form. Ved posttraumatisk belastningsreaktion (PTSD) er gentagne mareridt et af de mest fremtrædende symptomer, og de kan vare ved i årevis uden behandling.
+**Traumer.** Mennesker, der har oplevet traumatiske begivenheder — ulykker, overgreb, krig, pludselige tab — har en markant højere risiko for gentagne mareridt. Traumerelaterede mareridt kan gengive den oprindelige begivenhed ret præcist eller vise den i forklædt form. Ved posttraumatisk belastningsreaktion ([PTSD](/da/sovn/ptsd-droemme/)) er gentagne mareridt et af de mest fremtrædende symptomer, og de kan vare ved i årevis uden behandling.
 
-**Søvnmangel og uregelmæssigt søvnmønster.** Nogle oplever også søvnparalyse i forbindelse med forstyrret søvn, som kan ledsage eller udløse mareridt. Paradoksalt nok kan det at sove for lidt øge sandsynligheden for mareridt. Når du endelig får sovet efter en periode med lidt søvn, kan kroppen kompensere med længere og mere intense REM-perioder — noget, der kaldes REM-rebound. Disse intense perioder er grobund for levende og ofte ubehagelige drømme.
+**Søvnmangel og uregelmæssigt søvnmønster.** Nogle oplever også [søvnparalyse](/da/guider/soevnparalyse/) i forbindelse med forstyrret søvn, som kan ledsage eller udløse mareridt. Paradoksalt nok kan det at sove for lidt øge sandsynligheden for mareridt. Når du endelig får sovet efter en periode med lidt søvn, kan kroppen kompensere med længere og mere intense REM-perioder — noget, der kaldes REM-rebound. Disse intense perioder er grobund for levende og ofte ubehagelige drømme.
 
 **Mad, medicin og rusmidler.** Nogle former for medicin, især visse antidepressiva og blodtryksmedicin, kan påvirke drømmemønsteret. Alkohol undertrykker REM-søvn i nattens første del, hvilket fører til en REM-rebound hen mod morgenen — ofte med intense drømme eller mareridt. Tung mad sent om aftenen kan også spille en rolle, selvom det er individuelt.
 
@@ -48,7 +48,7 @@ En af de bedst dokumenterede metoder til at behandle gentagne mareridt er Image 
 
 Princippet er, at du i løbet af dagen bevidst omskriver indholdet af dine mareridt. Sådan gør du:
 
-**Trin 1: Skriv mareridtet ned.** Brug din drømmejournal til at skrive mareridtet ned i detaljer. Hvad skete der? Hvor var du? Hvad følte du?
+**Trin 1: Skriv mareridtet ned.** Brug din [drømmejournal](/da/guider/droemmejournalen/) til at skrive mareridtet ned i detaljer. Hvad skete der? Hvor var du? Hvad følte du?
 
 **Trin 2: Ændr drømmen.** Nu skriver du en ny version af drømmen — en, hvor du har kontrol, eller hvor udfaldet er positivt. Hvis du drømte, at du blev jagtet af en truende skikkelse, kan den nye version gå ud på, at du vender dig om og konfronterer skikkelsen, eller at den forvandler sig til noget ufarligt. Det er vigtigt, at den nye version føles meningsfuld og troværdig for dig.
 
@@ -80,7 +80,7 @@ De fleste mareridt er forbigående og kræver ikke behandling. Men i nogle tilf�
 
 Overvej at kontakte din læge eller en psykolog, hvis mareridtene optræder flere gange om ugen over en længere periode, hvis de fører til betydelig søvnmangel, som påvirker dit funktionsniveau i løbet af dagen, hvis de er knyttet til en traumatisk oplevelse, du ikke har bearbejdet, eller hvis du er angst for at gå i seng af frygt for nye mareridt.
 
-En terapeut kan hjælpe dig med at undersøge, hvad der ligger bag mareridtene, og tilbyde struktureret behandling, enten det er kognitiv adfærdsterapi mod søvnproblemer, traumebehandling som EMDR eller tilpasset IRT. Der findes god hjælp at få, og der er ingen grund til at lide i stilhed.
+En terapeut kan hjælpe dig med at undersøge, hvad der ligger bag mareridtene, og tilbyde struktureret behandling, enten det er kognitiv adfærdsterapi mod søvnproblemer, traumebehandling som EMDR eller tilpasset IRT. Der findes god hjælp at få, og der er ingen grund til at lide i stilhed. Har du det så svært, at du har tanker om at tage dit eget liv, kan du ringe til [Livslinien](https://www.livslinien.dk/) på 70 201 201 — de har åbent hver dag.
 
 ---
 
@@ -98,18 +98,22 @@ Mareridt kan føles overvældende i øjeblikket, men de behøver ikke at styre d
 
 ## Relaterede symboler og emner
 
-- Drømme om at falde
+- [Drømme om at falde](/da/dromme/falde/)
 - Drømme om at drukne
 - Drømme om brand
 - Drømme om storm
 - Drømme om mørkt rum
-- Gentagne drømme — hvad forsøger hjernen at sige?
+- [Gentagne drømme — hvad forsøger hjernen at sige?](/da/guider/gentagne-droemme/)
 
-> 💡 **Læs også fra søvnsektionen:** Søvnproblemer · PTSD og drømme
+> 💡 **Læs også fra søvnsektionen:** [Søvnproblemer](/da/sovn/soevnproblemer/) · [PTSD og drømme](/da/sovn/ptsd-droemme/)
+
+Læs videre: [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [PTSD og drømme](/da/sovn/ptsd-droemme/) — [Gentagne drømme](/da/guider/gentagne-droemme/) — [Drømme om at drukne](/da/dromme/at-drukne/)
 
 ## Kilder og videre læsning
 
 - Ernest Hartmann, *The Nature and Functions of Dreaming* (2011) — hovedværket om mareridt som følelsesmæssig bearbejdning.
 - Antti Revonsuo, «The reinterpretation of dreams: An evolutionary hypothesis of the function of dreaming», *Behavioral and Brain Sciences* 23(6), 2000 — threat simulation-teorien: mareridt som hjernens øvelse i fare.
 - Matthew Walker, *Why We Sleep* (2017) — REM-søvn og følelsesregulering, og hvad der sker, når den forstyrres.
-- Helsenorge — [Råd om bedre søvn](https://www.helsenorge.no/sovnproblemer/rad-for-bedre-sovn/)
+- Sundhed.dk (Patienthåndbogen) — [Gode råd til en bedre søvn](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
+- Videnskab.dk — [Hvad er mareridt, og hvorfor får vi dem?](https://videnskab.dk/krop-sundhed/hvad-er-mareridt-og-hvorfor-faar-vi-dem/)
+- Den Store Danske (lex.dk) — [mareridt - Drømme der vækker frygt - Læs om årsager](https://lex.dk/mareridt)

@@ -35,7 +35,7 @@ DPS er veldokumenteret i ergoterapi og forskning i sensorisk integration. Trykke
 
 Studier af tyngdedyner specifikt viser:
 
-Mindre søvnangst og hurtigere indsovning hos personer med generaliseret angst.
+Mindre [søvnangst](/da/sovn/angst-soevn/) og hurtigere indsovning hos personer med generaliseret angst.
 
 Bedre søvnkvalitet og færre opvågninger om natten hos børn og voksne med ADHD og autisme — det er den bedst dokumenterede brugergruppe.
 
@@ -57,7 +57,7 @@ Tyngdedyner fungerer bedst for:
 
 Det hjælper sandsynligvis mindre ved:
 
-**Søvnapnø** — trykket over brystet kan faktisk virke mod hensigten ved vejrtrækningsproblemer.
+**[Søvnapnø](/da/sovn/soevnapnoe/)** — trykket over brystet kan faktisk virke mod hensigten ved vejrtrækningsproblemer.
 
 **Klaustrofobi** — nogle oplever den tunge vægt som indespærrende og ubehagelig.
 
@@ -84,11 +84,11 @@ For børn: hold dig til lavere vægte (3–5 kilo til skolebørn), og brug aldri
 
 ## Tyngdedyne og drømmene
 
-Et interessant fænomen, som mange rapporterer, der bruger tyngdedyner: de oplever dybere søvn og mere sammenhængende REM-søvn — hvilket giver mere mindeværdige og strukturerede drømme.
+Et interessant fænomen, som mange rapporterer, der bruger tyngdedyner: de oplever dybere søvn og mere sammenhængende [REM-søvn](/da/sovn/soevnfaser/) — hvilket giver mere mindeværdige og strukturerede drømme.
 
 Det er i overensstemmelse med mekanismen: DPS reducerer uro og fragmentering om natten, hvilket betyder færre opvågninger fra REM-søvnen og bedre erindring af drømmene.
 
-For dem, der arbejder aktivt med drømmejournalen, kan en tyngdedyne være et nyttigt supplement — bedre søvnkvalitet giver mere adgang til drømmematerialet.
+For dem, der arbejder aktivt med [drømmejournalen](/da/guider/droemmejournalen/), kan en tyngdedyne være et nyttigt supplement — bedre søvnkvalitet giver mere adgang til drømmematerialet.
 
 ## Opsummering
 
@@ -100,7 +100,7 @@ Tyngdedyner er dokumenteret effektive — for de rette personer:
 - Vælg glasperlefyldning, aftageligt bomuldsbetræk og solid konstruktion
 - Ikke egnet ved søvnapnø, klaustrofobi eller for dem, der sover meget varmt
 
-Læs videre: Soveværelset for bedre søvn — Angst og søvn — Søvnhygiejne: 12 vaner
+Læs videre: [Soveværelset for bedre søvn](/da/sovn/sovevaerelse-soevn/) — [Angst og søvn](/da/sovn/angst-soevn/) — [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om ikke at kunne trække vejret](/da/dromme/ikke-kunne-traekke-vejret/)
 
 ## Kilder
 

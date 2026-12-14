@@ -20,9 +20,9 @@ Hver nat tilbringer du omkring to timer i en verden, som kun du har adgang til. 
 
 For at forstå drømme må vi først forstå søvn. Søvn er ikke bare en passiv tilstand, hvor kroppen slukker. Den er en aktiv proces med flere adskilte faser, og hver fase har sin egen funktion.
 
-En typisk søvncyklus varer omkring 90 minutter og gentager sig fire til seks gange i løbet af natten. Cyklussen består af fire stadier. De tre første kaldes NREM-søvn (non-rapid eye movement), og det fjerde er REM-søvn (rapid eye movement).
+En typisk [søvncyklus](/da/sovn/soevnfaser/) varer omkring 90 minutter og gentager sig fire til seks gange i løbet af natten. Cyklussen består af fire stadier. De tre første kaldes NREM-søvn (non-rapid eye movement), og det fjerde er REM-søvn (rapid eye movement).
 
-I NREM-faserne bevæger kroppen sig gradvist ind i dybere søvn. Hjertefrekvensen falder, musklerne slapper af, og hjernens aktivitet går ned i tempo. Den dybeste fase, NREM3, er særlig vigtig for den fysiske genopbygning og for immunforsvaret. Du kan også drømme i NREM-faserne, men de drømme er som regel mere fragmenterede og mindre levende end dem, du oplever i REM.
+I NREM-faserne bevæger kroppen sig gradvist ind i dybere søvn. Hjertefrekvensen falder, musklerne slapper af, og hjernens aktivitet går ned i tempo. Den dybeste fase, NREM3, er særlig vigtig for den fysiske genopbygning og for [immunforsvaret](/da/sovn/soevn-immunforsvar/). Du kan også drømme i NREM-faserne, men de drømme er som regel mere fragmenterede og mindre levende end dem, du oplever i REM.
 
 REM-søvn er dér, hvor de mest intense drømme udspiller sig. Øjnene bevæger sig hurtigt bag de lukkede øjenlåg, hjerneaktiviteten stiger dramatisk, og kroppen bliver midlertidigt lammet — et fænomen, der kaldes muskelatoni. Denne lammelse forhindrer dig i fysisk at udføre det, du drømmer om. De første REM-perioder om natten er korte, måske kun ti minutter, men hen mod morgenen kan de vare op til en time. Det er derfor, du oftere husker drømme, når du vågner om morgenen.
 
@@ -30,13 +30,13 @@ REM-søvn er dér, hvor de mest intense drømme udspiller sig. Øjnene bevæger 
 
 ## Hvorfor drømmer vi? Tre hovedteorier
 
-Videnskaben er ikke landet på én endelig forklaring, men der findes flere teorier, som hver belyser forskellige sider af drømmene.
+Videnskaben er ikke landet på én endelig forklaring, men der findes flere [teorier](/da/sovn/hvorfor-droemmer-vi/), som hver belyser forskellige sider af drømmene.
 
 **Hukommelseskonsolidering** er måske den bedst understøttede teori i moderne forskning. Under søvn, og især REM-søvn, bearbejder hjernen dagens oplevelser. Den sorterer, hvad der er vigtigt nok til at blive gemt i langtidshukommelsen, og lader resten glide væk. Studier har vist, at mennesker, der sover godt efter at have lært noget nyt, husker stoffet bedre end dem, der holdes vågne. Drømmene kan være et biprodukt af denne sorteringsproces — eller måske en aktiv del af den.
 
 **Følelsesregulering** er en anden central teori. Neuroforskeren Matthew Walker har beskrevet REM-søvn som en form for natlig terapi. Under drømme genoplever hjernen følelsesladede situationer, men i et kemisk miljø med lavere niveauer af stresshormonet noradrenalin. Det kan gøre det muligt at bearbejde vanskelige oplevelser uden den samme fysiologiske stressreaktion som i vågen tilstand. Det kan forklare, hvorfor søvnmangel ofte fører til øget følelsesmæssig reaktivitet og irritabilitet.
 
-**Trusselssimulering** er en evolutionær teori, som den finske forsker Antti Revonsuo har foreslået. Ifølge den fungerer drømme som en slags træningsarena, hvor hjernen øver sig på farlige eller udfordrende situationer. Drømme om at falde, blive jagtet eller stå over for en truende slange kan være hjernens måde at forberede os på reelle farer. Teorien kan forklare, hvorfor så mange drømme har et negativt eller truende indhold.
+**Trusselssimulering** er en evolutionær teori, som den finske forsker Antti Revonsuo har foreslået. Ifølge den fungerer drømme som en slags træningsarena, hvor hjernen øver sig på farlige eller udfordrende situationer. Drømme om at [falde](/da/dromme/falde/), blive jagtet eller stå over for en truende [slange](/da/dromme/slange/) kan være hjernens måde at forberede os på reelle farer. Teorien kan forklare, hvorfor så mange drømme har et negativt eller truende indhold.
 
 ---
 
@@ -56,11 +56,11 @@ Moderne psykologi har bevæget sig væk fra mange af Freuds specifikke teorier, 
 
 I de seneste årtier har vi fået helt nye redskaber til at studere drømme. Funktionel MR-skanning (fMRI) og EEG gør det muligt at iagttage hjernens aktivitet i realtid under søvn.
 
-Forskning viser, at drømme aktiverer mange af de samme hjerneområder som vågne oplevelser. Den visuelle cortex er aktiv, hvilket forklarer de levende billeder. Amygdala, hjernens følelsescenter, er meget aktiv under REM-søvn, og det kan forklare den intense følelsesmæssige ladning i mange drømme. Prefrontal cortex, som er ansvarlig for logisk tænkning og selvkontrol, er derimod mindre aktiv. Det er sandsynligvis grunden til, at drømme ofte mangler logik — du accepterer mærkelige begivenheder uden at stille spørgsmål.
+Forskning viser, at drømme aktiverer mange af de samme [hjerneområder](/da/sovn/droemme-og-hjernen/) som vågne oplevelser. Den visuelle cortex er aktiv, hvilket forklarer de levende billeder. Amygdala, hjernens følelsescenter, er meget aktiv under REM-søvn, og det kan forklare den intense følelsesmæssige ladning i mange drømme. Prefrontal cortex, som er ansvarlig for logisk tænkning og selvkontrol, er derimod mindre aktiv. Det er sandsynligvis grunden til, at drømme ofte mangler logik — du accepterer mærkelige begivenheder uden at stille spørgsmål.
 
 Et spændende forskningsfelt er sammenhængen mellem drømmeindhold og daglige oplevelser. Studier har vist, at det, du oplever i løbet af dagen, ofte dukker op i drømmene, men sjældent direkte. Dagens oplevelser kan blive flettet ind i nye scenarier og kombineret med minder fra uger eller år tilbage. Denne kreative rekombination kan være en del af hjernens problemløsningsstrategi.
 
-Der findes også forskning, som tyder på, at drømme kan bidrage til kreativitet. Mange kendte videnskabelige og kunstneriske gennembrud er blevet tilskrevet drømme. Det er svært at bevise en direkte årsagssammenhæng, men de unikke kombinationer, som hjernen skaber under drømmesøvn, kan sagtens give grobund for nye idéer og perspektiver.
+Der findes også forskning, som tyder på, at drømme kan bidrage til kreativitet. Mange [kendte videnskabelige og kunstneriske gennembrud](/da/sovn/beroemte-droemme/) er blevet tilskrevet drømme. Det er svært at bevise en direkte årsagssammenhæng, men de unikke kombinationer, som hjernen skaber under drømmesøvn, kan sagtens give grobund for nye idéer og perspektiver.
 
 ---
 
@@ -70,7 +70,7 @@ Et almindeligt spørgsmål er, om alle mennesker drømmer det samme. Svaret er b
 
 Samtidig formes drømmene af individuelle erfaringer, kultur og livssituation. En person, der bor tæt på havet, drømmer måske oftere om bølger og hav, mens en, der netop har fået barn, måske drømmer om babyer. Studier tyder også på, at blinde mennesker drømmer med andre sanser end synet — de oplever lyd, berøring og lugt i deres drømme.
 
-Alderen spiller også en rolle. Børn har ofte mere fantasifulde drømme med dyr og eventyrlige scenarier, mens voksne oftere drømmer om sociale situationer, arbejde og mellemmenneskelige relationer. Ældre mennesker rapporterer generelt færre mareridt end yngre voksne, hvilket kan hænge sammen med bedre følelsesregulering over tid.
+Alderen spiller også en rolle. Børn har ofte mere fantasifulde drømme med dyr og eventyrlige scenarier, mens voksne oftere drømmer om sociale situationer, arbejde og mellemmenneskelige relationer. Ældre mennesker rapporterer generelt færre [mareridt](/da/guider/mareridt/) end yngre voksne, hvilket kan hænge sammen med bedre følelsesregulering over tid.
 
 ---
 
@@ -94,6 +94,8 @@ Uanset hvad forskningen lander på, indbyder drømmene os til at lære os selv b
 - Drømmejournalen — sådan husker du dine drømme
 - Lucid drømning — sådan tager du kontrol
 - Mareridt — hvorfor vi har dem, og hvad vi kan gøre
+
+Læs videre: [Drømmene og hjernen](/da/sovn/droemme-og-hjernen/) — [Søvnfaser forklaret](/da/sovn/soevnfaser/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Lucid drømning](/da/guider/lucid-droemning/) — [Mareridt](/da/guider/mareridt/)
 
 ## Kilder og videre læsning
 

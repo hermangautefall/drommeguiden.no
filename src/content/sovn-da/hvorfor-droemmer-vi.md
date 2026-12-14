@@ -59,7 +59,7 @@ Den finske søvnforsker Antti Revonsuo foreslog en interessant evolutionsteoreti
 
 Studier af drømmenes indhold viser, at negative, truende og stressende scenarier er stærkt overrepræsenteret i forhold til hverdagens faktiske erfaringer — vi drømmer langt mere om forfølgelse, fare og tab end om hverdagens rutiner. Revonsuo argumenterer for, at det ikke er tilfældigt: drømmene træner hjernens reaktionsmønstre til krisesituationer i et trygt, simuleret miljø.
 
-Det forklarer også, hvorfor det at blive forfulgt i drømme er en af de mest universelle drømme på tværs af kulturer. Se symbolsiden for forfulgt for psykologiens tolkning af det.
+Det forklarer også, hvorfor det at blive forfulgt i drømme er en af de mest universelle drømme på tværs af kulturer. Se symbolsiden for [forfulgt](/da/dromme/at-blive-forfulgt/) for psykologiens tolkning af det.
 
 ### Standard aktivering-syntese (Hobson og McCarley)
 
@@ -77,7 +77,7 @@ Jung mente, at drømmene kommunikerede noget fra det ubevidste, men at kommunika
 
 Moderne neurovidenskab bekræfter ikke Freuds specifikke teorier om seksuel symbolik eller ønskeopfyldelse, men det, den bekræfter — at hjernen under drømme bearbejder følelsesmæssigt og personligt materiale på måder, der er meningsfulde og ikke tilfældige — er mere i tråd med Jungs bredere ramme end med et rent støjbaseret perspektiv.
 
-Vil du dykke dybere ned i drømmenes psykologi? Se vores guide om, hvad drømmene betyder, og hvordan de tolkes.
+Vil du dykke dybere ned i drømmenes psykologi? Se vores guide om, [hvad drømmene betyder](/da/guider/hvad-er-droemme/), og hvordan de tolkes.
 
 ## Hvad drømmene gør — opsummeret
 
@@ -91,7 +91,7 @@ Det, der er sikkert, er, at de ikke er tilfældige. Og at de ikke er uvigtige.
 
 I begrænset omfang. Intenst engagement i et tema lige før søvn øger sandsynligheden for at drømme om det. Metoden "Targeted Memory Reactivation" — hvor minder aktiveres lige ved indsovning — har i forsøg øget forekomsten af drømme om specifikke temaer. Og lucide drømmere, som er bevidste om, at de drømmer, kan i nogen grad styre drømmens indhold.
 
-Læs mere om lucid drømning og teknikker til at opnå det.
+Læs mere om [lucid drømning](/da/guider/lucid-droemning/) og teknikker til at opnå det.
 
 Det, vi ikke kan — endnu — er at garantere drømmenes indhold. Hjernen vælger selv, hvad der er vigtigt nok at bearbejde.
 
@@ -105,11 +105,11 @@ Forskningen giver ikke ét svar på, hvorfor vi drømmer — men giver os flere 
 - Hjernens syntese: noget af indholdet kan være meningsdannelse ud af tilfældig aktivering
 - Psykologisk kommunikation: Jung og Freud pegede på, at drømmene formidler noget fra det ubevidste
 
-Videre læsning: Søvnfaser og REM forklaret — Hvad er søvn? — Drømmejournalen — sådan husker du drømmene
+Læs videre: [Søvnfaser og REM forklaret](/da/sovn/soevnfaser/) — [Hvad er søvn?](/da/sovn/hvad-er-soevn/) — [Drømmejournalen — sådan husker du drømmene](/da/guider/droemmejournalen/)
 
 ## Kilder
 
 - Tidsskrift for Norsk psykologforening (Bjorvatn, 2020) — ["Hva er søvn?"](https://www.psykologtidsskriftet.no/artikkel/2020as07ae-Hva-er-sovn-)
 - Tidsskrift for Norsk psykologforening — ["Nye funn om drøm som fenomen"](https://www.psykologtidsskriftet.no/artikkel/2007as04ae-Nye-funn-om-drom-som-fenomen)
-- Store medisinske leksikon (SNL) — ["REM-søvn"](https://sml.snl.no/REM-s%C3%B8vn)
+- Den Store Danske (lex.dk) — ["REM-søvn"](https://lex.dk/REM-søvn)
 - American Journal of Psychiatry (Hobson & McCarley, 1977) — ["The brain as a dream state generator: an activation-synthesis hypothesis of the dream process"](https://www.semanticscholar.org/paper/The-brain-as-a-dream-state-generator:-an-hypothesis-Hobson-McCarley/f1af886bfac2ee058ddaf1a6fb61dabe08e19b08)

@@ -31,7 +31,7 @@ Regelmæssig træning forbedrer søvnen gennem flere mekanismer:
 
 **Sænker kernetemperaturen mere effektivt.** Træning om morgenen eller tidligt på eftermiddagen øger kernetemperaturen, som derefter falder mere markant hen mod aftenen. Et kraftigere temperaturfald er forbundet med dybere søvn.
 
-**Reducerer angst og stress.** Træning er den mest dokumenteret effektive ikke-medicinske behandling af angst — og angst er en af de almindeligste søvntyve. Se artiklen om angst og søvn.
+**Reducerer angst og stress.** Træning er den mest dokumenteret effektive ikke-medicinske behandling af angst — og angst er en af de almindeligste søvntyve. Se artiklen om [angst og søvn](/da/sovn/angst-soevn/).
 
 **Øger andelen af dybsøvn.** Metaanalyser viser, at regelmæssig træning øger andelen af slow-wave-søvn (NREM 3) — den fysisk genopbyggende fase. For dem, der kæmper med for lidt dybsøvn, er det særligt værdifuldt.
 
@@ -39,7 +39,7 @@ Regelmæssig træning forbedrer søvnen gennem flere mekanismer:
 
 Det har længe været et søvnhygiejneråd at undgå hård træning om aftenen. Nyere forskning nuancerer billedet — men det er forhastet at afvise rådet.
 
-**Morgentræning (06:00–09:00)** er optimal af to grunde: det sætter søvntrykket tidligt i gang, og det udsætter dig for morgenlys, som kalibrerer det biologiske ur. For dem med søvnproblemer er morgentræning det bedste valg.
+**Morgentræning (06:00–09:00)** er optimal af to grunde: det sætter søvntrykket tidligt i gang, og det udsætter dig for morgenlys, som kalibrerer det [biologiske ur](/da/sovn/doegnrytme/). For dem med søvnproblemer er morgentræning det bedste valg.
 
 **Eftermiddagstræning (14:00–18:00)** er biologisk fordelagtig for fysisk præstation — reaktionstid, muskelkraft og kardiovaskulær effektivitet er alle på toppen. For søvnkvaliteten er det generelt uproblematisk.
 
@@ -79,11 +79,11 @@ Træning er et af de bedste søvnmidler, der findes:
 - Konsistent, moderat træning giver bedre søvn end sporadiske hårde omgange
 - Træning om morgenen kombineret med morgenlys er den bedste biologiske kalibrering af uret
 
-Videre læsning: Søvnhygiejne: 12 vaner — Angst og søvn — Dit søvnbehov
+Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da/guider/droemmejournalen/) — [Drømme om cykel](/da/dromme/cykel/)
 
 ## Kilder
 
 - PubMed Central — ["The best approaches and doses of exercise for improving sleep quality: a network meta-analysis and dose-response relationship study"](https://pmc.ncbi.nlm.nih.gov/articles/PMC11987399/)
 - Sleep Medicine — ["Effects of exercise on sleep quality in general population: Meta-analysis and systematic review"](https://www.sciencedirect.com/science/article/abs/pii/S1389945724005021)
 - PubMed Central (2025) — ["Effects of Aerobic Exercise on Sleep Quality, Insomnia, and Inflammatory Markers: A Systematic Review and Meta-Analysis"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12293783/)
-- Helsenorge — ["Gode råd for betre søvn"](https://www.helsenorge.no/sovnproblemer/rad-for-bedre-sovn/)
+- Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)
