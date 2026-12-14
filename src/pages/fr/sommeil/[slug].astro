@@ -1,0 +1,37 @@
+---
+import { getCollection, render } from 'astro:content';
+import Sovn from '../../../layouts/Sovn.astro';
+import { seksjonsAlternates } from '../../../lib/seksjons-alternates';
+import { pathFor } from '../../../i18n/utils';
+
+export async function getStaticPaths() {
+  const artikler = await getCollection('sovn-fr');
+  return artikler.map((artikkel) => ({
+    params: { slug: artikkel.data.slug },
+    props: { artikkel },
+  }));
+}
+
+const { artikkel } = Astro.props;
+const { Content } = await render(artikkel);
+
+const alternates = await seksjonsAlternates('sovn', artikkel.data.nb_slug ?? artikkel.data.slug);
+---
+
+<Sovn
+  tittel={artikkel.data.tittel}
+  kortbeskrivelse={artikkel.data.kortbeskrivelse}
+  slug={artikkel.data.slug}
+  kategori={artikkel.data.kategori}
+  leseminutter={artikkel.data.leseminutter}
+  dato={artikkel.data.dato}
+  oppdatert={artikkel.data.oppdatert}
+  bilde={artikkel.data.bilde}
+  relaterte_sovn={artikkel.data.relaterte_sovn}
+  relaterte_drommer={artikkel.data.relaterte_drommer}
+  relaterte_guider={artikkel.data.relaterte_guider}
+  lang="fr"
+  alternates={alternates}
+>
+  <Content />
+</Sovn>

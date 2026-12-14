@@ -1,0 +1,43 @@
+# Verifiserte franske kilder for soevnartikler og guider.
+#
+# Hver URL her er sjekket med curl og svarte 200 den 14. desember 2026.
+# Det er ikke en formalitet: av adressene jeg gjettet meg til under arbeidet
+# ga ALLE 404, mens alle som kom fra et faktisk soek ga 200. En oppdiktet
+# kildelenke paa en helseartikkel er verre enn ingen lenke, saa agenter skal
+# velge fra denne tabellen og aldri konstruere en URL selv.
+#
+# Konvensjonen er hentet fra tysk og engelsk utgave, som begge lokaliserer
+# kildene til mottakerlandets helsemyndigheter og beholder den internasjonale
+# fagartikkelen. (Dansk gjoer det ikke — 27 av 33 danske soevnartikler sender
+# danske lesere til nhi.no og helsenorge.no. Det er en feil, ikke et moenster.)
+#
+# emne-feltet er stikkord for hvilke artikler kilden passer til.
+# URL<TAB>emner<TAB>etikett slik den skal staa i markdown
+https://www.inserm.fr/dossier/sommeil/	sovn,faser,hjerne,hvorfor	Inserm — « Sommeil »
+https://www.inserm.fr/dossier/chronobiologie/	dognrytme,lys,skiftarbeid	Inserm — « Chronobiologie »
+https://www.inserm.fr/dossier/insomnie/	sovnproblemer,insomni	Inserm — « Insomnie »
+https://www.inserm.fr/dossier/depression/	depresjon	Inserm — « Dépression »
+https://www.inserm.fr/dossier/troubles-stress-post-traumatique/	ptsd,mareritt,traume	Inserm — « Troubles du stress post-traumatique »
+https://www.ameli.fr/assure/sante/themes/insomnie-adulte/definition-facteurs-favorisants	sovnproblemer,insomni,hygiene	Ameli — « Insomnie de l’adulte : définition et facteurs favorisants »
+https://www.ameli.fr/assure/sante/themes/insomnie-adulte/diagnostic-evolution	sovnproblemer,insomni	Ameli — « Diagnostic et évolution de l’insomnie de l’adulte »
+https://www.ameli.fr/assure/sante/themes/insomnie-adulte/traitement-medical	sovnproblemer,tilskudd,melatonin,hygiene	Ameli — « Traitement de l’insomnie »
+https://www.ameli.fr/assure/sante/themes/apnee-du-sommeil/comprendre-apnee-sommeil	sovnapne	Ameli — « Comprendre les apnées-hypopnées obstructives du sommeil »
+https://www.ameli.fr/assure/sante/themes/apnee-du-sommeil/symptomes-diagnostic-evolution	sovnapne	Ameli — « Symptômes, diagnostic et évolution de l’apnée du sommeil »
+https://www.ameli.fr/assure/sante/themes/somnolence-diurne/definition-symptomes-causes-consequences	sovnbehov,dognrytme,sovnapne	Ameli — « Somnolence diurne : définition, causes et facteurs de risque »
+https://www.ameli.fr/assure/sante/themes/troubles-sommeil-enfant/types-troubles-sommeil	barn,tenaring,nattskrekk	Ameli — « Troubles du sommeil chez l’enfant »
+https://www.ameli.fr/assure/sante/themes/menopause/le-sommeil-la-menopause/menopause-et-troubles-du-sommeil-pourquoi	menopause,livsfaser	Ameli — « Ménopause et troubles du sommeil »
+https://www.ameli.fr/assure/sante/themes/depression-troubles-depressifs/comprendre-depression	depresjon	Ameli — « Comprendre la dépression »
+https://www.ameli.fr/assure/sante/themes/depression-troubles-depressifs/symptomes-diagnostic-evolution	depresjon,sorg	Ameli — « Dépression : symptômes, diagnostic et évolution »
+https://www.ameli.fr/assure/sante/themes/troubles-anxieux-anxiete/comprendre-troubles-anxieux-anxiete	angst,stress	Ameli — « Comprendre les troubles anxieux de l’adulte »
+https://www.ameli.fr/assure/sante/themes/sante-mentale-de-l-adulte/angoisse-anxiete-et-troubles-anxieux-graves-de-l-adulte	angst,stress	Ameli — « Angoisse, anxiété et troubles anxieux graves de l’adulte »
+https://www.ameli.fr/assure/sante/themes/sante-mentale-enfant/troubles-anxieux-et-troubles-obsessionnels-compulsifs-toc-de-l-enfant	barn,angst,nattskrekk	Ameli — « Troubles anxieux de l’enfant »
+https://www.ameli.fr/assure/sante/jeunes-16-25-ans/souffrance-psychique/troubles-psychiques	tenaring,angst,depresjon	Ameli — « Les principaux troubles psychiques chez les jeunes »
+https://www.ameli.fr/assure/sante/themes/alcool-sante/maladies-liees-alcool	alkohol	Ameli — « Maladies liées à l’alcool et alcoolodépendance »
+https://institut-sommeil-vigilance.org/	sovn,generell	Institut National du Sommeil et de la Vigilance
+https://institut-sommeil-vigilance.org/sommeil-de-lenfant/	barn,nattskrekk	INSV — « Sommeil de l’enfant »
+https://institut-sommeil-vigilance.org/le-sommeil-des-adolescents/	tenaring	INSV — « Le sommeil des adolescents »
+https://institut-sommeil-vigilance.org/comment-le-sommeil-evolue-avec-lage/	eldre,livsfaser,sovnbehov	INSV — « Comment le sommeil évolue avec l’âge »
+https://www.anses.fr/fr/content/complements-alimentaires-contenant-de-la-melatonine	melatonin,tilskudd	Anses — « Compléments alimentaires contenant de la mélatonine »
+https://3114.fr/	ptsd,depresjon,sorg,sensitivt	3114 — Numéro national de prévention du suicide
+https://www.has-sante.fr/	generell,retningslinjer	Haute Autorité de Santé
+https://www.santepubliquefrance.fr/	generell,folkehelse	Santé publique France

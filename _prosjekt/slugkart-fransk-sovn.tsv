@@ -1,0 +1,51 @@
+# Franske slugger for soevnartikler og guider. Laast naar fila er committet:
+# en endring her er en URL-endring, og den krever redirect.
+# Slugger transkriberes uten aksenter, slik resten av siden gjoer det.
+# seksjon<TAB>nb<TAB>fr
+sovn	alkohol-sovn	alcool-et-sommeil
+sovn	angst-sovn	anxiete-et-sommeil
+sovn	astralprosjeksjon	projection-astrale
+sovn	beroemte-drommer	reves-celebres
+sovn	depresjon-sovn	depression-et-sommeil
+sovn	dognrytme	rythme-circadien
+sovn	drommer-og-hjernen	reves-et-cerveau
+sovn	hva-er-sovn	qu-est-ce-que-le-sommeil
+sovn	hvit-stoy-sovn	bruit-blanc
+sovn	hvorfor-drommer-vi	pourquoi-revons-nous
+sovn	koffein-sovn	cafeine-et-sommeil
+sovn	leggetidsrutine	routine-du-coucher
+sovn	melatonin	melatonine
+sovn	menopause-sovn	menopause-et-sommeil
+sovn	norrene-drommesagaer	reves-dans-les-sagas
+sovn	polyfasisk-sovn	sommeil-polyphasique
+sovn	ptsd-drommer	tspt-et-reves
+sovn	sorg-sovn	deuil-et-sommeil
+sovn	soverom-sovn	chambre-a-coucher
+sovn	sovn-eldre	sommeil-apres-60-ans
+sovn	sovn-graviditet	sommeil-et-grossesse
+sovn	sovn-immunforsvar	sommeil-et-immunite
+sovn	sovnapne	apnee-du-sommeil
+sovn	sovnapper	applications-de-sommeil
+sovn	sovnbehov	combien-d-heures-de-sommeil
+sovn	sovnfaser	phases-du-sommeil
+sovn	sovnhygiene	hygiene-du-sommeil
+sovn	sovnmaske	masque-de-sommeil
+sovn	sovnproblemer	insomnie
+sovn	sovntilskudd	complements-pour-dormir
+sovn	tenaring-sovn	adolescents-et-sommeil
+sovn	trening-sovn	sport-et-sommeil
+sovn	vektet-teppe	couverture-lestee
+guider	barn-og-drommer	enfants-et-reves
+guider	drommejournalen	journal-de-reves
+guider	drommer-om-avdode	rever-des-defunts
+guider	falsk-oppvakning	faux-reveil
+guider	farger-i-drommer	couleurs-dans-les-reves
+guider	gjentakende-drommer	reves-recurrents
+guider	hva-er-drommer	que-sont-les-reves
+guider	lucid-dromming	reve-lucide
+guider	mareritt	cauchemars
+guider	nattskrekk	terreurs-nocturnes
+guider	norske-drommesymboler	symboles-oniriques-nordiques
+guider	profetiske-drommer	reves-prophetiques
+guider	sovnparalyse	paralysie-du-sommeil
+guider	stress-og-drommer	stress-et-reves

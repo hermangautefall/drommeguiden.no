@@ -108,6 +108,30 @@ MYK = [
 # Titler siteres uoversatt og skal ikke leses av regelen om engelske restord.
 TITTEL = re.compile(r"\*[^*]+\*|«[^»]+»|\"[^\"]+\"|'[^']{10,}'")
 
+# Maskindata midt i broedteksten: lenkemaalet i `](...)`, HTML-kommentarer og
+# kode mellom enkle backticks. Dette er ikke fransk prosa og skal verken
+# skannes eller normaliseres.
+#
+# Seks puljer meldte det samme uavhengig av hverandre: porten leste
+# lenkeadresser som tekst. Sluggen `/fr/guides/journal-de-reves/` ga
+# «manglende aksent: reves», og `grief-and-sleep` ga «engelsk ord staar
+# igjen: and» — i en URL som sto ordrett i den norske kildeartikkelen.
+# Verre var normaliseringen: den gjorde apostrofen i
+# `...Mendeleev's_Dream...` om til ’ og oedela en fungerende kildelenke,
+# slik at seksjonsport.py deretter avviste den som ukjent. To porter som
+# jobbet mot hverandre, om én URL ingen av dem hadde noe aa gjoere med.
+#
+# Alternativet ville vaert aa fjerne de interne lenkene. Det koster ekte
+# navigasjon — CLAUDE.md krever 3–5 interne lenker per side — og tysk
+# utgave beholder dem. Porten skal rette seg etter teksten, ikke omvendt.
+VERNET = re.compile(r'\]\([^)]*\)|<!--.*?-->|`[^`]*`', re.DOTALL)
+
+# Kildeseksjonen siterer verk paa originalspraaket. «Out-of-body experience»
+# og «The brain as a dream state generator» er titler, ikke uoversatt fransk,
+# og skal ikke utloese aksent- eller engelskregler. Typografireglene gjelder
+# fortsatt — etikettene rundt lenkene er fransk.
+KILDEOVERSKRIFT = re.compile(r'^##\s+(Sources|Kilder)\b', re.IGNORECASE)
+
 # Felt i frontmatteren som baerer fransk prosa. Alt annet der er maskindata —
 # slugger, datoer, filnavn — og skal ikke leses som tekst.
 #
@@ -166,7 +190,13 @@ def frontmatter_deler(linje: str, aapen):
 
 
 def _blank(m):
-    return ' ' * len(m.group(0))
+    # NUL, ikke mellomrom. Et blanket omraade skal ikke se ut som whitespace:
+    # regelen for «mellomrom foran ?» krever whitespace ETTER tegnet, og med
+    # mellomrom som fyll meldte porten ` ?` i lenketeksten «[... rêves ?](...)»
+    # — en feil normaliseringen ikke kunne rette, fordi `?` der staar foran
+    # `]`. En port som melder noe den ikke kan rette, presser folk til aa
+    # skrive om korrekt tekst.
+    return '\x00' * len(m.group(0))
 
 
 def skann(sti):
@@ -183,6 +213,7 @@ def skann(sti):
 
     h, m = [], []
     i_kode = False
+    i_kilder = False
     aapen = None
     for lnr, linje in enumerate(linjer, 1):
         if lnr - 1 <= fm_slutt:
@@ -205,10 +236,16 @@ def skann(sti):
                 continue
             if i_kode:
                 continue
-        uten_titler = TITTEL.sub(_blank, linje)
+            if linje.startswith('## '):
+                i_kilder = bool(KILDEOVERSKRIFT.match(linje))
+        uten_lenker = VERNET.sub(_blank, linje)
+        uten_titler = TITTEL.sub(_blank, uten_lenker)
         for regler, ut in ((HARD, h), (MYK, m)):
             for moenster, forkl in regler:
-                maal = uten_titler if 'engelsk' in forkl else linje
+                # I kildeseksjonen staar titlene paa originalspraaket.
+                if i_kilder and ('engelsk' in forkl or 'aksent' in forkl):
+                    continue
+                maal = uten_titler if 'engelsk' in forkl else uten_lenker
                 for t in re.finditer(moenster, maal, re.IGNORECASE if 'aksent' not in forkl else 0):
                     ut.append((lnr, t.group(0), forkl,
                                linje[max(0, t.start() - 32):t.end() + 32].strip()))
@@ -224,10 +261,33 @@ def normaliser_tekst(kropp: str) -> str:
     kopierte moensteret fra forbildefilene den fikk utdelt. En regel forplanter
     seg like godt feil som riktig. Et skript gjoer det likt hver gang.
     """
+    # Kildeseksjonen skilles ut foerst: alt fra «## Sources» og ut filen.
+    # Den faar fransk apostrof og « »-tegn som resten, men ikke mellomrom
+    # foran ? ! ; — se begrunnelsen lenger nede.
+    kutt = re.search(r'^##\s+(?:Sources|Kilder)\b', kropp, re.MULTILINE | re.IGNORECASE)
+    if kutt:
+        return (normaliser_tekst(kropp[:kutt.start()])
+                + _normaliser_del(kropp[kutt.start():], i_kilder=True))
+    return _normaliser_del(kropp, i_kilder=False)
+
+
+def _normaliser_del(kropp: str, i_kilder: bool) -> str:
     # Kodeblokker roeres ikke.
     deler = kropp.split('```')
     for i in range(0, len(deler), 2):
-        d = deler[i]
+        # Lenkemaal, HTML-kommentarer og kode i backticks er maskindata. De
+        # loeftes ut foer typografien settes og legges tilbake etterpaa.
+        # Uten dette gjorde regelen under apostrofen i
+        # `...Mendeleev's_Dream...` om til ’ og oedela kildelenken, og
+        # NBSP-regelen for kolon gjorde `<!-- AFFILIATE: ... -->` om til
+        # `<!-- AFFILIATE : ... -->` inne i en HTML-kommentar.
+        vernet = []
+
+        def _ut(m, _v=vernet):
+            _v.append(m.group(0))
+            return f'\x00{len(_v) - 1}\x00'
+
+        d = VERNET.sub(_ut, deler[i])
         # Apostrof etter en bokstav er alltid elisjonsapostrofen paa fransk —
         # fransk setter ikke 'enkle hermetegn'. Den foerste versjonen krevde
         # en bokstav ETTER apostrofen og naadde derfor ikke `l'« autre »`
@@ -239,11 +299,17 @@ def normaliser_tekst(kropp: str) -> str:
         d = re.sub(r'«[\s\u00a0]*', '«' + NBSP, d)
         d = re.sub(r'[\s\u00a0]*»', NBSP + '»', d)
         # Mellomrom foran ? ! ; — ikke-brytende, ellers havner tegnet alene
-        # paa neste linje.
-        d = re.sub(r'[\s\u00a0]*([?!;])(?=\s|$)', NBSP + r'\1', d)
+        # paa neste linje. Men ikke i kildeseksjonen: der staar titlene paa
+        # originalspraaket, og engelsk setter ikke mellomrom foran ?. Uten
+        # unntaket ble «Does valerian work for insomnia?» til «... insomnia ?»,
+        # og en retting for haand ville blitt overkjoert neste gang noen kjoerte
+        # --normaliser. Skannet friholder den samme seksjonen.
+        if not i_kilder:
+            d = re.sub(r'[\s\u00a0]*([?!;])(?=\s|$)', NBSP + r'\1', d)
         # Kolon: samme regel, men ikke i en URL (`https://`) og ikke naar
         # kolonet aapner en linje eller staar i et markdown-oppsett.
         d = re.sub(r'(?<=[^\s:\u00a0])[\s\u00a0]*:(?!//)(?=\s)', NBSP + ':', d)
+        d = re.sub(r'\x00(\d+)\x00', lambda m: vernet[int(m.group(1))], d)
         deler[i] = d
     return '```'.join(deler)
 
