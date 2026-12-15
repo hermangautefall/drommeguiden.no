@@ -23,7 +23,7 @@ import re
 import sys
 import pathlib
 
-SPRAAK = ['nb', 'sv', 'da', 'de', 'en', 'fr']
+SPRAAK = ['nb', 'sv', 'da', 'de', 'en', 'fr', 'nl']
 MAPPER = ['src/components', 'src/layouts', 'src/lib', 'src/pages', 'src/i18n']
 FILTYPER = ('.ts', '.astro', '.mjs')
 
@@ -31,6 +31,57 @@ FILTYPER = ('.ts', '.astro', '.mjs')
 # seksjon kan finnes paa norsk lenge foer den finnes paa fransk, og da skal
 # oppfoeringen falle ut av menyen i stedet for aa vise en doed lenke.
 START = re.compile(r'(?<!Partial<)Record<\s*Lang\s*,')
+
+# Den etterstilte formen: `} as const satisfies Record<Lang, …>`. ui.ts bruker
+# den, og det er prosjektets stoerste spraakkart — 44 strenger som vises paa
+# hver eneste side. START leter forover fra `Record<Lang,` etter en tilordning,
+# og her staar typen ETTER verdien, saa den fant ingenting: kartet var usynlig
+# for skannet helt til nederlandsk kom til. TypeScript ville fanget det, men
+# prosjektet har verken tsc eller astro check.
+SATISFIES = re.compile(r'\}(?:\s+as\s+const)?\s+satisfies\s+(?<!Partial<)Record<\s*Lang\s*,')
+
+
+def apnende_klamme(tekst: str, slutt: int) -> int | None:
+    """Indeksen til `{` som hoerer til `}` paa indeks `slutt`.
+
+    Skanner forover fra filstart med stabel i stedet for bakover fra klammen:
+    bakoverskanning maatte hoppet over strenger baklengs, og strengene her kan
+    selv inneholde klammer — `sensitivt.ts` har «{lenke}» som plassholder midt
+    i teksten. Forover er strenghoppingen den samme som ellers i fila.
+    """
+    stabel = []
+    i, n = 0, len(tekst)
+    while i < n:
+        c = tekst[i]
+        if c in '\'"`':
+            j = i + 1
+            while j < n and tekst[j] != c:
+                if tekst[j] == '\\':
+                    j += 1
+                j += 1
+            i = j + 1
+            continue
+        if c == '/' and i + 1 < n and tekst[i + 1] == '/':
+            i = tekst.find('\n', i)
+            if i < 0:
+                return None
+            continue
+        if c == '/' and i + 1 < n and tekst[i + 1] == '*':
+            i = tekst.find('*/', i)
+            if i < 0:
+                return None
+            i += 2
+            continue
+        if c == '{':
+            stabel.append(i)
+        elif c == '}':
+            if not stabel:
+                return None
+            start = stabel.pop()
+            if i == slutt:
+                return start
+        i += 1
+    return None
 
 
 def objektet_etter(tekst: str, i: int) -> str | None:
@@ -124,8 +175,12 @@ def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
             if not fil.is_file() or fil.suffix not in FILTYPER:
                 continue
             tekst = fil.read_text()
-            for m in START.finditer(tekst):
-                objekt = objektet_etter(tekst, m.end())
+            treff = [(m, objektet_etter(tekst, m.end())) for m in START.finditer(tekst)]
+            for m in SATISFIES.finditer(tekst):
+                apn = apnende_klamme(tekst, m.start())
+                if apn is not None:
+                    treff.append((m, tekst[apn:m.start() + 1]))
+            for m, objekt in treff:
                 if objekt is None:
                     continue
                 noekler = toppnivaa_noekler(objekt)

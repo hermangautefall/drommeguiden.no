@@ -65,13 +65,24 @@ export const languages = {
     brand: 'Le Guide des Rêves',
     dir: 'ltr',
   },
+  nl: {
+    code: 'nl',
+    locale: 'nl_NL',
+    flag: '🇳🇱',
+    label: 'Nederlands',
+    shortLabel: 'NL',
+    htmlLang: 'nl',
+    basePath: '/nl',
+    brand: 'De Droomgids',
+    dir: 'ltr',
+  },
 } as const;
 
 export type Lang = keyof typeof languages;
 
 export const defaultLang: Lang = 'nb';
 
-export const supportedLangs: Lang[] = ['nb', 'sv', 'da', 'de', 'en', 'fr'];
+export const supportedLangs: Lang[] = ['nb', 'sv', 'da', 'de', 'en', 'fr', 'nl'];
 
 export const pathSegments = {
   nb: {
@@ -159,5 +170,19 @@ export const pathSegments = {
     journal: 'journal',
     kalkulator: 'calculateur',
     symboler: 'symboles',
+  },
+  nl: {
+    drommer: 'dromen',
+    kategori: 'categorie',
+    guider: 'gidsen',
+    sovn: 'slaap',
+    omOss: 'over-ons',
+    kontakt: 'contact',
+    personvern: 'privacy',
+    vilkar: 'voorwaarden',
+    cookies: 'cookies',
+    journal: 'droomdagboek',
+    kalkulator: 'calculator',
+    symboler: 'symbolen',
   },
 } as const;

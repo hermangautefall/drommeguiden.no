@@ -71,6 +71,7 @@ const SEKSJON: Partial<Record<keyof typeof SIDEFILER, keyof typeof pathSegments.
 const A_TIL_AA: Record<Lang, string> = {
   nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/',
   de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/', fr: '/fr/reves/a-z/',
+  nl: '/nl/dromen/a-tot-z/',
 };
 
 const BASE = 'https://drommeguiden.no';

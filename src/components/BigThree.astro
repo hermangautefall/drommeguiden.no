@@ -155,12 +155,12 @@ const t = T[lang];
  * løft til Storbritannia ville skjøvet amerikanske byer nedover.
  */
 const HJEMLAND: Record<Lang, string[]> = {
-  nb: ['NO'], sv: ['SE'], da: ['DK'], de: ['DE', 'AT', 'CH'], en: [], fr: [],
+  nb: ['NO'], sv: ['SE'], da: ['DK'], de: ['DE', 'AT', 'CH'], en: [], fr: [], nl: ['NL'],
 };
 
 // Månedsnavnene kommer fra Intl, ikke fra fem håndskrevne lister.
 const MAANED_LOCALE: Record<Lang, string> = {
-  nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR',
+  nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL',
 };
 const maanedNavn = new Intl.DateTimeFormat(MAANED_LOCALE[lang], { month: 'long' });
 const MAANEDER = Array.from({ length: 12 }, (_, i) =>

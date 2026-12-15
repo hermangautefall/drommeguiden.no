@@ -21,7 +21,7 @@ interface Props {
 }
 
 const { slugs, lang = defaultLang } = Astro.props;
-const labelByLang: Record<Lang, string> = { nb: 'Drømte du det i stedet?', sv: 'Drömde du det i stället?', da: 'Drømte du det i stedet?', de: 'Hast du stattdessen davon geträumt?', en: 'Did you dream it instead?', fr: 'L’avez-vous rêvé à la place ?' };
+const labelByLang: Record<Lang, string> = { nb: 'Drømte du det i stedet?', sv: 'Drömde du det i stället?', da: 'Drømte du det i stedet?', de: 'Hast du stattdessen davon geträumt?', en: 'Did you dream it instead?', fr: 'L’avez-vous rêvé à la place ?', nl: 'Heb je het in plaats daarvan gedroomd?' };
 const titleByLang: Record<Lang, string> = {
   nb: 'Les drømmetydningen',
   sv: 'Läs drömtydningen',
@@ -29,6 +29,7 @@ const titleByLang: Record<Lang, string> = {
   de: 'Die Traumdeutung lesen',
   en: 'Read the dream interpretation',
   fr: 'Lire l’interprétation du rêve',
+  nl: 'Lees de droomduiding',
 };
 const label = labelByLang[lang] ?? labelByLang.nb;
 const title = titleByLang[lang] ?? titleByLang.nb;

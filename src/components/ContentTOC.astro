@@ -17,7 +17,7 @@ const {
   variant = 'sticky',
 } = Astro.props;
 
-const labelByLang: Record<Lang, string> = { nb: 'Innhold', sv: 'Innehåll', da: 'Indhold', de: 'Inhalt', en: 'Contents', fr: 'Sommaire' };
+const labelByLang: Record<Lang, string> = { nb: 'Innhold', sv: 'Innehåll', da: 'Indhold', de: 'Inhalt', en: 'Contents', fr: 'Sommaire', nl: 'Inhoud' };
 const label = labelByLang[lang] ?? labelByLang.nb;
 ---
 

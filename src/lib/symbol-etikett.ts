@@ -10,7 +10,7 @@ import type { Lang } from '../i18n/config';
  * `text-transform: capitalize` ble det «Avdod Person». Etiketten utledes nå
  * fra artikkelens egen tittel.
  */
-const MAPPE: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr' };
+const MAPPE: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr', nl: 'drommer-nl' };
 
 /**
  * Halen er en spoersmaalsformulering etter tankestrek. Moenstret er generisk
@@ -27,6 +27,7 @@ const HALE: Record<Lang, RegExp> = {
   // Fransk setter et ikke-brytende mellomrom foran spoersmaalstegnet. Klassen
   // tar baade det og et vanlig, slik at halen kuttes uansett hvilket som sto der.
   fr: / — [^—]*[?]$/,
+  nl: / — [^—]*\?$/,
 };
 
 const HODE: Record<Lang, RegExp> = {
@@ -39,6 +40,9 @@ const HODE: Record<Lang, RegExp> = {
   // Reserve for franske titler som ikke foelger moensteret. Hovedregelen er
   // FR_HODE under — fransk kan ikke bare stryke hodet.
   fr: /^Rêver |^Rêves? /i,
+  // Nederlandsk foelger de germanske: hodet kan strykes rent, og
+  // «slangen» staar igjen som en etikett som passer i en setning.
+  nl: /^Dromen over |^Dromen van |^Gedroomd over /i,
 };
 
 /**
@@ -98,6 +102,7 @@ const STED: Record<Lang, RegExp> = {
   de: / im Traum$| träumen$/i,
   en: / in dreams$| in a dream$| in the dream$/i,
   fr: / en rêve$| dans un rêve$| dans les rêves$| dans le rêve$/i,
+  nl: / in dromen$| in een droom$| in de droom$/i,
 };
 
 /**
@@ -163,6 +168,9 @@ const OVERSTYR: Record<Lang, Record<string, string>> = {
   },
   en: {},
   fr: {},
+  // Fylles naar de nederlandske titlene finnes. Tom er riktigere enn
+  // gjettede unntak: et unntak som ikke treffer, skjuler at det mangler.
+  nl: {},
 };
 
 function storForbokstav(s: string): string {

@@ -52,7 +52,7 @@ const { tittel, kortbeskrivelse, tolkninger_kort, relaterte_drommer, slug, dato,
 const resolvedAuthor = getAuthor(author);
 const forfatterNavn = resolvedAuthor.navnPerSprak?.[lang] ?? resolvedAuthor.name;
 const og = await resolveOgImage(bilde);
-const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read', fr: 'min de lecture' };
+const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read', fr: 'min de lecture', nl: 'min leestijd' };
 const lesetidLabel = lesetidLabelByLang[lang] ?? lesetidLabelByLang.nb;
 const bildeFilnavn = bilde ? bilde.split('/').pop() : undefined;
 const displayTitle = tittel
@@ -73,13 +73,13 @@ const langConfig = languages[lang];
 const baseSite = 'https://drommeguiden.no';
 const canonical = `${baseSite}${pathFor(lang, 'symboler', slug)}`;
 
-const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/' };
+const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/', nl: '/nl/over-ons/' };
 const aboutUrl = aboutUrlByLang[lang] ?? aboutUrlByLang.nb;
-const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par' };
+const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par', nl: 'Geschreven door' };
 const bylineLabel = bylineLabelByLang[lang] ?? bylineLabelByLang.nb;
-const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated', fr: 'Dernière mise à jour' };
+const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated', fr: 'Dernière mise à jour', nl: 'Laatst bijgewerkt' };
 const oppdatertLabel = oppdatertLabelByLang[lang] ?? oppdatertLabelByLang.nb;
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
@@ -93,6 +93,7 @@ const labelsByLang: Record<Lang, { hjem: string; symboler: string; breadcrumb: s
   de: { hjem: 'Start', symboler: 'Symbole', breadcrumb: 'Brotkrumen' },
   en: { hjem: 'Home', symboler: 'Symbols', breadcrumb: 'Breadcrumbs' },
   fr: { hjem: 'Accueil', symboler: 'Symboles', breadcrumb: 'Fil d’Ariane' },
+  nl: { hjem: 'Home', symboler: 'Symbolen', breadcrumb: 'Kruimelpad' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
@@ -103,6 +104,7 @@ const seksjonsnavnByLang: Record<Lang, string> = {
   de: 'Symbolbedeutung',
   en: 'Symbol meaning',
   fr: 'Signification du symbole',
+  nl: 'Symboolbetekenis',
 };
 const seksjonsnavn = seksjonsnavnByLang[lang] ?? seksjonsnavnByLang.nb;
 
@@ -291,6 +293,13 @@ const crumbs = [
                 `${symbol} : que signifie ce symbole ?`,
                 `${symbol} : quelle est sa symbolique ?`,
                 `${symbol} : est-ce un présage ?`,
+              ],
+              // Samme grep som fransk: symbolet som egen etikett foran kolon,
+              // slik at malen ikke krever at etiketten har «een» foran.
+              nl: [
+                `${symbol}: wat betekent dit symbool?`,
+                `${symbol}: wat is de symboliek?`,
+                `${symbol}: is het een voorteken?`,
               ],
             };
             const patterns = patternsByLang[lang] ?? patternsByLang.nb;

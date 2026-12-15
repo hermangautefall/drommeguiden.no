@@ -17,6 +17,7 @@ const mappe: Record<Lang, string> = {
   de: 'drommer-de',
   en: 'drommer-en',
   fr: 'drommer-fr',
+  nl: 'drommer-nl',
 };
 
 const cache = new Map<Lang, Set<string>>();

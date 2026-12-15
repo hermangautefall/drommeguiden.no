@@ -45,6 +45,12 @@ const labelsByLang: Record<Lang, { question: string; yes: string; no: string; th
     no: 'Pas vraiment',
     thanks: 'Merci pour votre retour !',
   },
+  nl: {
+    question: 'Heeft deze duiding je geholpen?',
+    yes: 'Ja',
+    no: 'Niet helemaal',
+    thanks: 'Bedankt voor je reactie!',
+  },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 ---

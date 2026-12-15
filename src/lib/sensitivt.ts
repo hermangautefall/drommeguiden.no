@@ -76,6 +76,18 @@ const NOTISER: Record<Lang, Notis> = {
     tekst:
       'L’interprétation des rêves est une réflexion, pas un diagnostic. Si le contenu du rêve ou de cet article réveille des émotions fortes, parlez-en à une personne de confiance ou appelez une ligne d’écoute — en France le 3114, en Belgique le 0800 32 123, en Suisse La Main Tendue au 143.',
   },
+  /*
+   * 113 Zelfmoordpreventie oppgir selv «Bel gratis 113» med tel:113 paa
+   * forsiden. Det eldre 0800-0113 staar ikke der lenger, saa det staar
+   * ikke her heller. Flamske lesere faar ikke Zelfmoordlijn 1813: utgaven
+   * er skrevet for Nederland, og ett nummer som virker er bedre enn to
+   * der leseren maa gjette hvilket som gjelder.
+   */
+  nl: {
+    label: 'Ter overdenking',
+    tekst:
+      'Droomduiding is reflectie, geen diagnose. Als de inhoud van de droom of dit artikel sterke gevoelens oproept, praat dan met iemand die je vertrouwt of neem contact op met 113 Zelfmoordpreventie — gratis te bereiken op 113.',
+  },
 };
 
 export interface SensitivtNotis {

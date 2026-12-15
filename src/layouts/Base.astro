@@ -66,7 +66,11 @@ const fullTitle = isRoot ? brand : `${tittel} | ${brand}`;
 // helt og falt derfor ogsaa paa det norske — som sier «Droemmeguiden» med
 // norsk undertittel, mens det tyske merkenavnet er Der Traumdeuter.
 // De to nye er laget med _prosjekt/verktoy/bygg-merkebilde.sh.
-const ogImageByLang: Record<string, string> = { nb: '/og-no.png', sv: '/og-sv.png', da: '/og-da.png', de: '/og-de.png', en: '/og-en.jpg', fr: '/og-fr.png' };
+// Typen er `Record<Lang, …>`, ikke `Record<string, …>`: med string ser ikke
+// spraakdekning.py kartet, og da er et manglende spraak usynlig. Det er
+// nettopp det som skjedde to ganger foer — dansk og tysk falt begge tilbake
+// paa det norske bildet. Nederlandsk ville blitt den tredje.
+const ogImageByLang: Record<Lang, string> = { nb: '/og-no.png', sv: '/og-sv.png', da: '/og-da.png', de: '/og-de.png', en: '/og-en.jpg', fr: '/og-fr.png', nl: '/og-nl.png' };
 const defaultOgImage = ogImageByLang[lang] ?? '/og-no.png';
 const usingDefault = !ogImage;
 const resolvedOgImage = ogImage || defaultOgImage;

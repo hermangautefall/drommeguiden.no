@@ -332,6 +332,61 @@ export const ui = {
     'dato.publisert': 'Publié',
     'dato.oppdatert': 'Mis à jour',
   },
+  nl: {
+    'nav.symboler': 'Symbolen',
+    'nav.kategorier': 'Categorieën',
+    'nav.guider': 'Gidsen',
+    'nav.sovn': 'Slaap',
+    'nav.omOss': 'Over ons',
+    'nav.kontakt': 'Contact',
+    'nav.personvern': 'Privacy',
+    'nav.vilkar': 'Voorwaarden',
+    'nav.journal': 'Droomdagboek',
+    'nav.kalkulatorer': 'Calculators',
+
+    'cta.utforskSymboler': 'Symbolen verkennen',
+    'cta.lesMer': 'Lees meer',
+    'cta.tilbake': 'Terug',
+    'cta.lesGuidene': 'Lees de gidsen',
+
+    'hero.undertittel': 'Ontdek de droomgids',
+    'hero.beskrivelse': 'Zoek in meer dan 200 droomsymbolen — van slangen en de zee tot tanden en vliegen. Gebaseerd op zowel onderzoek als volkstradities.',
+
+    'sok.placeholder': 'Zoek een droomsymbool...',
+
+    'footer.tagline': 'Jouw gids voor dromen en hun betekenis.',
+    'footer.utforsk': 'Verkennen',
+    'footer.populart': 'Populair',
+    'footer.info': 'Info',
+    'footer.copyright': 'Alle rechten voorbehouden.',
+
+    'symbol.tolkningerTittel': 'Veelvoorkomende duidingen',
+    'symbol.tlDr': 'Snelle duiding',
+    'symbol.metaPublisert': 'Gepubliceerd',
+    'symbol.lesetid': 'min leestijd',
+    'symbol.relaterte': 'Verwante droomsymbolen',
+    'symbol.utforskVidere': 'Verder verkennen',
+
+    'sovn.tittel': 'Slaap',
+    'sovn.subtitle': 'Wetenschap, gewoonten en betere nachten — alles wat je over slaap moet weten, op basis van onderzoek.',
+    'sovn.artikler': 'artikelen',
+    'sovn.seksjon': 'De slaapsectie',
+    'sovn.forbindelsen': 'Het verband',
+    'sovn.bridgeTittel': 'Slaap en dromen hangen samen',
+    'sovn.bridgeTekst': 'Dromen ontstaan tijdens de REM-slaap — en je slaapkwaliteit bepaalt rechtstreeks waarover je droomt. Verken meer dan 200 droomsymbolen in onze complete droomgids.',
+    'sovn.bridgeCta': 'Droomsymbolen verkennen',
+
+    'sitemap.alle': 'Alle droomsymbolen',
+    'sitemap.alleSovn': 'Alle slaapartikelen',
+    'sitemap.alleGuider': 'Alle gidsen',
+    'sitemap.alleKategorier': 'Alle categorieën',
+
+    'lang.label': 'Taal',
+    'lang.bytt': 'Taal wijzigen',
+
+    'dato.publisert': 'Gepubliceerd',
+    'dato.oppdatert': 'Bijgewerkt',
+  },
 } as const satisfies Record<Lang, Record<string, string>>;
 
 export type UIKey = keyof typeof ui.nb;

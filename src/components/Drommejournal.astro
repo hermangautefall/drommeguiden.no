@@ -202,6 +202,37 @@ const T: Record<Lang, Record<string, string>> = {
     ingenSymboler: 'Aucun symbole sélectionné',
     fjern: 'Retirer',
   },
+  nl: {
+    nyTittel: 'Een droom noteren',
+    datoLabel: 'Nacht van',
+    tekstLabel: 'Wat heb je gedroomd?',
+    tekstPlaceholder: 'Schrijf zo veel of zo weinig als je wilt. De details die als eerste bovenkomen, zijn vaak de veelzeggendste.',
+    folelseLabel: 'Wat je voelde toen je wakker werd',
+    folelseValg: 'Kies een gevoel',
+    symbolLabel: 'Symbolen in de droom',
+    symbolHjelp: 'Zoek en kies. Je kunt er meerdere toevoegen.',
+    symbolPlaceholder: 'Zoek een symbool …',
+    lagre: 'Opslaan in het dagboek',
+    lagret: 'Opgeslagen',
+    minJournal: 'Mijn droomdagboek',
+    tom: 'Het droomdagboek is nog leeg. Schrijf hierboven je eerste droom op — het kost een minuut, en daar beginnen de patronen.',
+    slett: 'Verwijderen',
+    bekreftSlett: 'Deze notitie verwijderen? Dit kan niet ongedaan worden gemaakt.',
+    monstre: 'Jouw patronen',
+    antall: 'dromen genoteerd',
+    mestBrukte: 'Symbolen waarover je het vaakst droomt',
+    folelsesfordeling: 'Hoe je je voelt bij het wakker worden',
+    forLite: 'Noteer nog een paar dromen en de patronen beginnen hier zichtbaar te worden.',
+    eksport: 'Download je droomdagboek',
+    eksportert: 'Geëxporteerd',
+    eksportHjelp: 'Alles blijft alleen in deze browser staan. Als je je browsergegevens wist, verdwijnt het droomdagboek — download het dus af en toe.',
+    personvern: 'Je droomdagboek wordt alleen in je eigen browser opgeslagen. Er wordt niets naar ons verstuurd en wij kunnen het niet lezen.',
+    tidligere: 'Reflecties van de symboolpagina’s',
+    tidligereHjelp: 'Dit zijn notities die je onderaan afzonderlijke symboolpagina’s hebt opgeslagen. Ze staan hier omdat ze bij de rest horen.',
+    lesMer: 'Lees over het symbool',
+    ingenSymboler: 'Geen symbolen gekozen',
+    fjern: 'Verwijderen',
+  },
 };
 const t = T[lang] ?? T.nb;
 
@@ -236,9 +267,14 @@ const FOLELSER: Record<Lang, { v: string; l: string }[]> = {
     { v: 'sorg', l: 'Tristesse' }, { v: 'frykt', l: 'Peur' }, { v: 'forvirring', l: 'Confusion' },
     { v: 'lettelse', l: 'Soulagement' }, { v: 'sinne', l: 'Colère' }, { v: 'noytral', l: 'Neutre' },
   ],
+  nl: [
+    { v: 'ro', l: 'Rust' }, { v: 'uro', l: 'Onrust' }, { v: 'glede', l: 'Vreugde' },
+    { v: 'sorg', l: 'Verdriet' }, { v: 'frykt', l: 'Angst' }, { v: 'forvirring', l: 'Verwarring' },
+    { v: 'lettelse', l: 'Opluchting' }, { v: 'sinne', l: 'Boosheid' }, { v: 'noytral', l: 'Neutraal' },
+  ],
 };
 const folelser = FOLELSER[lang] ?? FOLELSER.nb;
-const dateLocale: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
+const dateLocale: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL' };
 ---
 
 <div

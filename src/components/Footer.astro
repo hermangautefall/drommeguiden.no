@@ -51,6 +51,12 @@ const popularSlugsByLang: Record<Lang, { slug: string; label: string }[]> = {
     { slug: 'son-ex', label: 'Votre ex' },
     { slug: 'voler', label: 'Voler' },
   ],
+  nl: [
+    { slug: 'slang', label: 'Slang' },
+    { slug: 'tanden-verliezen', label: 'Tanden' },
+    { slug: 'ex', label: 'Je ex' },
+    { slug: 'vliegen', label: 'Vliegen' },
+  ],
 };
 const finnes = finnesSlugger(lang, (popularSlugsByLang[lang] ?? popularSlugsByLang.nb).map((x) => x.slug));
 const popularSlugs = (popularSlugsByLang[lang] ?? popularSlugsByLang.nb).filter((x) => finnes.has(x.slug));
@@ -60,8 +66,8 @@ const drommerBase = pathFor(lang, 'drommer');
 // Ikke lenk til seksjoner som er tomme på dette språket
 const seksjoner = seksjonerMedInnhold(lang);
 
-const azHrefByLang: Record<Lang, string> = { nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/', de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/', fr: '/fr/reves/a-z/' };
-const azLabelByLang: Record<Lang, string> = { nb: 'A til Å', sv: 'A till Ö', da: 'A til Å', de: 'A bis Z', en: 'A to Z', fr: 'A à Z' };
+const azHrefByLang: Record<Lang, string> = { nb: '/drommer/a-til-aa/', sv: '/sv/drommar/a-till-o/', da: '/da/dromme/a-til-aa/', de: '/de/traeume/a-bis-z/', en: '/en/dreams/a-to-z/', fr: '/fr/reves/a-z/', nl: '/nl/dromen/a-z/' };
+const azLabelByLang: Record<Lang, string> = { nb: 'A til Å', sv: 'A till Ö', da: 'A til Å', de: 'A bis Z', en: 'A to Z', fr: 'A à Z', nl: 'A tot Z' };
 
 // Kalkulatorene på dette språket. Kolonnen faller bort hvis listen er tom.
 const kalkulatorer = kalkulatorerFor(lang);

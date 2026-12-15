@@ -23,10 +23,11 @@ const labelsByLang: Record<Lang, { badge: string; title: string }> = {
   de: { badge: 'Traumsymbole', title: 'Verwandte Traumsymbole' },
   en: { badge: 'Dream symbols', title: 'Related dream symbols' },
   fr: { badge: 'Symboles oniriques', title: 'Symboles oniriques associés' },
+  nl: { badge: 'Droomsymbolen', title: 'Verwante droomsymbolen' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
-const singleBadgeByLang: Record<Lang, string> = { nb: 'Drømmesymbol', sv: 'Drömsymbol', da: 'Drømmesymbol', de: 'Traumsymbol', en: 'Dream symbol', fr: 'Symbole onirique' };
+const singleBadgeByLang: Record<Lang, string> = { nb: 'Drømmesymbol', sv: 'Drömsymbol', da: 'Drømmesymbol', de: 'Traumsymbol', en: 'Dream symbol', fr: 'Symbole onirique', nl: 'Droomsymbool' };
 
 ---
 

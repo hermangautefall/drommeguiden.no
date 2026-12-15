@@ -29,6 +29,7 @@ const SAMLING: Record<Lang, string> = {
   de: 'kategorier-de',
   en: 'kategorier-en',
   fr: 'kategorier-fr',
+  nl: 'kategorier-nl',
 };
 
 const BASE = 'https://drommeguiden.no';

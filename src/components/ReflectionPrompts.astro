@@ -106,11 +106,25 @@ const labelsByLang: Record<Lang, {
     delete: 'Supprimer',
     confirmDelete: 'Supprimer cette réflexion ?',
   },
+  nl: {
+    heading: 'De Droomgids raadt aan',
+    intro: 'Dromen geven zelden één eenvoudig antwoord — ze spreken je aan met beelden en gevoelens. Vraag het jezelf af:',
+    q1: 'Welk gevoel bleef er bij je hangen toen je wakker werd?',
+    q2: 'Wat speelt er op dit moment in je leven?',
+    q3: `Heb je vaker over ${displayName} gedroomd?`,
+    placeholder: 'Schrijf hier je reflectie...',
+    save: 'Mijn reflectie opslaan',
+    saved: 'Opgeslagen!',
+    previousTitle: 'Eerdere reflecties',
+    previousEmpty: 'Nog geen opgeslagen reflecties — begin hierboven.',
+    delete: 'Verwijderen',
+    confirmDelete: 'Deze reflectie verwijderen?',
+  },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
 const questions = [labels.q1, labels.q2, labels.q3];
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 ---
 

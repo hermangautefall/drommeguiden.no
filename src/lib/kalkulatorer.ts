@@ -11,7 +11,11 @@ import { supportedLangs, type Lang } from '../i18n/config';
  * faar kalkulator, er det denne typen som skal utvides, og da peker den paa
  * alt som maa fylles.
  */
-export type KalkulatorLang = Exclude<Lang, 'fr'>;
+// Fransk og nederlandsk har ingen kalkulatorsider. De staar utenfor her i
+// stedet for aa faa tomme oppfoeringer i hvert eneste kalkulatorkart:
+// `Exclude` gjoer at spraakdekning.py krever dem der de hoerer hjemme, og
+// ikke der de ikke gjoer det. Tas et av dem inn, maa alle kartene fylles.
+export type KalkulatorLang = Exclude<Lang, 'fr' | 'nl'>;
 
 /**
  * Registeret over kalkulatorer.

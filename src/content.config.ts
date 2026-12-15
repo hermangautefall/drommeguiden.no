@@ -23,6 +23,7 @@ const drommerSchema = z
     nb_slug: z.string().optional(),
     en_slug: z.string().optional(),
     fr_slug: z.string().optional(),
+    nl_slug: z.string().optional(),
     author: z.string().optional(),
     sensitivt: z.boolean().optional(),
     relaterte_sovn: z.array(z.string()).optional(),
@@ -51,6 +52,7 @@ const sovnSchema = z
     nb_slug: z.string().optional(),
     en_slug: z.string().optional(),
     fr_slug: z.string().optional(),
+    nl_slug: z.string().optional(),
     author: z.string().optional(),
     relaterte_sovn: z.array(z.string()).optional(),
     relaterte_drommer: z.array(z.string()).optional(),
@@ -80,6 +82,7 @@ const symbolerSchema = z
     nb_slug: z.string().optional(),
     en_slug: z.string().optional(),
     fr_slug: z.string().optional(),
+    nl_slug: z.string().optional(),
     author: z.string().optional(),
     sensitivt: z.boolean().optional(),
   })
@@ -206,6 +209,26 @@ export const collections = {
   }),
   'symboler-fr': defineCollection({
     loader: glob({ pattern: '**/*.md', base: './src/content/symboler-fr' }),
+    schema: symbolerSchema,
+  }),
+  'drommer-nl': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/drommer-nl' }),
+    schema: drommerSchema,
+  }),
+  'sovn-nl': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/sovn-nl' }),
+    schema: sovnSchema,
+  }),
+  'guider-nl': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/guider-nl' }),
+    schema: looseSchema,
+  }),
+  'kategorier-nl': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/kategorier-nl' }),
+    schema: looseSchema,
+  }),
+  'symboler-nl': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/symboler-nl' }),
     schema: symbolerSchema,
   }),
 };
