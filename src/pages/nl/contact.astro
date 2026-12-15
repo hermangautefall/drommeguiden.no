@@ -1,0 +1,53 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="nl"
+  tittel="Contact"
+  beskrivelse="Een vraag over een droomsymbool, een suggestie voor iets wat we missen of een correctie? Schrijf ons — we lezen alle berichten die we ontvangen."
+  canonicalUrl="https://drommeguiden.no/nl/contact/"
+  alternates={alternatesFor('kontakt')}
+>
+  <div class="static-page">
+    <span class="static-label">Contact</span>
+    <h1 class="static-title">Neem contact met ons op</h1>
+
+    <div class="prose">
+      <p>
+        We horen graag van onze lezers. Of je nu een vraag hebt over een droomsymbool, een symbool wilt voorstellen dat we missen of gewoon een droom wilt delen die je niet loslaat — we lezen alle berichten.
+      </p>
+
+      <p>Schrijf ons op dit adres:</p>
+
+      <p class="kontakt-email">
+        <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>
+      </p>
+
+      <p>
+        We proberen binnen een paar werkdagen te antwoorden. Vermeld gerust het onderwerp van je bericht in het daarvoor bestemde veld, dat helpt ons om je beter te antwoorden.
+      </p>
+
+      <h2>Correcties zijn welkom</h2>
+      <p>
+        Heb je een feitelijke fout gevonden, een onduidelijke passage of een cultureel perspectief dat we verkeerd hebben begrepen? Laat het ons weten. De Droomgids is een levend project, en de kwaliteit ervan hangt af van lezers die ons wijzen op wat er niet klopt.
+      </p>
+
+      <h2>Wat we niet aanbieden</h2>
+      <p>
+        De Droomgids biedt geen persoonlijke duiding van jouw dromen en geen therapeutisch advies. Als je last hebt van terugkerende nachtmerries of slaapproblemen die je dagelijks leven beïnvloeden, raden we je aan dat met je huisarts te bespreken.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

@@ -1,0 +1,73 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="nl"
+  tittel="Gebruiksvoorwaarden"
+  beskrivelse="Gebruiksvoorwaarden van De Droomgids: wat de inhoud wel en niet is, auteursrecht, beperking van aansprakelijkheid en de vermelding van advertenties."
+  canonicalUrl="https://drommeguiden.no/nl/voorwaarden/"
+  alternates={alternatesFor('vilkar')}
+>
+  <div class="static-page">
+    <span class="static-label">Voorwaarden</span>
+    <h1 class="static-title">Gebruiksvoorwaarden</h1>
+
+    <div class="prose">
+      <p>
+        Door drommeguiden.no te gebruiken, ga je akkoord met de onderstaande voorwaarden. Laatst bijgewerkt op 11 september 2026.
+      </p>
+
+      <h2>Wat de inhoud is</h2>
+      <p>
+        De Droomgids is een redactionele bron over dromen en slaap. De inhoud is gebaseerd op psychologische literatuur, slaaponderzoek en cultuurgeschiedenis, en is geschreven om tot nadenken aan te zetten — niet om een definitief antwoord te geven.
+      </p>
+
+      <h2>Wat de inhoud niet is</h2>
+      <p>
+        Wij zijn geen psychologen, geen artsen en geen therapeuten. Niets op de site is medisch, psychologisch of juridisch advies, en het komt niet in de plaats van professionele hulp. Droomduiding is reflectie, geen diagnose.
+      </p>
+      <p>
+        Wij beweren niet dat dromen de toekomst voorspellen. Wanneer we volksgeloof en de Noordse droomtraditie weergeven, doen we dat als cultuurgeschiedenis.
+      </p>
+
+      <h2>Zoek hulp wanneer je die nodig hebt</h2>
+      <p>
+        Als je last hebt van terugkerende nachtmerries, ernstige slaapproblemen of psychische klachten, neem dan contact op met je huisarts. Als je een moeilijke periode doormaakt, kun je bellen met de Luisterlijn op 088 0767 000, dag en nacht bereikbaar. Bij gedachten aan zelfdoding kun je terecht bij 113 Zelfmoordpreventie, gratis op 113.</p>
+
+      <h2>Auteursrecht</h2>
+      <p>
+        De teksten op de site zijn ons eigen werk en mogen niet zonder voorafgaande toestemming worden gekopieerd of opnieuw gepubliceerd. Korte citaten met een duidelijk vermelde bron en een link zijn welkom. De afbeeldingen komen van Pexels en worden bij elk artikel met naam vermeld.
+      </p>
+
+      <h2>Advertenties en partnerlinks</h2>
+      <p>
+        De site wordt gefinancierd met advertenties. Sommige daarvan zijn <strong>partnerlinks</strong>: we ontvangen een commissie als je klikt en iets koopt. Alle advertenties zijn gemarkeerd met het label “Advertentie”, en een aankoop kost jou niet meer dan wanneer je rechtstreeks naar de aanbieder gaat.
+      </p>
+      <p>
+        Dat er een advertentie wordt getoond, is geen redactionele aanbeveling. Wij staan niet in voor de producten en dragen geen verantwoordelijkheid voor afspraken die je met derden maakt.
+      </p>
+
+      <h2>Beperking van aansprakelijkheid</h2>
+      <p>
+        We doen ons best om de inhoud juist en actueel te houden, maar kunnen niet garanderen dat alles op elk moment vrij van fouten is. Je gebruikt de site op eigen risico. Als je een fout vindt, horen we dat graag.
+      </p>
+
+      <h2>Wijzigingen</h2>
+      <p>
+        De voorwaarden kunnen worden bijgewerkt. Belangrijke wijzigingen worden aangegeven met een nieuwe datum bovenaan de pagina.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

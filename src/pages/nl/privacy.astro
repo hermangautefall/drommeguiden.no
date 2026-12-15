@@ -1,0 +1,87 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="nl"
+  tittel="Privacybeleid"
+  beskrivelse="Lees het privacybeleid van De Droomgids: welke gegevens we verzamelen, waarom we dat doen en welke rechten je hebt op grond van de AVG, en hoe je ons bereikt."
+  canonicalUrl="https://drommeguiden.no/nl/privacy/"
+  alternates={alternatesFor('personvern')}
+>
+  <div class="static-page">
+    <span class="static-label">Privacy</span>
+    <h1 class="static-title">Privacybeleid</h1>
+
+    <div class="prose">
+      <p>
+        Dit beleid beschrijft welke informatie drommeguiden.no verzamelt, waarom, en welke rechten je hebt. Laatst bijgewerkt op 11 september 2026.
+      </p>
+
+      <h2>Wie zijn wij</h2>
+      <p>
+        Drommeguiden.no is een redactionele site over dromen en slaap. De site is statisch en heeft geen gebruikersaccounts, geen inlog en geen database met persoonsgegevens.
+      </p>
+
+      <h2>De informatie die we verzamelen</h2>
+      <p>
+        We verzamelen geen naam, geen e-mailadres en geen contactgegevens, tenzij je ons zelf schrijft. Wat we verzamelen, loopt via de externe diensten die hieronder worden beschreven en gaat over het gebruik van de site — niet over jou als persoon.
+      </p>
+      <p>
+        Als je ons per e-mail schrijft, bewaren we je bericht zo lang als nodig is om te antwoorden.
+      </p>
+
+      <h2>De diensten die we gebruiken</h2>
+      <p>
+        <strong>Google Analytics</strong> geeft ons geanonimiseerde statistieken over welke pagina’s worden bekeken. <strong>Google AdSense</strong> toont advertenties en plaatst daarvoor cookies. <strong>Cloudflare</strong> levert de site en plaatst technische cookies die nodig zijn voor de werking en de beveiliging ervan.
+      </p>
+
+      <h2>Advertenties en partnerlinks</h2>
+      <p>
+        De site wordt gefinancierd met advertenties. Naast AdSense tonen we <strong>partnerlinks</strong> (affiliate) — advertenties waarvoor we een commissie ontvangen als je klikt en iets koopt. Ze zijn altijd gemarkeerd met het label “Advertentie” en kosten jou niet meer dan wanneer je rechtstreeks naar de aanbieder gaat.
+      </p>
+      <p>
+        We bevelen deze producten niet redactioneel aan. Dat er een advertentie op de site verschijnt, is geen beoordeling van onze kant.
+      </p>
+
+      <h2>Het droomdagboek</h2>
+      <p>
+        Als je in het <a href="/nl/droomdagboek/">droomdagboek</a> schrijft, wordt de tekst uitsluitend in je eigen browser opgeslagen (localStorage). Er wordt niets naar ons gestuurd, er wordt niets op een server opgeslagen en wij kunnen niet lezen wat je schrijft.
+      </p>
+
+      <h2>Rechtsgrond voor de verwerking</h2>
+      <p>
+        Technische cookies worden gebruikt op grond van het gerechtvaardigd belang om de site te kunnen leveren. Analytische en advertentiecookies worden alleen geplaatst als je toestemming hebt gegeven in de cookiebanner.
+      </p>
+
+      <h2>Je rechten op grond van de AVG</h2>
+      <p>
+        Je hebt het recht om de gegevens over jou in te zien, te laten corrigeren en te laten wissen, het recht om de verwerking te beperken, het recht op gegevensoverdraagbaarheid en het recht van bezwaar. Omdat we buiten eventuele e-mailberichten geen persoonsgegevens over jou bewaren, zal een verzoek meestal daarop betrekking hebben.
+      </p>
+      <p>
+        Je kunt een klacht indienen bij <a href="https://www.datatilsynet.no" target="_blank" rel="noopener">Datatilsynet, de Noorse toezichthouder voor gegevensbescherming</a>, als je vindt dat de verwerking de regels overtreedt.
+      </p>
+
+      <h2>Hoe je je toestemming intrekt</h2>
+      <p>
+        Je kunt je toestemming op elk moment wijzigen of intrekken via de cookie-instellingen van de site, of door de cookies in je browser te verwijderen. Zie de <a href="/nl/cookies/">cookiepagina</a> voor meer details.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Vragen over dit beleid kun je sturen naar <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

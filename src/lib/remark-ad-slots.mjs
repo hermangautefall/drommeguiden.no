@@ -13,7 +13,10 @@ function escapeHtml(s) {
 }
 
 function buildHtml(lang) {
-  const label = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement' }[lang] ?? 'Annonse';
+  // Mangler ogsaa fr. Pluginen er ikke registrert i astro.config.mjs og
+  // kjoerer ikke, saa dette er doed kode — men en kopi som staar feil, blir
+  // staaende feil den dagen noen registrerer den.
+  const label = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement', fr: 'Publicité', nl: 'Advertentie' }[lang] ?? 'Annonse';
   const slotId = 'placeholder';
   const dataAdFormat = 'auto';
   // Push-skriptet utelates når slotId === 'placeholder' (ingen AdSense-

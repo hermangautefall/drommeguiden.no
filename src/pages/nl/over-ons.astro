@@ -1,0 +1,68 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+import { getAuthor } from '../../data/authors';
+
+const author = getAuthor('default');
+const navn = author.navnPerSprak?.nl ?? author.name;
+---
+
+<Base
+  lang="nl"
+  tittel="Over ons"
+  beskrivelse="De Droomgids is er voor jou, als je wakker wordt met een droom in je hoofd. Lees wie we zijn en hoe we op deze site te werk gaan bij droomduiding en slaap."
+  canonicalUrl="https://drommeguiden.no/nl/over-ons/"
+  alternates={alternatesFor('omOss')}
+>
+  <div class="static-page">
+    <span class="static-label">Over ons</span>
+    <h1 class="static-title">Over De Droomgids</h1>
+
+    <div class="prose">
+      <p>
+        De Droomgids is er voor jou, die wakker wordt met een droom in je hoofd en wilt weten wat die kan betekenen. Wij zien dromen als een waardevolle bron van zelfkennis — geen magie en geen waarzeggerij, maar een raam op het onbewuste dat het verdient serieus te worden genomen.
+      </p>
+
+      <h2>Wie er achter de site zitten</h2>
+      <p>De Droomgids wordt geleid en geschreven door <strong>{navn}</strong>.</p>
+
+      <h2>Waarom deze site bestaat</h2>
+      <p>
+        Het meeste wat je over dromen kunt vinden, bestaat uit oppervlakkige woordenlijstjes of uit waarzeggerijsites zonder serieuze basis. Wij vonden dat het onderwerp beter verdient — een serieuze, warme en prettig leesbare bron die niet reduceert en niet mystiek doet. We schrijven omdat dromen bij het menselijk leven horen, omdat ze mensen door de eeuwen heen en in alle culturen hebben gefascineerd, en omdat de beeldtaal van de nacht evenveel respect verdient als de taal van de dag.
+      </p>
+
+      <h2>Hoe we werken aan droomduiding</h2>
+      <p>
+        Als we over droomsymbolen schrijven, combineren we drie bronnen. Het <strong>Noordse erfgoed</strong> geeft ons een lokale symbooltaal, die in internationale droomboeken vaak ontbreekt. De <strong>Jungiaanse psychologie</strong> geeft ons een vocabulaire voor de archetypen van het onbewuste, de persona en het individuatieproces. <strong>Vergelijkende benaderingen vanuit culturen en religies</strong> brengen perspectieven uit de islam, het hindoeïsme, het boeddhisme, inheemse tradities en wereldmythologieën — want dromen zijn nooit een puur lokaal verschijnsel geweest.
+      </p>
+      <p>
+        We vermijden bewust absolute uitspraken. Bij ons lees je nooit “deze droom BETEKENT dat…”; je leest “kan betekenen”, “wordt vaak gezien als” en “vraag jezelf af”. Dromen zijn persoonlijk, en de duiding blijft altijd van jou.
+      </p>
+
+      <h2>Hoe we werken aan slaap</h2>
+      <p>
+        De slaapsectie rust op een andere basis dan de pagina’s over dromen. Daar schrijven we over slaapwetenschap, slaaphygiëne en slaapstoornissen, op basis van peer-reviewed onderzoek, klinische richtlijnen en aanbevelingen van gezondheidsautoriteiten. We geven nooit concreet medisch advies. Slaapproblemen die aanhouden of je belasten, moeten altijd worden beoordeeld door je huisarts of door een slaapspecialist.
+      </p>
+
+      <h2>Wij zijn geen therapeuten</h2>
+      <p>
+        Het is belangrijk dat dit duidelijk is: wij zijn geen psychologen, geen psychiaters, geen therapeuten en geen artsen. De inhoud komt niet in de plaats van professionele gezondheidszorg. Wij bieden <em>reflectie</em>, geen <em>diagnose</em>. Als je worstelt met terugkerende nachtmerries, ernstige slaapproblemen, een trauma of een psychische aandoening, raden we je sterk aan dat te bespreken met je huisarts of met een gekwalificeerde professional.
+      </p>
+
+      <h2>Correcties en feedback</h2>
+      <p>
+        We zijn blij met feedback, correcties en suggesties. Heb je een feitelijke fout gezien, een onduidelijke passage, een symbool dat je mist of een cultureel perspectief dat we verkeerd hebben begrepen? <a href="/nl/contact/">Schrijf ons</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

@@ -1,0 +1,116 @@
+---
+import Base from '../../layouts/Base.astro';
+import Drommejournal from '../../components/Drommejournal.astro';
+import { alternatesFor } from '../../lib/statiske-alternates';
+---
+
+<Base
+  lang="nl"
+  tittel="Droomdagboek"
+  beskrivelse="Een eenvoudig droomdagboek dat je elke ochtend invult. Schrijf je droom op, ontdek de symbolen en zie patronen ontstaan. Alles blijft in je eigen browser."
+  canonicalUrl="https://drommeguiden.no/nl/droomdagboek/"
+  alternates={alternatesFor('journal')}
+>
+  <div class="journal-side">
+    <span class="static-label">Hulpmiddel</span>
+    <h1 class="static-title">Droomdagboek</h1>
+
+    <div class="prose journal-intro">
+      <p>
+        Wat je van een droom onthoudt, vervaagt snel. De eerste minuten na het wakker worden
+        zijn meestal de enige die je hebt — bij het ontbijt is er vaak nog maar een indruk over.
+        Daarom is een dagboek bijhouden het eenvoudigste en meest effectieve wat je kunt doen
+        om je dromen beter te begrijpen: niet omdat het schrijven zelf iets duidt, maar omdat
+        je er iets aan overhoudt om terug te lezen.
+      </p>
+      <p>
+        Wat het dagboek nuttig maakt, is niet één enkele droom. Het is wat terugkomt. Een
+        symbool dat je de eerste keer voor toeval hield, blijkt in twee maanden tijd acht keer
+        te zijn verschenen. Een gevoel dat je met nachtmerries associeert, hoort eigenlijk bij
+        een heel andere soort droom. Patronen die van nacht tot nacht onzichtbaar blijven,
+        worden zichtbaar als je ze onder elkaar zet.
+      </p>
+    </div>
+
+    <Drommejournal lang="nl" />
+
+    <div class="prose journal-rad">
+      <h2>Zo haal je het meeste uit het dagboek</h2>
+      <p>
+        <strong>Schrijf voordat je iets anders doet.</strong> Leg je telefoon weg en blijf
+        liggen. Het droomgeheugen verzwakt snel zodra je aan de dag begint te denken. Als je
+        maar drie trefwoorden hebt, schrijf dan die drie op.
+      </p>
+      <p>
+        <strong>Schrijf in de tegenwoordige tijd.</strong> “Ik sta in een gang en de deur zit
+        op slot” roept meer op dan “ik droomde dat ik in een gang stond”. De tegenwoordige tijd
+        houdt je in de scène, en de details komen makkelijker.
+      </p>
+      <p>
+        <strong>Noteer het gevoel, niet alleen de handeling.</strong> Twee mensen kunnen bijna
+        hetzelfde verloop dromen en om heel verschillende redenen wakker worden. Het gevoel bij
+        het wakker worden is vaak de beste aanwijzing waar de droom over ging — en het is ook
+        het eerste wat je vergeet.
+      </p>
+      <p>
+        <strong>Markeer symbolen, maar duid niet meteen.</strong> Markeren dient om later te
+        kunnen tellen. De duiding kan wachten tot je vijftien notities hebt en iets hebt om te
+        vergelijken.
+      </p>
+      <p>
+        <strong>Schrijf niet elke nacht.</strong> De meeste mensen die een dagelijks dagboek
+        proberen bij te houden, haken binnen twee weken af. Drie ochtenden per week gedurende
+        een halfjaar levert je veel meer op dan vijftien dagen achter elkaar.
+      </p>
+
+      <h2>Privacy en opslag</h2>
+      <p>
+        Het dagboek staat uitsluitend in je browser, in de zogeheten localStorage. Er wordt
+        niets naar ons gestuurd, er wordt niets op een server opgeslagen en wij hebben geen
+        enkele manier om te lezen wat je schrijft. Dat betekent ook dat het dagboek aan precies
+        deze browser op precies dit apparaat is gekoppeld: het volgt je niet naar je mobiel, en
+        het verdwijnt als je de browsergegevens wist of in een privévenster surft. Daarom
+        bestaat de downloadknop — gebruik hem af en toe.
+      </p>
+
+      <h2>Verder lezen</h2>
+      <p>
+        Als je een bepaald symbool nader wilt bekijken, vind je de duidingen onder
+        <a href="/nl/dromen/">droomsymbolen</a>, en ze zijn ook
+        <a href="/nl/categorie/">per thema</a> gesorteerd. Als je niet weet waar je moet
+        beginnen, horen <a href="/nl/dromen/tanden-verliezen/">tanden verliezen</a> en
+        <a href="/nl/dromen/vallen/">vallen</a> bij de dromen die de meeste mensen hebben gehad.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .journal-side {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .static-label {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+  }
+  .static-title {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    color: var(--color-text-heading);
+    margin-bottom: 24px;
+    font-weight: 400;
+  }
+  @media (min-width: 768px) {
+    .static-title { font-size: 44px; }
+  }
+  .journal-intro { margin-bottom: 2.5rem; }
+  .journal-rad { margin-top: 3rem; }
+  .journal-rad h2 { margin-top: 2.5rem; }
+</style>

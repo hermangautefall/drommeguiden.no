@@ -1,3 +1,4 @@
+import type { Lang } from '../i18n/config';
 // Registry over forfattere/avsendere. Frontmatter-feltet `author` peker på
 // en nøkkel her ('default' → redaksjonen). Schema-genereringen i
 // Symbol.astro og Sovn.astro slår opp via getAuthor().
@@ -11,7 +12,7 @@ export interface Author {
   name: string;
   /** Navn per sprak. Bylinen og schema.org skal ikke vise et norsk
    *  redaksjonsnavn pa svenske og engelske sider. */
-  navnPerSprak?: Record<string, string>;
+  navnPerSprak?: Record<Lang, string>;
   url: string;
   /** schema.org-type. Redaksjonen er Organization; enkeltpersoner er Person. */
   type: 'Organization' | 'Person';
@@ -33,6 +34,7 @@ export const authors: Record<string, Author> = {
       de: 'Die Redaktion des Traumdeuters',
       en: 'The Dream Guide editorial team',
       fr: 'La rédaction du Guide des Rêves',
+      nl: 'De redactie van De Droomgids',
     },
     url: '/om-oss/',
     type: 'Organization',

@@ -2,6 +2,8 @@
 // og av remark-ad-slots-pluginen (som injiserer in-content-slotter etter
 // første H2 i drommer/sovn-markdown). Én sannhetskilde for markupen.
 
+import type { Lang } from '../i18n/config';
+
 export interface AdSlotOptions {
   format: 'in-content' | 'bottom' | 'sidebar';
   slotId?: string;
@@ -17,7 +19,11 @@ function escape(s: string): string {
 
 export function adSlotHtml(opts: AdSlotOptions): string {
   const { format, slotId = 'placeholder', dataAdFormat = 'auto', lang = 'nb' } = opts;
-  const labelByLang: Record<string, string> = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement', fr: 'Publicité' };
+  // `Record<Lang, …>`, ikke `Record<string, …>`: med string ser ikke
+  // spraakdekning.py kartet. Etiketten rendres faktisk paa hver symbol- og
+  // soevnside, saa et manglende spraak gir «Annonse» til lesere som ikke
+  // leser norsk.
+  const labelByLang: Record<Lang, string> = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement', fr: 'Publicité', nl: 'Advertentie' };
   const label = labelByLang[lang] ?? labelByLang.nb;
   const isPlaceholder = slotId === 'placeholder';
 

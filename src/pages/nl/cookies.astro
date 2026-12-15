@@ -1,0 +1,66 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="nl"
+  tittel="Cookies"
+  beskrivelse="Hoe De Droomgids cookies gebruikt: de noodzakelijke cookies, de cookies waarvoor jouw toestemming nodig is, en hoe je je keuzes op elk moment kunt wijzigen."
+  canonicalUrl="https://drommeguiden.no/nl/cookies/"
+  alternates={alternatesFor('cookies')}
+>
+  <div class="static-page">
+    <span class="static-label">Cookies</span>
+    <h1 class="static-title">Over cookies</h1>
+
+    <div class="prose">
+      <p>
+        Een cookie is een klein tekstbestand dat een site in je browser opslaat. Sommige zijn nodig om de site zelf te laten werken; andere dienen voor statistieken en advertenties en worden alleen geplaatst als je ja zegt. Laatst bijgewerkt op 11 september 2026.
+      </p>
+
+      <h2>Noodzakelijke cookies</h2>
+      <p>
+        Deze worden geplaatst door <strong>Cloudflare</strong>, dat de site levert, en dienen voor de beveiliging en de werking. Je kunt ze niet weigeren, want de site kan zonder deze cookies niet worden weergegeven. Ze identificeren je niet als persoon.
+      </p>
+
+      <h2>Statistieken</h2>
+      <p>
+        <strong>Google Analytics</strong> vertelt ons welke pagina’s worden gelezen en hoe lang. We gebruiken dat om te bepalen welke onderwerpen we als eerste behandelen. De gegevens zijn geanonimiseerd, en we kunnen niet zien wie de bezoekers zijn.
+      </p>
+
+      <h2>Advertenties</h2>
+      <p>
+        <strong>Google AdSense</strong> plaatst cookies om advertenties te tonen en het effect ervan te meten. Als je toestemming hebt gegeven voor gepersonaliseerde advertenties, kunnen ze ook worden gebruikt om aan te passen wat je te zien krijgt.
+      </p>
+      <p>
+        De partnerlinks (affiliate) op de site gebruiken cookies bij de aanbieder om vast te leggen dat de klik van hier kwam. Dat gebeurt alleen wanneer je op de advertentie klikt, niet wanneer je hem alleen ziet.
+      </p>
+
+      <h2>Het droomdagboek gebruikt geen cookies</h2>
+      <p>
+        Het dagboek slaat op in <code>localStorage</code>, niet in cookies. Dat betekent dat de tekst in je browser blijft en nooit ergens naartoe wordt gestuurd — maar ook dat hij verdwijnt als je de gegevens van je browser wist.
+      </p>
+
+      <h2>Hoe je je keuzes wijzigt</h2>
+      <p>
+        Je kunt je toestemming op elk moment wijzigen via de cookie-instellingen van de site. Je kunt cookies ook blokkeren of verwijderen in de instellingen van je browser. Als je alle cookies blokkeert, werken sommige delen van de site mogelijk niet meer.
+      </p>
+
+      <h2>Vragen</h2>
+      <p>
+        Schrijf naar <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>
