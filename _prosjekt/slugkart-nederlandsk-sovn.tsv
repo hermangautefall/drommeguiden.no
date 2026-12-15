@@ -1,0 +1,51 @@
+# Nederlandske slugger for soevnartikler og guider. Laast naar fila er
+# committet: en endring her er en URL-endring, og den krever redirect.
+# Slugger transkriberes uten diakritiske tegn (ë→e), slik resten av siden gjoer.
+# seksjon<TAB>nb<TAB>nl
+sovn	alkohol-sovn	alcohol-en-slaap
+sovn	angst-sovn	angst-en-slaap
+sovn	astralprosjeksjon	astrale-projectie
+sovn	beroemte-drommer	beroemde-dromen
+sovn	depresjon-sovn	depressie-en-slaap
+sovn	dognrytme	bioritme
+sovn	drommer-og-hjernen	dromen-en-het-brein
+sovn	hva-er-sovn	wat-is-slaap
+sovn	hvit-stoy-sovn	witte-ruis-en-slaap
+sovn	hvorfor-drommer-vi	waarom-dromen-we
+sovn	koffein-sovn	cafeine-en-slaap
+sovn	leggetidsrutine	bedtijdroutine
+sovn	melatonin	melatonine
+sovn	menopause-sovn	overgang-en-slaap
+sovn	norrene-drommesagaer	noordse-droomsagen
+sovn	polyfasisk-sovn	polyfasisch-slapen
+sovn	ptsd-drommer	ptss-en-dromen
+sovn	sorg-sovn	rouw-en-slaap
+sovn	soverom-sovn	slaapkamer-en-slaap
+sovn	sovn-eldre	slaap-bij-ouderen
+sovn	sovn-graviditet	slaap-tijdens-zwangerschap
+sovn	sovn-immunforsvar	slaap-en-immuunsysteem
+sovn	sovnapne	slaapapneu
+sovn	sovnapper	slaapapps
+sovn	sovnbehov	slaapbehoefte
+sovn	sovnfaser	slaapfasen
+sovn	sovnhygiene	slaaphygiene
+sovn	sovnmaske	slaapmasker
+sovn	sovnproblemer	slaapproblemen
+sovn	sovntilskudd	slaapsupplementen
+sovn	tenaring-sovn	slaap-bij-tieners
+sovn	trening-sovn	sporten-en-slaap
+sovn	vektet-teppe	verzwaringsdeken
+guider	barn-og-drommer	kinderen-en-dromen
+guider	drommejournalen	droomdagboek-bijhouden
+guider	drommer-om-avdode	dromen-over-overledenen
+guider	falsk-oppvakning	valse-ontwaking
+guider	farger-i-drommer	kleuren-in-dromen
+guider	gjentakende-drommer	terugkerende-dromen
+guider	hva-er-drommer	wat-zijn-dromen
+guider	lucid-dromming	lucide-dromen
+guider	mareritt	nachtmerries
+guider	nattskrekk	nachtangst
+guider	norske-drommesymboler	noorse-droomsymbolen
+guider	profetiske-drommer	profetische-dromen
+guider	sovnparalyse	slaapverlamming
+guider	stress-og-drommer	stress-en-dromen

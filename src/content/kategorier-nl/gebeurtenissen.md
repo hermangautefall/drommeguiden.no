@@ -3,7 +3,7 @@ tittel: "Dromen over gebeurtenissen: duidingen en symbolen"
 slug: gebeurtenissen
 nb_slug: hendelser
 nl_slug: gebeurtenissen
-kortbeskrivelse: "Heb je gedroomd over vallen, vliegen of verdrinken? Gebeurtenissen in dromen weerspiegelen vaak innerlijke processen en sterke emoties. Ontdek wat ze kunnen betekenen."
+kortbeskrivelse: "Heb je gedroomd over vallen, vliegen of verdrinken? Gebeurtenissen in dromen weerspiegelen vaak innerlijke processen en emoties. Ontdek wat ze kunnen betekenen."
 ikonfil: "hendelser.svg"
 emoji: "⚡"
 antall_symboler: 43

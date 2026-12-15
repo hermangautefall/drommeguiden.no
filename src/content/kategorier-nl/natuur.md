@@ -3,7 +3,7 @@ tittel: "Dromen over natuurverschijnselen: duidingen en symbolen"
 slug: natuur
 nb_slug: natur
 nl_slug: natuur
-kortbeskrivelse: "Heb je gedroomd over de natuur? Storm, vuur, regen en bergen in dromen weerspiegelen vaak krachtige gevoelens en innerlijke processen. Ontdek wat ze kunnen betekenen."
+kortbeskrivelse: "Heb je gedroomd over de natuur? Storm, vuur, regen en bergen in dromen weerspiegelen vaak krachtige gevoelens en innerlijke processen. Ontdek wat ze betekenen."
 ikonfil: "natur.svg"
 emoji: "🌿"
 antall_symboler: 27

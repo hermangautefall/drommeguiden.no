@@ -66,6 +66,20 @@ SPRAAK = {
         'krisenavn': '3114',
         'forbudte': (),
     },
+    'nl': {
+        'kilder': 'kilder-nederlandsk.tsv',
+        'slugkart': 'slugkart-nederlandsk-sovn.tsv',
+        'kolonner': ('sek', 'nb', 'maal'),
+        'kriselenke': 'https://www.113.nl/',
+        'krisenavn': '113 Zelfmoordpreventie',
+        # Nederlandsk forbyr ogsaa danske og svenske myndigheter, ikke bare
+        # norske. Tre utgaver finnes alt, og en oversetter som leser den
+        # danske teksten arver dens kilder like lett som dansk arvet de norske.
+        'forbudte': NORSKE_MYNDIGHETER + (
+            'sundhed.dk', 'sst.dk', 'lex.dk', '1177.se', 'livslinien.dk',
+            'psykiatrifonden.dk', 'laegemiddelstyrelsen.dk', 'pro.medicin.dk',
+        ),
+    },
     'da': {
         'kilder': 'kilder-dansk.tsv',
         'slugkart': 'slugkart-dansk-guider-sovn.tsv',
@@ -186,6 +200,12 @@ if __name__ == '__main__':
     else:
         filer = sorted((ROT / 'src' / 'content' / f'sovn-{LANG}').glob('*.md')) \
               + sorted((ROT / 'src' / 'content' / f'guider-{LANG}').glob('*.md'))
+        # En port som staar aapen naar ingen gaar gjennom den, er ikke en port.
+        # Uten dette melder den «0 filer: HARD 0» og avslutter med 0 — som ser
+        # ut som bestaatt. norvagismer.py har samme vern, og av samme grunn:
+        # feilen ble oppdaget etter en hel runde der korpuset ble trodd rent.
+        if not filer:
+            sys.exit(f'  fant ingen filer i sovn-{LANG}/ eller guider-{LANG}/')
 
     n_hard = n_myk = 0
     for f in filer:
