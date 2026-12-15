@@ -4,7 +4,7 @@ slug: slang
 nb_slug: slange
 nl_slug: slang
 kategori: dieren
-kortbeskrivelse: "Gedroomd over een slang of meerdere slangen? Het beeld roept angst op, maar de slang is ook een krachtig symbool van verandering. Dit zijn de gangbare duidingen."
+kortbeskrivelse: "Gedroomd over een slang? Het beeld roept angst op, maar de slang is ook een krachtig symbool van verandering. Dit zijn de gangbare duidingen."
 relaterte:
   - spin
   - wolf

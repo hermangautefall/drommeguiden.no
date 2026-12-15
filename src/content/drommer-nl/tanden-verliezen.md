@@ -4,7 +4,7 @@ slug: tanden-verliezen
 nb_slug: tann
 nl_slug: tanden-verliezen
 kategori: lichaam
-kortbeskrivelse: "Alle zoekopdrachten gaan over tanden verliezen, dus daar gaat deze pagina over. De droom komt heel vaak voor en heeft een cultuurgeschiedenis en een lichamelijke kant."
+kortbeskrivelse: "Tanden verliezen in een droom komt heel vaak voor. De droom heeft een lange cultuurgeschiedenis én een lichamelijke kant. Hier lees je wat hij kan betekenen."
 relaterte:
   - naakt-zijn
   - spiegel

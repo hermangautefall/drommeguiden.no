@@ -207,6 +207,56 @@ def indre_kart(objekt: str) -> list[str]:
     return ut
 
 
+def utypede_kart(tekst: str) -> list[tuple[int, set[str]]]:
+    """Objektlitteraler med spraaknoekler, UTEN typeannotasjon.
+
+    `sitemap-integration.mjs` er ren JavaScript og har ingen `Record<Lang, …>`
+    noe sted. Den hadde `const SPRAAK = ['nb','sv','da','de','en','fr']` og et
+    dusin kart med spraaknoekler — alle usynlige for de to andre modusene her.
+    Resultatet var at nederlandsk ble bygd, men ikke kom i sitemapen i det
+    hele tatt: 43 sider som Google ikke fikk vite om.
+
+    Kravet om minst tre spraaknoekler holder vanlige objekter ute. Et kart med
+    bare `nb` og `en` er som regel noe annet, og meldes heller ikke.
+    """
+    ut = []
+    spraak = set(SPRAAK)
+    for m in re.finditer(r'\{', tekst):
+        # Klammen maa aapne en VERDI, ikke en blokk. Uten dette leste skannet
+        # funksjonskroppen i remark-ad-slots.mjs som et objektliteral og fant
+        # «noeklene» da, en og sv inne i den. En `)` foran klammen betyr
+        # funksjon, if eller for; `=` foran betyr tilordning (og `=>` ender
+        # paa `>`, saa pilfunksjoner faller ut av seg selv).
+        foer = tekst[:m.start()].rstrip()
+        if not foer or foer[-1] not in '=,:[(':
+            continue
+        # Finn den lukkende klammen for akkurat denne.
+        dybde, j, n = 0, m.start(), len(tekst)
+        while j < n:
+            c = tekst[j]
+            if c in '\'"`':
+                k = j + 1
+                while k < n and tekst[k] != c:
+                    if tekst[k] == '\\':
+                        k += 1
+                    k += 1
+                j = k + 1
+                continue
+            if c == '{':
+                dybde += 1
+            elif c == '}':
+                dybde -= 1
+                if dybde == 0:
+                    break
+            j += 1
+        if j >= n:
+            continue
+        noekler = toppnivaa_noekler(tekst[m.start():j + 1])
+        if len(noekler & spraak) >= 3 and not (noekler - spraak):
+            ut.append((m.start(), noekler))
+    return ut
+
+
 def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
     rot = pathlib.Path(__file__).resolve().parents[2]
     funn = []
@@ -220,6 +270,12 @@ def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
                 apn = apnende_klamme(tekst, m.start())
                 if apn is not None:
                     treff.append((m, tekst[apn:m.start() + 1]))
+            if fil.suffix == '.mjs' or fil.suffix == '.js':
+                for pos, noekler in utypede_kart(tekst):
+                    mangler = [s for s in maal if s not in noekler]
+                    if mangler:
+                        funn.append((str(fil.relative_to(rot)),
+                                     tekst[:pos].count('\n') + 1, mangler))
             for m, objekt in treff:
                 if objekt is None:
                     continue

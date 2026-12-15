@@ -58,6 +58,33 @@ den skal være den norske sluggen, uendret.
 
 ---
 
+## Lenker til seksjoner som ennå ikke er oversatt
+
+**Behold lenken. Ikke skriv om setningen for å unngå den.**
+
+Alle slugger er låst på forhånd, nettopp for dette: en lenke til
+`/nl/gidsen/nachtmerries/` er riktig i det den skrives, selv om artikkelen
+skrives neste uke. Sluggen kommer ikke til å endre seg.
+
+Rekkefølgen er lagt opp så dette sjelden oppstår: kategoriene er ferdige,
+søvnartiklene og guidene skrives før de resterende symbolsidene. Møter du
+likevel en lenke til noe som ikke finnes ennå, slå opp sluggen i
+`slugkart-nederlandsk.tsv` eller `slugkart-nederlandsk-sovn.tsv` og bruk den.
+
+Står sluggen ikke i noe slugkart, da — og bare da — skriver du setningen om
+uten lenke, og melder fra i rapporten hvilken det gjaldt.
+
+Pulje 1 av symbolsidene ble skrevet før denne regelen fantes og mangler ti
+slike lenker. De legges tilbake i en egen runde.
+
+## Typografi
+
+Nederlandsk bruker rette anførselstegn `"…"` i brødtekst. Boktitler i
+`*kursiv*`. Ikke franske `«…»`, ikke tyske `„…"`, og ingen ikke-brytende
+mellomrom foran kolon eller spørsmålstegn — det er fransk, ikke nederlandsk.
+
+---
+
 ## Kilder
 
 **Velg fra `_prosjekt/kilder-nederlandsk.tsv`. Konstruer aldri en URL.**
