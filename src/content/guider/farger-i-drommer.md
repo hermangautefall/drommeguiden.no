@@ -10,7 +10,7 @@ oppdatert: 2026-06-13
 en_slug: colours-in-dreams
 ---
 
-De fleste drømmer i farger — men legger ikke alltid merke til det. Det er først når en farge er spesielt intens, uvanlig eller gjentakende at den tvinger seg frem i bevisstheten: en knallrød dør, et himmelblt hav, en hvit skikkelse i mørket. Når fargen setter seg fast i minnet, er det sjelden tilfeldig.
+De fleste drømmer i farger — men legger ikke alltid merke til det. Det er først når en farge er spesielt intens, uvanlig eller gjentakende at den tvinger seg frem i bevisstheten: en knallrød dør, et himmelblått hav, en hvit skikkelse i mørket. Når fargen setter seg fast i minnet, er det sjelden tilfeldig.
 
 Farger i drømmene opererer i et symbolspråk som er både kulturelt betinget og dypt menneskelig. Noen fargeassosiasjoner er tilnærmet universale; andre varierer mellom kulturer. Her er en gjennomgang av de viktigste.
 
@@ -42,7 +42,7 @@ Gul er intellektets og solens farge — lys, varme, tenkning og energi. En klar 
 
 Hvit er drømmenes renhetsfarge og overgangsfargen. I vestlig tradisjon er hvit knyttet til renhet, uskyld og ro. Men hvit er også grensefargenes farge — en hvit skikkelse er ikke nødvendigvis trygg, og hvitt lys representerer gjerne overgangen mellom tilstander.
 
-Å drømme om en hvit rom eller et hvitt landskap kan bety tomhet og mulighet — et tomt lerret der noe nytt kan begynne.
+Å drømme om et hvitt rom eller et hvitt landskap kan bety tomhet og mulighet — et tomt lerret der noe nytt kan begynne.
 
 ## Svart
 

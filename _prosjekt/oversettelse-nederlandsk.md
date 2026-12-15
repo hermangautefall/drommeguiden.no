@@ -98,6 +98,23 @@ danske arbeidet. Du skal altså skrive dem, ikke oversette dem.
 **I alle andre artikler: ingen telefonnumre.** Symbolsidene får notisen fra
 `sensitivt.ts` via `sensitivt: true`.
 
+## To slugger som lover mer enn de holder
+
+Slugkartet mapper to norske symboler til nederlandske ord som ikke betyr det
+samme. Sluggene er låst og skal brukes, men **artikkelen må forklare
+forskjellen**, ellers lover URL-en noe teksten ikke leverer:
+
+- `nisse` → **`kabouter`**. En nisse er en gårdsvette som bor på tunet,
+  hjelpsom hvis den respekteres og hevngjerrig ellers. Den nederlandske
+  kabouter er en skogsvette. Den er det nærmeste man kommer, men den er ikke
+  det samme — og nissen er verken Sinterklaas eller julemannen.
+- `stavkirke` → **`staafkerk`**. Ordet finnes på nederlandsk, men bygningstypen
+  er ukjent for de fleste lesere. Forklar at *stav* betyr stolpe, at kirkene er
+  middelalderske og av tre, og at bare noen titalls står igjen.
+
+Guideartikkelen `noorse-droomsymbolen` forklarer begge deler allerede. Når
+symbolsidene skrives, skal de gjøre det samme — og lenke dit.
+
 ## Typografi
 
 Nederlandsk bruker rette anførselstegn `"…"` i brødtekst. Boktitler i
