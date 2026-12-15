@@ -1,0 +1,125 @@
+# Verifiserte nederlandske kilder for soevnartikler og guider (47 emner).
+#
+# Format, tabulatorseparert:  URL<TAB>emner<TAB>etikett
+#   emner   = mellomromsseparerte stikkord (artikkel-slugs) som sier hvilke artikler
+#             kilden passer til
+#   etikett = kildens navn slik det skal staa i teksten
+#
+# REGLER
+# 1. URL-er skal ALDRI konstrueres eller gjettes. Velg fra denne tabellen.
+#    Hver URL her er funnet ved soek eller navigering, aapnet, lest og sjekket mot
+#    emnet den foeres opp under, og svarte 200 med curl den 15. desember 2026.
+#    Under arbeidet ble flere adresser fra soek avvist: en NEMO-side som viste seg
+#    aa vaere 404, en Madoc-artikkel som ikke handler om dromer, og to Thuisarts-sider
+#    som blokkerte. Se rapporten fra oppgaven.
+# 2. Norske helsemyndigheter og oppslagsverk er FORBUDT i den nederlandske utgaven:
+#    nhi.no, helsenorge.no, fhi.no, helsedirektoratet.no, legemiddelhandboka.no,
+#    helsebiblioteket.no, snl.no, ndla.no, kognitiv.no, nkvts.no, bufdir.no.
+#    Det samme gjelder danske (sundhed.dk, sst.dk, lex.dk) og svenske (1177.se).
+#    (Den danske utgaven sendte 79 lenker til norske myndigheter. Ikke gjenta det.)
+# 3. Internasjonale fagtidsskrifter er tillatt der emnet er forskning.
+# 4. Rader merket 'nettleser-verifisert' ligger bak en bot-sjekk (Anubis/reCAPTCHA)
+#    som curl ikke kommer forbi; innholdet er lest i nettleser. Rader merket
+#    'verifisert via WebFetch' er lest med WebFetch fordi curl kun faar en JS-sjekk.
+#    Statuskoden er likevel 200.
+# 5. Thuisarts.nl returnerer av og til 403 ved raske etterfoelgende kall. Det er
+#    ikke at siden mangler; sjekk i nettleser foer du fjerner en rad.
+#
+# Emner uten egen nederlandsk kilde staar i oppgaverapporten, ikke her.
+#
+# Innholdssjekket 15. desember 2026, ikke bare statuskode: en side kan svare
+# 200 og likevel si «Pagina niet gevonden». Seks rader ga utslag, alle falske
+# eller kjente:
+#   - Trimbos (2), IJoDR, PMC: bot-sjekk foran innholdet. Lest i nettleser.
+#   - Farmacotherapeutisch Kompas og Ensie: treffet kom fra teksten i
+#     soekefeltet paa sida, ikke fra en feilside. Begge er ekte og aapnet.
+#
+# To kilder er med vilje smalt avgrenset:
+#   - skepsis.nl staar bare paa profetiske-drommer. Det er en
+#     skeptikerorganisasjon, ikke en noeytral instans — og nettopp derfor
+#     riktig der, men ingen andre steder.
+#   - ensie.nl/droom-lexicon er G. Sengers droemmeleksikon fra 1985, et
+#     populaert oppslagsverk. Det staar bare paa kulturelle og definitoriske
+#     emner, aldri som belegg for en helsepaastand.
+https://www.thuisarts.nl/slecht-slapen/ik-wil-beter-slapen-slaapadviezen	sovnhygiene leggetidsrutine sovnproblemer koffein-sovn alkohol-sovn melatonin dognrytme sovnbehov	Thuisarts.nl — Ik wil beter slapen: slaapadviezen
+https://www.thuisarts.nl/slecht-slapen/ik-slaap-slecht-wat-kan-zijn	sovnproblemer sovnbehov depresjon-sovn angst-sovn koffein-sovn alkohol-sovn	Thuisarts.nl — Ik slaap slecht. Wat kan het zijn?
+https://www.thuisarts.nl/slecht-slapen/ik-blijf-slecht-slapen-en-kies-behandeling	sovnproblemer sovnhygiene	Thuisarts.nl — Ik blijf slecht slapen en kies een behandeling
+https://www.thuisarts.nl/slecht-slapen/ik-ga-slaapdagboek-invullen-om-te-zien-hoeveel-ik-slaap	sovnapper sovnproblemer	Thuisarts.nl — Ik ga een slaapdagboek invullen
+https://www.thuisarts.nl/slecht-slapen/ik-wil-misschien-slaappillen-gaan-slikken	sovntilskudd melatonin sovnproblemer sovn-graviditet sovn-eldre	Thuisarts.nl — Ik wil misschien slaappillen gaan slikken
+https://www.thuisarts.nl/slaapapneu/ik-denk-dat-ik-slaap-apneu-heb	sovnapne menopause-sovn	Thuisarts.nl — Ik denk dat ik slaap-apneu heb
+https://www.thuisarts.nl/slaapapneu/ik-heb-slaap-apneu-en-wil-behandeling-kiezen	sovnapne alkohol-sovn	Thuisarts.nl — Ik heb slaap-apneu en wil een behandeling kiezen
+https://www.thuisarts.nl/overgang/ik-ben-in-overgang-en-heb-opvliegers	menopause-sovn	Thuisarts.nl — Ik ben in de overgang en heb opvliegers, wat helpt?
+https://www.thuisarts.nl/jetlag/ik-ga-verre-reis-maken-en-wil-geen-problemen-met-slapen-jetlag	melatonin dognrytme	Thuisarts.nl — Jetlag: geen problemen met slapen na een verre reis
+https://www.thuisarts.nl/posttraumatische-stress-stoornis/ik-heb-posttraumatische-stress-stoornis	ptsd-drommer mareritt	Thuisarts.nl — Ik heb PTSS
+https://www.thuisarts.nl/ptss-post-traumatische-stress-stoornis/heeft-mijn-kind-ptss	ptsd-drommer mareritt barn-og-drommer	Thuisarts.nl — Heeft mijn kind PTSS?
+https://www.thuisarts.nl/rouw/ik-rouw	sorg-sovn	Thuisarts.nl — Ik rouw
+https://www.thuisarts.nl/somberheid/ik-voel-me-somber	depresjon-sovn	Thuisarts.nl — Ik voel me somber, wat kan mij helpen?
+https://www.thuisarts.nl/narcolepsie/ik-heb-narcolepsie	sovnparalyse	Thuisarts.nl — Heb ik narcolepsie? (verlamming bij inslapen/wakker worden)
+https://www.hersenstichting.nl/de-hersenen/gezonde-hersenen/slaap/	hva-er-sovn sovnfaser sovnbehov leggetidsrutine sovnhygiene soverom-sovn koffein-sovn alkohol-sovn hvorfor-drommer-vi drommer-og-hjernen	Hersenstichting — Slaap
+https://www.hersenstichting.nl/de-hersenen/gezonde-hersenen/slaap/slaapcyclus/	sovnfaser hva-er-sovn drommer-og-hjernen	Hersenstichting — Slaapcyclus: dit zijn de 4 fases
+https://www.hersenstichting.nl/de-hersenen/gezonde-hersenen/slaap/slaaptips/	leggetidsrutine sovnhygiene koffein-sovn alkohol-sovn	Hersenstichting — Slaaptips
+https://www.hersenstichting.nl/veelgestelde-vragen-over-slaap/	drommer-og-hjernen sovnapper vektet-teppe sovnmaske sovnfaser	Hersenstichting — Veelgestelde vragen over slaap
+https://www.hersenstichting.nl/slaapchallenge/dromen/	drommejournalen hvorfor-drommer-vi drommer-og-hjernen stress-og-drommer mareritt	Hersenstichting — SlaapChallenge: Dromen
+https://www.hersenstichting.nl/artikelen/alles-over-de-biologische-klok/	dognrytme melatonin sovn-immunforsvar	Hersenstichting — Alles over de biologische klok
+https://www.hersenstichting.nl/de-hersenen/gezonde-hersenen/slaap/slaap-en-jongeren/	tenaring-sovn	Hersenstichting — Slaap en jongeren
+https://www.hersenstichting.nl/de-hersenen/gezonde-hersenen/bewegen/	trening-sovn	Hersenstichting — Bewegen en je hersenen
+https://www.hersenstichting.nl/de-hersenen/gezonde-hersenen/ontspanning/	stress-og-drommer angst-sovn leggetidsrutine	Hersenstichting — Stress en ontspanning
+https://www.hersenstichting.nl/nieuws/geef-slaap-een-vaste-plek-in-de-aanpak-van-mentale-gezondheid	depresjon-sovn angst-sovn	Hersenstichting — Slaap en mentale gezondheid
+https://www.hersenstichting.nl/hersenaandoeningen/depressie/	depresjon-sovn	Hersenstichting — Wat is een depressie?
+https://www.hersenstichting.nl/hersenaandoeningen/ptss/	ptsd-drommer mareritt	Hersenstichting — Wat is een posttraumatische stressstoornis?
+https://www.hersenstichting.nl/hersenaandoeningen/slaapstoornissen/	sovnproblemer sovnapne	Hersenstichting — Wat zijn slaapstoornissen?
+https://www.hersenstichting.nl/artikelen/tips-voor-goed-slapen-tijdens-warme-nachten/	soverom-sovn sovnhygiene	Hersenstichting — Tips voor goed slapen tijdens warme nachten
+https://www.hersenstichting.nl/gevolgen-van-een-hersenaandoening/slaapproblemen-na-een-hersenaandoening/	sovnmaske soverom-sovn	Hersenstichting — Slaapproblemen na een hersenaandoening (oordopjes, slaapmasker)
+https://www.hersenstichting.nl/nieuws/zin-en-onzin-van-slaaphulpmiddelen/	sovntilskudd melatonin sovnapper	Hersenstichting — Zin en onzin van slaaphulpmiddelen
+https://www.hersenstichting.nl/nieuws/volwassenen-geven-het-slechte-slaapvoorbeeld/	koffein-sovn alkohol-sovn	Hersenstichting — Volwassenen geven het slechte slaapvoorbeeld
+# nettleser-verifisert (curl faar bot-sjekk)
+https://www.trimbos.nl/kennis/alcohol/alcohol-en-lichamelijke-gezondheid/alcohol-en-slaap/	alkohol-sovn	Trimbos-instituut — Alcohol en slaap
+# nettleser-verifisert (curl faar bot-sjekk)
+https://www.trimbos.nl/kennis/ouderenpsychiatrie-nkop/slaapstoornissen-ouderen/	sovn-eldre sovnproblemer	Trimbos-instituut — Slaapstoornissen bij ouderen
+https://www.mentaalvitaal.nl/problemen-oplossen/slapeloosheid	sovnproblemer alkohol-sovn koffein-sovn	Mentaal Vitaal (Trimbos-instituut) — Slecht slapen
+https://www.mentaalvitaal.nl/omgaan-met/stress	stress-og-drommer	Mentaal Vitaal (Trimbos-instituut) — Stress
+# verifisert via WebFetch (curl faar JS-sjekk)
+https://www.farmacotherapeutischkompas.nl/bladeren/preparaatteksten/m/melatonine	melatonin sovntilskudd sovn-graviditet sovn-eldre	Farmacotherapeutisch Kompas — Melatonine
+# verifisert via WebFetch (curl faar JS-sjekk)
+https://www.farmacotherapeutischkompas.nl/bladeren/indicatieteksten/slapeloosheid	sovnproblemer sovntilskudd melatonin	Farmacotherapeutisch Kompas — Slapeloosheid
+https://www.apotheek.nl/medicijnen/melatonine	melatonin sovntilskudd sovn-graviditet	Apotheek.nl — Melatonine
+https://www.apotheek.nl/klachten-ziektes/slapeloosheid	sovnproblemer sovntilskudd alkohol-sovn	Apotheek.nl — Slapeloosheid
+https://www.voedingscentrum.nl/encyclopedie/cafeine.aspx	koffein-sovn	Voedingscentrum — Cafeïne
+https://www.knov.nl/actueel/nieuws/nieuwsbericht/slaaphouding-tijdens-de-zwangerschap	sovn-graviditet	KNOV (Koninklijke Nederlandse Organisatie van Verloskundigen) — Slaaphouding tijdens de zwangerschap
+https://www.nji.nl/kennis/ontwikkeling/puber-lichamelijk-slapen	tenaring-sovn	Nederlands Jeugdinstituut — Puber: lichamelijk, slapen
+https://www.nji.nl/kennis/angst/angst-verschillende-ontwikkelingsfasen	barn-og-drommer mareritt nattskrekk	Nederlands Jeugdinstituut — Angst in de verschillende ontwikkelingsfasen
+https://www.rivm.nl/publicaties/schermgebruik-blauw-licht-en-slaap	leggetidsrutine sovnhygiene tenaring-sovn	RIVM — Schermgebruik, blauw licht en slaap
+https://www.rivm.nl/ggd-richtlijn-mmk-omgevingsgeluid/gezondheidseffecten-geluid/effecten-op-slaap	soverom-sovn hvit-stoy-sovn	RIVM — Effecten van omgevingsgeluid op de slaap
+https://www.nemokennislink.nl/publicaties/hoeveel-slaap-heb-je-nodig/	sovnbehov sovn-eldre tenaring-sovn hva-er-sovn	NEMO Kennislink — Hoeveel slaap heb ik nodig?
+https://www.nemokennislink.nl/publicaties/hoe-goed-meet-een-smartwach-je-slaap/	sovnapper sovnfaser	NEMO Kennislink — Hoe goed meet een smartwatch je slaap?
+https://www.nemokennislink.nl/publicaties/hoe-kom-je-van-je-nachtmerries-af/	mareritt gjentakende-drommer ptsd-drommer	NEMO Kennislink — Hoe kom je van je nachtmerries af?
+https://www.nemokennislink.nl/publicaties/wat-dromen-echt-over-je-zeggen/	hva-er-drommer drommejournalen gjentakende-drommer hvorfor-drommer-vi	NEMO Kennislink — Wat dromen echt over je zeggen
+https://www.nemokennislink.nl/publicaties/wat-kan-je-leren-van-een-droomdagboek/	drommejournalen	NEMO Kennislink — Wat kan je leren van een droomdagboek?
+https://www.nemokennislink.nl/publicaties/hoe-interpreteerden-we-dromen-door-de-jaren-heen/	hva-er-drommer norske-drommesymboler profetiske-drommer beroemte-drommer	NEMO Kennislink — Hoe interpreteerden we dromen door de jaren heen?
+https://www.nemokennislink.nl/publicaties/droomt-iedereen-in-kleur/	farger-i-drommer	NEMO Kennislink — Droomt iedereen in kleur?
+https://www.nemokennislink.nl/publicaties/nachtangsten-lijken-enger-dan-ze-voor-kinderen-zijn/	nattskrekk barn-og-drommer	NEMO Kennislink — Nachtangsten lijken enger dan ze voor kinderen zijn
+https://www.nemokennislink.nl/publicaties/slideshow-van-baby-tot-bejaarde-dromen-veranderen-mee/	barn-og-drommer hva-er-drommer	NEMO Kennislink — Van baby tot bejaarde; dromen veranderen mee
+https://www.ru.nl/en/services/recharge/overview/why-are-we-sleeping-and-dreaming-six-insights-from-science	hvorfor-drommer-vi drommer-og-hjernen hva-er-sovn sovnfaser	Radboud Universiteit — Why are we sleeping and dreaming? Six insights from science
+https://www.ru.nl/en/donders-institute/news/why-we-sleep-insights-from-current-research	polyfasisk-sovn hva-er-sovn	Donders Instituut (Radboud) — Why we sleep: insights from current research
+https://www.ru.nl/en/services/recharge/overview/lifes-big-questions-why-do-we-dream	hvorfor-drommer-vi hva-er-drommer	Radboud Universiteit — Life’s Big Questions: Why do we dream?
+https://www.ru.nl/en/services/recharge/overview/do-you-still-remember-what-you-dreamed-about-last-night	drommejournalen	Radboud Universiteit — Do you still remember what you dreamed about last night?
+https://blog.donders.ru.nl/lucide-dromen-wanneer-dromen-en-realiteit-botsen/	lucid-dromming	Donders Wonders (Radboud) — Lucide dromen: wanneer dromen en realiteit botsen
+https://blog.donders.ru.nl/mentaal-bezoek-in-de-nacht/	sovnparalyse astralprosjeksjon	Donders Wonders (Radboud) — Nachtelijke bezoekers in je hoofd
+https://blog.donders.ru.nl/?p=9722	drommejournalen drommer-og-hjernen	Donders Wonders (Radboud) — Waarom vergeten we onze dromen?
+https://www.sg.uu.nl/artikelen/2025/07/regisseur-van-je-eigen-droom	lucid-dromming mareritt	Universiteit Utrecht (Studium Generale) — Regisseur van je eigen droom
+https://www.sg.uu.nl/artikelen/2025/10/waarom-zijn-onze-dromen-zo-raar	hva-er-drommer hvorfor-drommer-vi mareritt	Universiteit Utrecht (Studium Generale) — Waarom zijn onze dromen zo raar?
+https://www.sg.uu.nl/artikelen/2025/07/hoe-we-de-betekenis-van-dromen-steeds-opnieuw-uitvinden	beroemte-drommer profetiske-drommer norske-drommesymboler hva-er-drommer	Universiteit Utrecht (Studium Generale) — Hoe we de betekenis van dromen steeds opnieuw uitvinden
+https://www.kempenhaeghe.nl/begrippenlijst/slaapverlamming	sovnparalyse	Kempenhaeghe — Slaapverlamming: symptomen en oorzaken
+https://skepsis.nl/paranormaal/	profetiske-drommer	Stichting Skepsis — Paranormale verschijnselen en parapsychologie (precognitie)
+https://www.ensie.nl/droom-lexicon	norske-drommesymboler hva-er-drommer	Ensie — Droom lexicon
+https://periodicos.ufpb.br/index.php/scandia/article/view/41280	norrene-drommesagaer	Scandia: Journal of Medieval Norse Studies — The discourse of dreams in medieval saga writing
+# nettleser-verifisert (curl faar bot-sjekk)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12477129/	astralprosjeksjon lucid-dromming	Frontiers in Psychology (2025) — Distinguishing out-of-body experiences from lucid dreaming
+# nettleser-verifisert (curl faar bot-sjekk)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8020694	sovnparalyse falsk-oppvakning lucid-dromming	Journal of Clinical Sleep Medicine (2021) — Sleep paralysis and false awakenings: a spectral EEG analysis
+# nettleser-verifisert (curl faar bot-sjekk)
+https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/view/28117	drommer-om-avdode	International Journal of Dream Research (2016) — Dreams of the deceased: can themes be reliability coded?
+https://www.nature.com/articles/s41577-019-0190-z	sovn-immunforsvar	Nature Reviews Immunology (2019) — Sleep and inflammation: partners in sickness and in health
+# nettleser-verifisert (curl faar bot-sjekk)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7970589	vektet-teppe	Journal of Clinical Sleep Medicine (2020) — Weighted chain blankets for insomnia in psychiatric disorders
+https://elib.dlr.de/222728/	hvit-stoy-sovn sovnmaske soverom-sovn	Sleep (2026, Basner m.fl.) — Efficacy of pink noise and earplugs for mitigating intermittent environmental noise on sleep
