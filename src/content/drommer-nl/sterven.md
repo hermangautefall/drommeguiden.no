@@ -18,6 +18,7 @@ dato: 2026-03-18
 oppdatert: 2026-08-21
 bilde: /bilder/symboler/do.jpg
 author: 'default'
+varianter: [overleden-persoon, doden]
 ---
 
 ## Wat betekent het om te dromen dat je doodgaat?

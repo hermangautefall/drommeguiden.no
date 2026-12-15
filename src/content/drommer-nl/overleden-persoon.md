@@ -18,6 +18,7 @@ bilde: /bilder/symboler/avdod-person.jpg
 dato: 2026-03-18
 oppdatert: 2026-08-20
 author: 'default'
+relaterte_sovn: [rouw-en-slaap, beroemde-dromen]
 ---
 
 ## Wat betekent het om te dromen over een overleden persoon?

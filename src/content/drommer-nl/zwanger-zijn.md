@@ -17,6 +17,8 @@ dato: 2026-03-18
 oppdatert: 2026-08-21
 bilde: /bilder/symboler/gravid.jpg
 author: 'default'
+varianter: [bevallen, geboorte, zwangere-man]
+relaterte_sovn: [slaap-tijdens-zwangerschap, waarom-dromen-we]
 ---
 
 ## Wat betekent het om te dromen over zwanger zijn?

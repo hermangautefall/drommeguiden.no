@@ -98,6 +98,17 @@ danske arbeidet. Du skal altså skrive dem, ikke oversette dem.
 **I alle andre artikler: ingen telefonnumre.** Symbolsidene får notisen fra
 `sensitivt.ts` via `sensitivt: true`.
 
+## Lengde
+
+**Følg originalens lengde.** Symbolsidene er 650–1250 ord, ikke 400–600 — tre
+agenter meldte uavhengig at oppdraget mitt oppga feil tall, og de hadde rett.
+Å kutte til 600 ville fjernet hele tolkningsavsnitt, og kravet om minst tre
+tolkninger ville falt.
+
+Blir en artikkel kortere enn originalen fordi påstander måtte strykes for
+manglende kildedekning, er det riktig. Fyll aldri opp med påstander du ikke
+har belegg for.
+
 ## To slugger som lover mer enn de holder
 
 Slugkartet mapper to norske symboler til nederlandske ord som ikke betyr det

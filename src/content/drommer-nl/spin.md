@@ -18,6 +18,7 @@ dato: 2026-03-18
 oppdatert: 2026-08-20
 bilde: /bilder/symboler/edderkopp.jpg
 author: 'default'
+relaterte_sovn: [angst-en-slaap, waarom-dromen-we]
 ---
 
 ## Wat betekent het om te dromen over spinnen?

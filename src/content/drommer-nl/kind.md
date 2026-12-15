@@ -17,6 +17,7 @@ bilde: /bilder/symboler/barn.jpg
 dato: 2026-03-18
 oppdatert: 2026-08-21
 author: 'default'
+relaterte_sovn: [slaap-bij-tieners, waarom-dromen-we]
 ---
 
 ## Wat betekent het om te dromen over een kind?

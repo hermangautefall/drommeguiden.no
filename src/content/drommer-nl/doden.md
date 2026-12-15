@@ -18,6 +18,7 @@ dato: 2026-03-18
 oppdatert: 2026-08-21
 bilde: /bilder/symboler/drepe.jpg
 author: 'default'
+relaterte_sovn: [ptss-en-dromen, angst-en-slaap]
 ---
 
 ## Wat betekent het om te dromen dat je iemand doodt?

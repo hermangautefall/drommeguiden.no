@@ -19,6 +19,7 @@ dato: 2026-03-18
 oppdatert: 2026-08-20
 bilde: /bilder/symboler/falle.jpg
 author: 'default'
+relaterte_sovn: [waarom-dromen-we, slaapfasen]
 ---
 
 ## Wat betekent het om te dromen over vallen?

@@ -18,6 +18,8 @@ dato: 2026-03-18
 oppdatert: 2026-08-24
 bilde: /bilder/symboler/utroskap.jpg
 author: 'default'
+varianter: [bedrogen-worden, seks-met-ex]
+relaterte_sovn: [angst-en-slaap, waarom-dromen-we]
 ---
 
 ## Wat betekent het om te dromen over vreemdgaan?

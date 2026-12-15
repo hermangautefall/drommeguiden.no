@@ -19,6 +19,7 @@ dato: 2026-03-18
 oppdatert: 2026-08-20
 bilde: /bilder/symboler/brann.jpg
 author: 'default'
+relaterte_sovn: [ptss-en-dromen, angst-en-slaap]
 ---
 
 ## Wat betekent het om te dromen over brand?

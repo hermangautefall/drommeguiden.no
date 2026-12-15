@@ -17,6 +17,8 @@ bilde: /bilder/symboler/sex.jpg
 dato: 2026-03-18
 oppdatert: 2026-08-21
 author: 'default'
+varianter: [seks-met-ex, seks-met-collega, orgasme]
+relaterte_sovn: [waarom-dromen-we, slaapfasen]
 ---
 
 ## Wat betekent het om te dromen over seks?
