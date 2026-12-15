@@ -46,7 +46,7 @@ En mann i stormende fjellvær på Lómagnúpur — kledde i geiteskinn, bar en s
 
 Sagaen bruker drømmene som strukturelle varsler — de er ikke tilfeldige drømmescener, de er fortellermessige indikatorer på hva som kommer, og karakterene handler deretter. Det er en funksjon drømmene har i nesten alle de store sagaene.
 
-## Egils saga og Egils innsiktsdröm
+## Egils saga og Egils innsiktsdrøm
 
 Egil Skallagrimsson — Islands viktigste skald og en av sagalitteraturens mest komplekse karakterer — har en serie drømmer i sagaen som alle viser seg å varsle nøyaktig. Etter sønnens Böðvars drukningsdød drømmer Egil om sønnen som besøker ham og snakker med ham — en trøstende og avklarende drøm som Egil bruker som utgangspunkt for diktet "Sonatorrek" (Sønnetapet), ett av norrøn litteraturs mest personlige og dyptgripende verk.
 
@@ -56,7 +56,7 @@ Drømmens besøk er her ikke bare et varsel, men en kilde til forståelse og kre
 
 Völvene — de norrøne spåkvinnene — praktiserte en form for rituell søvn kalt "seiðr" der de gikk inn i endrede bevissthetsstilstander for å motta syn og drømmer. Det er mulig at dette var en form for kontrollert hypnagog eller drømmende tilstand — den biologisk reelle overgangssfæren mellom søvn og våkenhet der visjoner er særlig tilgjengelige.
 
-Eddadiktet Völuspá — Völvens spådom — er den mest kjente norrøne profetitepksten, der en oppvekket völve gjenforteller verdens skapelse og undergang. Den åpner med en bevissthet som er blitt hentet fra søvn.
+Eddadiktet Völuspá — Völvens spådom — er den mest kjente norrøne profetiteksten, der en oppvekket völve gjenforteller verdens skapelse og undergang. Den åpner med en bevissthet som er blitt hentet fra søvn.
 
 ## Draumkvæde — det norske drømmeeposet
 

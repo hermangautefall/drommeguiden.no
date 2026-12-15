@@ -136,6 +136,25 @@ LENKETEKST = re.compile(r'\[[^\]]*\]')
 #
 # Listen skal vaere kort og bestaa av NAVN, ikke av vanlige ord. Et ord som
 # slipper inn her slipper unna skanningen overalt i korpuset.
+# Egennavn som baerer norske eller islandske bokstaver med rette. Et verk
+# heter det det heter: «Draumkvæde» skal ikke bli «Draumkvede» fordi en port
+# leter etter æ. Agenten som skrev sagaartikkelen meldte fra om fire slike
+# treff i stedet for aa fornederlandske tittelen, som den skulle.
+#
+# Holdes bevisst som en liste over NAVN. Aa slippe æ, oe og aa gjennom generelt
+# — for eksempel i kursiv — ville aapnet for ekte norske rester overalt.
+EGENNAVN = re.compile(
+    r'Draumkvæde'
+    r'|Sonatorrek'
+    r'|Gísla saga Súrssonar'
+    r'|Eiríks saga rauða'
+    r'|Bergþórshvoll'
+    r'|Lómagnúpur'
+    r'|Alþing\w*'
+    r'|Völuspá'
+    r'|Njáls saga',
+)
+
 FAGNAVN = re.compile(
     r'Eye Movement Desensitization and Reprocessing'
     r'|Cognitive Behavioral Therapy for Insomnia'
@@ -155,6 +174,7 @@ def skann(sti):
             continue
         linje = URL.sub(lambda x: ' ' * len(x.group(0)), linje)
         linje = FAGNAVN.sub(lambda x: ' ' * len(x.group(0)), linje)
+        linje = EGENNAVN.sub(lambda x: ' ' * len(x.group(0)), linje)
         if i_kilder:
             linje = LENKETEKST.sub(lambda x: ' ' * len(x.group(0)), linje)
         for regler, ut in ((HARD, h), (MYK, m)):
