@@ -167,6 +167,46 @@ def toppnivaa_noekler(objekt: str) -> set[str]:
     return ut
 
 
+def indre_kart(objekt: str) -> list[str]:
+    """Objektlitteralene som er verdier paa ytterste nivaa.
+
+    For `Record<string, Record<Lang, string>>` er spraaket den INDRE noekkelen.
+    Docstringen over sier at nestede kart bare sjekkes ytterst, og det er riktig
+    naar Lang staar ytterst — men `statiske-alternates.ts` har motsatt form, og
+    da ligger aatte spraakkart ett nivaa ned, usynlige for skannet.
+    """
+    ut = []
+    dybde = 0
+    start = None
+    i, n = 0, len(objekt)
+    while i < n:
+        c = objekt[i]
+        if c in '\'"`':
+            j = i + 1
+            while j < n and objekt[j] != c:
+                if objekt[j] == '\\':
+                    j += 1
+                j += 1
+            i = j + 1
+            continue
+        if c == '/' and i + 1 < n and objekt[i + 1] == '/':
+            i = objekt.find('\n', i)
+            if i < 0:
+                break
+            continue
+        if c == '{':
+            dybde += 1
+            if dybde == 2:
+                start = i
+        elif c == '}':
+            if dybde == 2 and start is not None:
+                ut.append(objekt[start:i + 1])
+                start = None
+            dybde -= 1
+        i += 1
+    return ut
+
+
 def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
     rot = pathlib.Path(__file__).resolve().parents[2]
     funn = []
@@ -188,7 +228,13 @@ def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
                 # en type brukt paa noe annet. Hopp over det heller enn aa melde
                 # seks manglende spraak.
                 if not noekler & set(SPRAAK):
-                    continue
+                    # Kan vaere `Record<string, Record<Lang, …>>`: spraaket ligger
+                    # ett nivaa ned. Finner vi spraaknoekler der, sjekkes de.
+                    indre = [k for o in indre_kart(objekt)
+                             for k in [toppnivaa_noekler(o)] if k & set(SPRAAK)]
+                    if not indre:
+                        continue
+                    noekler = set.intersection(*indre) if indre else set()
                 mangler = [s for s in maal if s not in noekler]
                 if mangler:
                     lnr = tekst[:m.start()].count('\n') + 1
