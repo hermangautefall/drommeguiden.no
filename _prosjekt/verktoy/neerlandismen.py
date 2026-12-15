@@ -128,6 +128,21 @@ OVERSKRIFT = re.compile(r'^\s*##\s')
 # gjelder fortsatt vaar egen tekst paa samme linje, utenfor klammene.
 LENKETEKST = re.compile(r'\[[^\]]*\]')
 
+# Offisielle engelske fagnavn som staar paa engelsk ogsaa i nederlandsk
+# helsetekst. EMDR heter «Eye Movement Desensitization and Reprocessing» paa
+# nederlandske behandlingssider ogsaa; «and» inni navnet er ikke en
+# anglisisme, men en del av egennavnet. Uten dette var eneste vei til groenn
+# port aa stryke navnet eller fornederlandske det til noe ingen bruker.
+#
+# Listen skal vaere kort og bestaa av NAVN, ikke av vanlige ord. Et ord som
+# slipper inn her slipper unna skanningen overalt i korpuset.
+FAGNAVN = re.compile(
+    r'Eye Movement Desensitization and Reprocessing'
+    r'|Cognitive Behavioral Therapy for Insomnia'
+    r'|Continuous Positive Airway Pressure'
+    r'|Restless Legs Syndrome',
+)
+
 
 def skann(sti):
     tekst = pathlib.Path(sti).read_text()
@@ -139,6 +154,7 @@ def skann(sti):
         if NORSKE_FELT.match(linje):
             continue
         linje = URL.sub(lambda x: ' ' * len(x.group(0)), linje)
+        linje = FAGNAVN.sub(lambda x: ' ' * len(x.group(0)), linje)
         if i_kilder:
             linje = LENKETEKST.sub(lambda x: ' ' * len(x.group(0)), linje)
         for regler, ut in ((HARD, h), (MYK, m)):

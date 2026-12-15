@@ -131,6 +131,20 @@ const ARTIKKEL_EN = /^(?:a|an|the) (?=\S)/i;
  */
 const ARTIKKEL_FR = /^(?:un|une|des|le|la|les|du|votre|vos|son|sa|ses)\s+|^l['\u2019]/i;
 
+/**
+ * Nederlandsk har tre artikler: ubestemt «een», bestemt «de» og «het».
+ *
+ * Uten dette havnet sju av de foerste 24 symbolsidene under E i A-Z-registeret
+ * — «een auto», «een beer», «een hond», «een huis», «een kat», «een kind» og
+ * «een kraai» — i stedet for under A, B, H og K. Registeret er en av de mest
+ * lenkerike sidene paa hvert spraak, saa feilen rammer bredt.
+ *
+ * `een` boeyes ikke etter kjoenn slik franske `un/une` gjoer, saa listen er
+ * kort. «Het» maa staa foer «de» i alternativene bare av lesbarhetshensyn;
+ * de kan ikke overlappe.
+ */
+const ARTIKKEL_NL = /^(?:een|het|de)\s+(?=\S)/i;
+
 /** Tysk boeyer artikkelen etter kasus: «Traeume von einer …» gir «einer …». */
 const ARTIKKEL_DE = /^(?:der|die|das|den|dem|des|ein|eine|einer|einem|einen|eines) (?=\S)/i;
 
@@ -260,6 +274,7 @@ export function kortTittel(
   if (lang === 'de') s = s.replace(ARTIKKEL_DE, '');
   if (lang === 'en' && utenArtikkel) s = s.replace(ARTIKKEL_EN, '');
   if (lang === 'fr' && utenArtikkel) s = s.replace(ARTIKKEL_FR, '');
+  if (lang === 'nl' && utenArtikkel) s = s.replace(ARTIKKEL_NL, '');
   const stor = storForbokstav(s.trim());
   return lang === 'de' ? deNominativ(stor) : stor;
 }

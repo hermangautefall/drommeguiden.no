@@ -159,7 +159,12 @@ def sjekk(sti, seksjon, kilder, slugkart, cfg):
     # Kildelenkene.
     nb_fil = ROT / 'src' / 'content' / seksjon / f'{nb_slug}.md'
     fra_norsk = set(URL.findall(nb_fil.read_text())) if nb_fil.exists() else set()
-    tillatt = kilder | fra_norsk
+    # Kriselenken er paalagt av kontrakten, ikke valgt som kilde. Uten dette
+    # krevde porten en lenke til 113.nl i de fire sensitive artiklene og
+    # underkjente dem deretter for aa ha den — «ukjent kilde-URL». En port som
+    # ikke kan tilfredsstilles presser oversetteren til aa fjerne nettopp det
+    # leseren trenger mest. Agenten meldte fra i stedet, som kontrakten ber om.
+    tillatt = kilder | fra_norsk | {cfg['kriselenke'], cfg['kriselenke'].rstrip('/')}
     for u in sorted(set(URL.findall(brod))):
         ren = u.rstrip('.,;:')
         vert = re.sub(r'^https?://', '', ren).split('/')[0]

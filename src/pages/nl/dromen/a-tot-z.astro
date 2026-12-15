@@ -7,9 +7,10 @@ import { kortTittel } from '../../../lib/symbol-etikett';
 const drommer = await getCollection('drommer-nl');
 
 /*
- * Titlene faar hodet «Dromen over » strippet av kortTittel. Nederlandsk har
- * ingen artikkelfjerning i kortTittel (`utenArtikkel` virker bare for en og
- * fr), saa et oppslag som starter paa «de» eller «een» sorteres paa artikkelen.
+ * Titlene faar hodet «Dromen over » strippet av kortTittel, og artikkelen
+ * etter det fjernet av ARTIKKEL_NL. Uten den sorterte 14 av de foerste 24
+ * oppslagene under E — «een auto», «een hond», «een kat» og resten — i stedet
+ * for under A, H og K.
  */
 const ALFABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const ALFA_SETT = new Set(ALFABET);
