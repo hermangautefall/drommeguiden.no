@@ -77,6 +77,27 @@ uten lenke, og melder fra i rapporten hvilken det gjaldt.
 Pulje 1 av symbolsidene ble skrevet før denne regelen fantes og mangler ti
 slike lenker. De legges tilbake i en egen runde.
 
+## Krisekontakt i søvnartikler og guider — seks artikler
+
+`Sovn.astro` og `Guide.astro` rendrer **ikke** notisen fra `sensitivt.ts`.
+Det gjør bare symbollayoutene. Derfor må disse seks ha kontakten inline i
+teksten, slik den danske utgaven fikk den:
+
+`angst-en-slaap` · `depressie-en-slaap` · `ptss-en-dromen` · `rouw-en-slaap`
+· `nachtmerries` · `dromen-over-overledenen`
+
+Mønsteret er fastlegen først, krisetelefonen etter:
+
+> Zoek hulp bij je huisarts als … Heb je het zo moeilijk dat je aan
+> zelfdoding denkt, bel dan [113 Zelfmoordpreventie](https://www.113.nl/)
+> op 113 — dag en nacht bereikbaar.
+
+De norske originalene har ikke disse avsnittene; de ble lagt til under det
+danske arbeidet. Du skal altså skrive dem, ikke oversette dem.
+
+**I alle andre artikler: ingen telefonnumre.** Symbolsidene får notisen fra
+`sensitivt.ts` via `sensitivt: true`.
+
 ## Typografi
 
 Nederlandsk bruker rette anførselstegn `"…"` i brødtekst. Boktitler i
