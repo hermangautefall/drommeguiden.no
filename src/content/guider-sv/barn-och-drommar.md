@@ -68,18 +68,6 @@ Tonåringars drömmönster liknar mer vuxnas, men med några särdrag: drömmarn
 
 Tonåringars sömnrytm är biologiskt förskjuten — de är naturligt kvällsorienterade, och tidig skolstart är dåligt anpassad till tonåringens sömnbiologi. Sömnbrist påverkar drömkvaliteten negativt och kan öka förekomsten av mardrömmar och ångestdrömmar.
 
-## Sammanfattning
-
-Barns drömvärld är rik, intensivt aktiv och viktig att ta på allvar:
-
-- Mardrömmar är normalt och vanligast mellan 3 och 6 år
-- Möt drömmarna med nyfikenhet och utrymme, inte avvisande
-- Låt barnet berätta, rita och leka — tolka inte
-- Återkommande mardrömmar över veckor kan vara en signal om något obearbetat
-- Skilj mellan mardröm (barnet minns) och nattskräck (barnet minns ingenting)
-- Klardrömmar hos barn är normalt och positivt
-- Tonåringars sömnbehov och drömmönster är biologiskt annorlunda
-
 ## En enkel drömjournalrutin för barn
 
 Även om [drömjournalen](/sv/guider/dromjournalen/) är ett kraftfullt verktyg för vuxna, kan en anpassad version fungera bra för barn från omkring 6 års ålder:

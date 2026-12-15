@@ -50,7 +50,7 @@ Det er afgørende ikke at acceptere dårlig søvn som "bare noget, der sker, nå
 
 ## Melatonin til ældre — bedst dokumenteret her
 
-Melatonin har sin stærkeste dokumentation netop hos ældre. I Norge er melatonin godkendt til patienter over 55 år ved søvnproblemer — en direkte anerkendelse af, at melatoninmangel er en reel faktor ved aldersbetinget søvnforstyrrelse.
+Melatonin har sin stærkeste dokumentation netop hos ældre. I Danmark er melatonin (Circadin) godkendt til korttidsbehandling af søvnløshed hos patienter over 55 år — en direkte anerkendelse af, at melatoninmangel er en reel faktor ved aldersbetinget søvnforstyrrelse.
 
 En lav dosis (0,5–2 mg) taget 30–60 minutter før ønsket sengetid har vist sig at forbedre søvnkvaliteten og reducere indsovningstiden hos ældre. Det erstatter ikke andre tiltag, men er sikkert og effektivt som supplement.
 

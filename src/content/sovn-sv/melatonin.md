@@ -55,7 +55,7 @@ Kronisk sömnbrist som beror på för lite tid i sängen. Melatonin är inte en 
 
 Det vanligaste felet med melatonin är att ta för hög dos. Många produkter säljs i doser på 5–10 mg. Forskning visar att effektiv dos för de flesta vuxna är 0,5–1 mg. Högre doser ger inte bättre sömn — de kan faktiskt störa den biologiska klockan och ge morgontrötthet.
 
-Barn och ungdomar: melatonin används vid autism och ADHD med god dokumentation, men alltid under läkarvägledning och i låga doser.
+Barn och ungdomar: melatonin används vid autism och ADHD, men dokumentationen är svagare än den ofta framställs som, och användning ska alltid ske under läkarvägledning och i låga doser.
 
 ## Timing är avgörande
 

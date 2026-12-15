@@ -56,7 +56,7 @@ Le manque de sommeil chronique dû au simple fait de ne pas passer assez de temp
 
 L’erreur la plus courante avec la mélatonine est de prendre une dose trop élevée. De nombreux produits sont vendus à des doses de 5 à 10 mg. Les recherches montrent que la dose efficace pour la plupart des adultes est de 0,5 à 1 mg. Des doses plus élevées ne donnent pas un meilleur sommeil : elles peuvent même perturber l’horloge biologique et provoquer une sensation de lourdeur au réveil.
 
-Enfants et adolescents : la mélatonine est utilisée dans l’autisme et le TDAH avec des données favorables, mais toujours sous la surveillance d’un médecin et à faible dose.
+Enfants et adolescents : la mélatonine est utilisée dans l’autisme et le TDAH, mais les données sont plus faibles qu’on ne le présente souvent, et son usage doit toujours se faire sous la surveillance d’un médecin et à faible dose.
 
 ## L’horaire compte
 

@@ -243,7 +243,16 @@ def skann(sti):
         for regler, ut in ((HARD, h), (MYK, m)):
             for moenster, forkl in regler:
                 # I kildeseksjonen staar titlene paa originalspraaket.
-                if i_kilder and ('engelsk' in forkl or 'aksent' in forkl):
+                # Reglene om mellomrom foran ? ! ; maa ogsaa friholdes her, og
+                # av en skarpere grunn enn de andre: normaliseringen RETTER dem
+                # ikke i kildeseksjonen (se _normaliser_del). Uten dette melder
+                # porten en feil den selv nekter aa fikse, paa engelske titler
+                # som «Does valerian work for insomnia?» — og den eneste maaten
+                # aa gjoere porten fornoeyd paa ville vaert aa skrive om en
+                # korrekt sitert tittel. Det er nettopp det en port ikke skal
+                # presse fram.
+                if i_kilder and ('engelsk' in forkl or 'aksent' in forkl
+                                 or '? ! ;' in forkl):
                     continue
                 maal = uten_titler if 'engelsk' in forkl else uten_lenker
                 for t in re.finditer(moenster, maal, re.IGNORECASE if 'aksent' not in forkl else 0):
@@ -303,7 +312,7 @@ def _normaliser_del(kropp: str, i_kilder: bool) -> str:
         # originalspraaket, og engelsk setter ikke mellomrom foran ?. Uten
         # unntaket ble «Does valerian work for insomnia?» til «... insomnia ?»,
         # og en retting for haand ville blitt overkjoert neste gang noen kjoerte
-        # --normaliser. Skannet friholder den samme seksjonen.
+        # --normaliser. Skannet friholder den samme seksjonen (se skann).
         if not i_kilder:
             d = re.sub(r'[\s\u00a0]*([?!;])(?=\s|$)', NBSP + r'\1', d)
         # Kolon: samme regel, men ikke i en URL (`https://`) og ikke naar

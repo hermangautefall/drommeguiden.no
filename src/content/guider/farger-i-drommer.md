@@ -76,21 +76,6 @@ Hva betyr fargene for deg, i din kulturelle bakgrunn og i din personlige livshis
 
 Når du noterer drømmene dine i [drømmejournalen](/guider/drommejournalen/), noter alltid farger som var spesielt intense eller uvanlige. Over tid vil du oppdage mønstre: kanskje rød alltid dukker opp i perioder med stress, eller blå i perioder med ro. Dine personlige fargeassosiasjoner er like viktige som de kulturelle.
 
-## Oppsummering
-
-Farger i drømmene er et eget lag av symbolspråk som berikerdrømmens mening:
-
-- Rød: livsenergi, lidenskap, aggresjon — konteksten avgjør
-- Blå: ro, dybde, kommunikasjon og det åndelige
-- Grønn: vekst, natur, fornyelse
-- Gul: intellekt, klarhet, energi
-- Hvit: renhet, overgang, mulighet
-- Svart: det ubevisste, det skjulte, det uerkjente
-- Grå: nummenhet, nøytralitet, tomhet
-- Oransje: kreativitet, entusiasme, varme
-- Lilla: transformasjon, åndelig søken, visdom
-- Rosa: ømhet, sårbarhet, omsorg
-
 ## Drømmer du i farger?
 
 Mange spør seg om de faktisk drømmer i farger eller i svart-hvitt. Forskning viser at de aller fleste drømmer i farger, men ikke alltid legger merke til det — fordi fargene i drømmene ikke alltid er like intense eller minnerike som andre drømmeelementer. Eldre studier (fra før fargefjernsynets tid) fant at en større andel rapporterte svart-hvitt-drømmer, noe som tyder på at tilgang til fargerike visuelle medier faktisk påvirker drømmenes fargepalette.

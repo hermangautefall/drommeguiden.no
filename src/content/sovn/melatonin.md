@@ -57,7 +57,7 @@ Kronisk søvnmangel som skyldes for lite tid i sengen. Melatonin er ikke en komp
 
 Den vanligste feilen med melatonin er å ta for høy dose. Mange produkter selges i doser på 5–10 mg. Forskning viser at effektiv dose for de fleste voksne er 0,5–1 mg. Høyere doser gir ikke bedre søvn — de kan faktisk forstyrre den biologiske klokken og gi morgentrøtthet.
 
-Barn og ungdom: melatonin brukes ved autisme og ADHD med god dokumentasjon, men alltid under legeveiledning og i lave doser.
+Barn og ungdom: melatonin brukes ved autisme og ADHD, men dokumentasjonen er svakere enn den ofte fremstilles som, og bruk skal alltid skje under legeveiledning og i lave doser.
 
 ## Timing er avgjørende
 

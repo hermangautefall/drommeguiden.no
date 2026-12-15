@@ -55,7 +55,7 @@ Kronisk søvnmangel, der skyldes for lidt tid i sengen. Melatonin er ikke en kom
 
 Den hyppigste fejl med melatonin er at tage for høj en dosis. Mange produkter sælges i doser på 5–10 mg. Forskning viser, at den effektive dosis for de fleste voksne er 0,5–1 mg. Højere doser giver ikke bedre søvn — de kan faktisk forstyrre det biologiske ur og give morgentræthed.
 
-Børn og unge: melatonin bruges ved autisme og ADHD med god dokumentation, men altid under lægelig vejledning og i lave doser.
+Børn og unge: melatonin bruges ved autisme og ADHD, men dokumentationen er svagere, end den ofte fremstilles som — Sundhed.dk kalder evidensen meget ringe. Brug skal altid ske under lægelig vejledning og i lave doser.
 
 ## Timing er afgørende
 
@@ -83,6 +83,7 @@ Læs videre: [Søvnhygiejne](/da/sovn/soevnhygiejne/) — [Drømmejournalen](/da
 
 ## Kilder
 
+- Sundhed.dk (Patienthåndbogen) — ["Melatonin"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/melatonin/)
 - Lægemiddelstyrelsen — ["Liste over lægemidler, som er ulovlige at sælge i Danmark"](https://laegemiddelstyrelsen.dk/da/godkendelse/laegemidler-eller-ej/liste-over-laegemidler,-som-er-ulovlige-at-saelge-i-danmark/)
 - Lægemiddelstyrelsen — ["Sådan må du indføre medicin til Danmark"](https://laegemiddelstyrelsen.dk/da/apoteker/medicin-indfoert-fra-udlandet/)
 - Medicin.dk — ["Circadin"](https://pro.medicin.dk/Medicin/Praeparater/4241) og ["Udleveringsbestemmelser"](https://pro.medicin.dk/Specielleemner/Emner/318103)

@@ -68,18 +68,6 @@ Tenåringers drømmemønstre ligner mer på voksnes, men med noen særtrekk: dr�
 
 Tenåringers søvnrytme er biologisk forskjøvet — de er naturlig kveldsorienterte, og tidlig skolestart er dårlig tilpasset tenåringens søvnbiologi. Søvnmangel påvirker drømmekvaliteten negativt og kan øke forekomsten av mareritt og angstdrømmer.
 
-## Oppsummering
-
-Barns drømmeverden er rik, intenst aktiv og viktig å ta på alvor:
-
-- Mareritt er normalt og vanligst mellom 3 og 6 år
-- Møt drømmene med nysgjerrighet og rom, ikke avvisning
-- La barnet fortelle og tegne og leke — ikke tolk
-- Gjentakende mareritt over uker kan være et signal om noe ubearbeidet
-- Skill mellom mareritt (barnet husker) og nattskrekk (barnet husker ingenting)
-- Lucide drømmer hos barn er normalt og positivt
-- Tenåringers søvnbehov og drømmemønstre er biologisk annerledes
-
 ## En enkel drømmejournalrutine for barn
 
 Selv om [drømmejournalen](/guider/drommejournalen/) er et kraftfullt verktøy for voksne, kan en tilpasset versjon fungere godt for barn fra rundt 6 år:

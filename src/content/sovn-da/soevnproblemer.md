@@ -5,7 +5,7 @@ nb_slug: sovnproblemer
 en_slug: insomnia
 seksjon: sovn
 kategori: lidelser
-kortbeskrivelse: "Omtrent hver tredje nordmand døjer med søvnen. Her er, hvad søvnproblemer egentlig er, hvad der forårsager dem, og hvad forskningen siger virker til at behandle dem."
+kortbeskrivelse: "Cirka hver sjette dansker er hårdt ramt af søvnproblemer. Her er, hvad de egentlig er, hvad der forårsager dem, og hvad forskningen siger virker."
 leseminutter: 10
 bilde: /bilder/sovn/sovnproblemer.jpg
 dato: 2026-03-18
@@ -22,7 +22,7 @@ relaterte_drommer:
   - alkohol
 ---
 
-Omtrent hver tredje nordmand melder om ugentlige søvnproblemer. Over 400.000 nordmænd bruger sovemedicin regelmæssigt. Og ifølge Folkehelseinstituttet er insomni steget markant de seneste 10–15 år og et af Norges mest undervurderede sundhedsproblemer.
+Cirka hver sjette dansker — 16,3 procent — har været meget generet af søvnproblemer inden for de seneste 14 dage, og omkring halvdelen af befolkningen har haft søvnproblemer i mild eller alvorlig grad. Andelen er steget støt siden 2010, hvor den var 10,2 procent. Det viser Den Nationale Sundhedsprofil 2025, som bygger på svar fra over 135.000 danskere.
 
 Du er altså langtfra alene. Men det betyder ikke, at søvnproblemerne skal accepteres som en permanent tilstand. For langt de fleste findes der noget at gøre — og den bedste behandling er ikke piller.
 
@@ -66,7 +66,7 @@ Kronisk insomni er forbundet med øget forekomst af mareridt og angstdrømme. Pa
 
 ### Sovemedicin: kortsigtet løsning med langsigtede problemer
 
-Sovemedicin (benzodiazepiner og Z-hypnotika) giver hurtig effekt og bruges af over 400.000 nordmænd. Men det er ikke en langsigtet løsning:
+Sovemedicin (benzodiazepiner og Z-hypnotika) giver hurtig effekt. Men det er ikke en langsigtet løsning:
 
 Det undertrykker dybsøvn og REM-søvn — du sover længere, men søvnkvaliteten er dårligere. Over tid mister det sin effekt (toleranceudvikling). Afhængighed kan opstå. Og det behandler ikke årsagen — det dæmper symptomerne.
 
@@ -121,7 +121,7 @@ Din egen læge kan udrede, give råd og henvise til CBT-I eller en søvnspeciali
 
 ## Opsummering
 
-Søvnproblemer rammer hver tredje nordmand — og de lader sig ofte behandle:
+Søvnproblemer rammer cirka hver sjette dansker hårdt — og de lader sig ofte behandle:
 
 - Insomni vedligeholdes primært af kompensationsadfærd og katastrofetanker, ikke af den oprindelige trigger
 - Sovemedicin giver kortvarig effekt, men løser ikke årsagen — og svækker søvnkvaliteten
@@ -132,6 +132,7 @@ Læs videre: [Søvnhygiejne: 12 vaner](/da/sovn/soevnhygiejne/) — [Angst og s�
 
 ## Kilder
 
+- Statens Institut for Folkesundhed — ["Flere danskere sover dårligt: Hver sjette er hårdt ramt"](https://www.sdu.dk/da/sif/ugens_tal/ut_17_flere_danskere_sover_daarligt) (Den Nationale Sundhedsprofil 2025)
 - Sundhed.dk (Patienthåndbogen) — ["Søvnløshed"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/soevnloeshed/)
 - Den Store Danske (lex.dk) — ["søvnforstyrrelser"](https://lex.dk/søvnforstyrrelser)
 - Sundhed.dk (Patienthåndbogen) — ["Gode råd til en bedre søvn"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/gode-raad-til-en-bedre-soevn/)

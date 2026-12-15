@@ -87,17 +87,6 @@ Personen skader seg under episodene.
 Det er ledsaget av søvngjengeri.
 Det er betydelig innvirkning på daglig fungering gjennom søvnmangel eller angst.
 
-## Oppsummering
-
-Nattskrekk er annerledes enn mareritt og handler ikke om drømmenes innhold — det er en forstyrrelse i overgangen mellom søvnstadier. Noen nøkkelpunkter:
-
-- Det skjer under dyp non-REM-søvn, ikke under drømmesøvn
-- Personen husker ingenting og er ikke kontaktbar under episoden
-- Prøv ikke å vekke — la episoden gå over av seg selv
-- Vanligst hos barn 3–12 år, men forekommer hos voksne
-- Stress, søvnmangel og feber er de viktigste triggerene
-- Stabil søvnrytme og tilstrekkelig søvn er de beste tiltakene
-
 ## Nattskrekk og søvngjengeri
 
 Nattskrekk og søvngjengeri (somnambulisme) hører til samme familie av søvnforstyrrelser — begge skjer under dyp non-REM-søvn, begge innebærer delvis aktivering uten full bevissthet, og begge deler genetisk disposisjon. Det er ikke uvanlig at barn som har nattskrekk også har episoder med søvngjengeri, eller at begge forekommer i samme familie.

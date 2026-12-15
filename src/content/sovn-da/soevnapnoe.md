@@ -24,7 +24,7 @@ relaterte_drommer:
 
 Du sover otte timer og vågner udmattet. Din partner klager over snorken. Hovedpine om morgenen er et fast indslag. Og i løbet af dagen kæmper du mod en søvnighed, du ikke kan forklare.
 
-Det er ikke "bare trættende". Det er klassiske tegn på søvnapnø — en tilstand, hvor vejrtrækningen gentagne gange sætter ud under søvn, og som rammer anslået 300.000–400.000 nordmænd, mange uden at vide det.
+Det er ikke "bare trættende". Det er klassiske tegn på søvnapnø — en tilstand, hvor vejrtrækningen gentagne gange sætter ud under søvn, og som blandt 30–60-årige rammer 10–20 procent af mænd og 5–9 procent af kvinder, mange uden at vide det.
 
 ## Hvad er søvnapnø?
 
@@ -65,7 +65,7 @@ Kvinder underdiagnosticeres, fordi symptomerne ofte er mere diffuse: træthed, [
 
 Søvnapnø er ikke kun et søvnproblem — det er en kardiovaskulær risikofaktor. Gentagne iltfald og stressreaktioner under søvn belaster hjerte og blodkar over tid.
 
-Dokumenterede konsekvenser af ubehandlet søvnapnø omfatter øget risiko for hypertension (forhøjet blodtryk), hjerteinfarkt, hjerneslag, type 2-diabetes og trafikulykker (søvnighed bag rattet er en stor årsag til alvorlige ulykker i Norge).
+Dokumenterede konsekvenser af ubehandlet søvnapnø omfatter øget risiko for hypertension (forhøjet blodtryk), hjerteinfarkt, hjerneslag, type 2-diabetes og trafikulykker (søvnighed bag rattet er en stor årsag til alvorlige trafikulykker).
 
 ## Diagnose
 
@@ -106,4 +106,4 @@ Læs videre: [Søvnproblemer og insomni](/da/sovn/soevnproblemer/) — [Stress o
 - Sundhed.dk (Patienthåndbogen) — ["Obstruktiv søvnapnø syndrom"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/obstruktiv-soevnapnoe-syndrom/)
 - Sundhed.dk (Patienthåndbogen) — ["CPAP"](https://www.sundhed.dk/borger/patienthaandbogen/sundhedsoplysning/soevn/cpap/)
 - Den Store Danske (lex.dk) — ["søvnforstyrrelser"](https://lex.dk/søvnforstyrrelser)
-- Den Store Danske (lex.dk) — ["søvn"](https://lex.dk/søvn)
+- Sundhed.dk (Lægehåndbogen) — ["Obstruktiv søvnapnø"](https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/oere-naese-hals/tilstande-og-sygdomme/soevn/obstruktiv-soevnapnoe/)
