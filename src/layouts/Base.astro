@@ -103,7 +103,39 @@ const hreflangLinks = [
 <html lang={langConfig.htmlLang}>
   <head>
     <meta charset="UTF-8" />
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6512975307570989" crossorigin="anonymous"></script>
+    <!--
+      AdSense lastes BARE paa det godkjente domenet.
+
+      Scriptet sto tidligere ubetinget her, og ble derfor lastet tre steder
+      det ikke skal lastes:
+
+        1. `npm run dev` og lokal forhaandsvisning — hver gang en utvikler
+           aapner en side, registrerer Google en visning fra egen maskin.
+        2. Cloudflare Pages lager en `*.pages.dev`-adresse for hver push.
+           Den serverer samme HTML, saa annonsene kjoerte paa et domene som
+           ikke er godkjent i AdSense.
+        3. Et hvilket som helst speil eller proxy av sidene.
+
+      Alle tre teller som trafikk Google ikke kan verifisere. Kontoen fikk en
+      grense for annonselevering 28. desember 2026 med begrunnelsen «ugyldig
+      trafikk», og dette er den delen av aarsaken som ligger i koden.
+
+      Vertsnavnsjekken kjoerer i nettleseren, fordi en byggetidssjekk ikke
+      skiller `drommeguiden.no` fra `*.pages.dev`: begge bygges med
+      `npm run build`, altsaa med `import.meta.env.PROD === true`.
+    -->
+    <script is:inline>
+      (function () {
+        var ok = ['drommeguiden.no', 'www.drommeguiden.no'];
+        if (ok.indexOf(location.hostname) === -1) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.crossOrigin = 'anonymous';
+        s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+              + '?client=ca-pub-6512975307570989';
+        document.head.appendChild(s);
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <meta name="description" content={beskrivelse} />
