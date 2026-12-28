@@ -157,6 +157,12 @@ EGENNAVN = re.compile(
     # feil — mannen heter Søren. Egennavn er unntaket fra bokstavregelen.
     r'|Sæhrímnir'
     r'|Søren Kierkegaard'
+    # Eventyrsamlerne, som staar i trollartikkelen. Samme klasse som Søren:
+    # riktig stavede navn paa virkelige folk.
+    r'|Asbjørnsen'
+    r'|Jørgen Moe'
+    # Norske stedsnavn. Flere kommer etter hvert som Norge-artiklene skrives.
+    r'|Tromsø'
     r'|Njáls saga',
 )
 

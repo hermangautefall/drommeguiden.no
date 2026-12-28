@@ -44,7 +44,7 @@ Een wond hebben is een kwetsbare plek hebben: een plek waar je open en onbescher
 
 ### Het helingsproces is begonnen
 
-Niet alle wonddromen gaan over open, bloedende wonden. Dromen over wonden die genezen, die dichtgroeien of die worden verzorgd, zijn positieve beelden van een verwerkingsproces dat gaande is. De geest is ergens mee bezig.
+Niet alle wonddromen gaan over open, bloedende wonden. Dromen over wonden die genezen, die dichtgroeien of die worden verzorgd, zijn positieve beelden van een verwerkingsproces dat gaande is. De geest is ergens mee bezig. Wat helemaal dichtgroeit laat vaak een [litteken](/nl/dromen/litteken/) achter, en ook dat beeld draagt een eigen betekenis.
 
 ## Waar de wond zat en of hij genas
 

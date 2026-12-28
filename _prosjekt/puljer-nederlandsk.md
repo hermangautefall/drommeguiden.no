@@ -310,3 +310,118 @@ Porten `python3 _prosjekt/verktoy/neerlandismen.py <filer>` må vise HARD 0.
 | nb | nl |
 |---|---|
 | `bronn` | `put` |
+
+---
+
+# Sluttpuljer A–D — de 81 som gjensto
+
+Pulje 1–4 ble ferdige som planlagt. Pulje 5, 6 og 7 meldte at de feilet paa
+bruksgrensen, men hadde skrevet 64 av 72 artikler foer de doede; de ble
+verifisert og committet 28. desember 2026. Igjen staar halen av 5–7 pluss hele
+8–11: til sammen 81 artikler.
+
+Puljene under er satt opp paa nytt fra det som faktisk mangler paa disk, i
+planens opprinnelige prioritetsrekkefolge (mest trafikk forst). Ikke bruk
+pulje 5–11 over som arbeidsliste — de inneholder artikler som alt er skrevet.
+
+## Pulje A — 21 artikler
+
+| nb | nl |
+|---|---|
+| `regn` | `regen` |
+| `dans` | `dansen` |
+| `jobbe-drom` | `werk` |
+| `eksamen` | `examen` |
+| `troll` | `trol` |
+| `samleie` | `geslachtsgemeenschap` |
+| `forlovelse` | `verloving` |
+| `baby-gutt` | `jongen-of-meisje` |
+| `overfalt` | `aangevallen-worden` |
+| `vei` | `weg` |
+| `sau` | `schaap` |
+| `vinne` | `winnen` |
+| `reinsdyr` | `rendier` |
+| `hud` | `huid` |
+| `sopp` | `paddenstoel` |
+| `hode` | `hoofd` |
+| `pingvin` | `pinguin` |
+| `krangel` | `ruzie` |
+| `rose` | `roos` |
+| `nabo` | `buurman` |
+| `nordlys` | `noorderlicht` |
+
+## Pulje B — 21 artikler
+
+| nb | nl |
+|---|---|
+| `mage` | `maag` |
+| `jord` | `aarde` |
+| `hage` | `tuin` |
+| `laks` | `zalm` |
+| `fjord` | `fjord` |
+| `gullfisk` | `goudvis` |
+| `rygg` | `rug` |
+| `loft` | `zolder` |
+| `fingre` | `vingers` |
+| `nisse` | `kabouter` |
+| `moerke` | `duisternis` |
+| `hytte` | `hut` |
+| `bli-reddet` | `gered-worden` |
+| `gud` | `god` |
+| `onkel` | `oom` |
+| `orken` | `woestijn` |
+| `vann` | `water` |
+| `skamme` | `schaamte` |
+| `bestefar` | `opa` |
+| `oke` | `eik` |
+| `tape` | `verliezen` |
+
+## Pulje C — 21 artikler
+
+| nb | nl |
+|---|---|
+| `tante` | `tante` |
+| `snoskred` | `lawine` |
+| `stavkirke` | `staafkerk` |
+| `underliv` | `geslachtsdelen` |
+| `oase` | `oase` |
+| `lykke` | `geluk` |
+| `bok` | `boek` |
+| `ensomhet` | `eenzaamheid` |
+| `vikingskip` | `vikingschip` |
+| `arr` | `litteken` |
+| `bunad` | `noorse-klederdracht` |
+| `vaere-utro` | `ontrouw-zijn` |
+| `ikke-fa-puste` | `geen-adem-kunnen-krijgen` |
+| `ikke-fa-lopt` | `niet-kunnen-rennen` |
+| `ikke-fa-skreket` | `niet-kunnen-schreeuwen` |
+| `barndomshjemmet` | `ouderlijk-huis` |
+| `klokka-stemmer-ikke` | `klok-loopt-niet-goed` |
+| `dod-far` | `overleden-vader` |
+| `dod-mor` | `overleden-moeder` |
+| `dod-partner` | `overleden-partner` |
+| `dode-slektninger` | `overleden-familieleden` |
+
+## Pulje D — 18 artikler
+
+| nb | nl |
+|---|---|
+| `dykke` | `duiken` |
+| `torke` | `droogte` |
+| `fisk` | `vis` |
+| `internett` | `internet` |
+| `innsjo` | `meer` |
+| `mange-slanger` | `veel-slangen` |
+| `skittent-vann` | `troebel-water` |
+| `slange-angriper` | `aanvallende-slang` |
+| `sosiale-medier` | `sociale-media` |
+| `noen-dor` | `iemand-sterft` |
+| `basseng` | `zwembad` |
+| `snakke-med-avdod` | `praten-met-overledene` |
+| `tsunami` | `tsunami` |
+| `ukjente-rom` | `onbekende-kamers` |
+| `vannlekkasje` | `waterlekkage` |
+| `foss` | `waterval` |
+| `bolge` | `golf` |
+| `bronn` | `put` |
+
