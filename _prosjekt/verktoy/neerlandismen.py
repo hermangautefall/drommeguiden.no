@@ -152,6 +152,11 @@ EGENNAVN = re.compile(
     r'|Lómagnúpur'
     r'|Alþing\w*'
     r'|Völuspá'
+    # Lagt til da pulje 5–7 ble verifisert: porten slo ut paa norrone og
+    # danske egennavn som er korrekt stavet. «Soren Kierkegaard» ville vaert
+    # feil — mannen heter Søren. Egennavn er unntaket fra bokstavregelen.
+    r'|Sæhrímnir'
+    r'|Søren Kierkegaard'
     r'|Njáls saga',
 )
 
