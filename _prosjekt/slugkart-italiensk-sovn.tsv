@@ -1,0 +1,51 @@
+# Italienske slugger for soevnartikler og guider. Laast naar fila er
+# committet: en endring her er en URL-endring, og den krever redirect.
+# Slugger transkriberes uten diakritiske tegn (e->e), slik resten av siden gjoer.
+# seksjon	nb	it
+sovn	alkohol-sovn	alcol-e-sonno
+sovn	angst-sovn	ansia-e-sonno
+sovn	astralprosjeksjon	proiezione-astrale
+sovn	beroemte-drommer	sogni-famosi
+sovn	depresjon-sovn	depressione-e-sonno
+sovn	dognrytme	ritmo-circadiano
+sovn	drommer-og-hjernen	sogni-e-cervello
+sovn	hva-er-sovn	che-cos-e-il-sonno
+sovn	hvit-stoy-sovn	rumore-bianco-e-sonno
+sovn	hvorfor-drommer-vi	perche-sogniamo
+sovn	koffein-sovn	caffeina-e-sonno
+sovn	leggetidsrutine	routine-della-buonanotte
+sovn	melatonin	melatonina
+sovn	menopause-sovn	menopausa-e-sonno
+sovn	norrene-drommesagaer	saghe-norrene-dei-sogni
+sovn	polyfasisk-sovn	sonno-polifasico
+sovn	ptsd-drommer	sogni-e-ptsd
+sovn	sorg-sovn	lutto-e-sonno
+sovn	soverom-sovn	camera-da-letto-e-sonno
+sovn	sovn-eldre	sonno-negli-anziani
+sovn	sovn-graviditet	sonno-in-gravidanza
+sovn	sovn-immunforsvar	sonno-e-sistema-immunitario
+sovn	sovnapne	apnea-del-sonno
+sovn	sovnapper	app-per-il-sonno
+sovn	sovnbehov	quanto-dormire
+sovn	sovnfaser	fasi-del-sonno
+sovn	sovnhygiene	igiene-del-sonno
+sovn	sovnmaske	mascherina-per-dormire
+sovn	sovnproblemer	problemi-di-sonno
+sovn	sovntilskudd	integratori-per-il-sonno
+sovn	tenaring-sovn	sonno-negli-adolescenti
+sovn	trening-sovn	attivita-fisica-e-sonno
+sovn	vektet-teppe	coperta-ponderata
+guider	barn-og-drommer	bambini-e-sogni
+guider	drommejournalen	tenere-un-diario-dei-sogni
+guider	drommer-om-avdode	sognare-i-defunti
+guider	falsk-oppvakning	falso-risveglio
+guider	farger-i-drommer	colori-nei-sogni
+guider	gjentakende-drommer	sogni-ricorrenti
+guider	hva-er-drommer	che-cosa-sono-i-sogni
+guider	lucid-dromming	sogno-lucido
+guider	mareritt	incubi
+guider	nattskrekk	terrore-notturno
+guider	norske-drommesymboler	simboli-onirici-norvegesi
+guider	profetiske-drommer	sogni-premonitori
+guider	sovnparalyse	paralisi-del-sonno
+guider	stress-og-drommer	stress-e-sogni
