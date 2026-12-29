@@ -76,6 +76,17 @@ export const languages = {
     brand: 'De Droomgids',
     dir: 'ltr',
   },
+  it: {
+    code: 'it',
+    locale: 'it_IT',
+    flag: '🇮🇹',
+    label: 'Italiano',
+    shortLabel: 'IT',
+    htmlLang: 'it',
+    basePath: '/it',
+    brand: 'La Guida dei Sogni',
+    dir: 'ltr',
+  },
 } as const;
 
 export type Lang = keyof typeof languages;
@@ -184,5 +195,19 @@ export const pathSegments = {
     journal: 'droomdagboek',
     kalkulator: 'calculator',
     symboler: 'symbolen',
+  },
+  it: {
+    drommer: 'sogni',
+    kategori: 'categoria',
+    guider: 'guide',
+    sovn: 'sonno',
+    omOss: 'chi-siamo',
+    kontakt: 'contatti',
+    personvern: 'privacy',
+    vilkar: 'termini',
+    cookies: 'cookie',
+    journal: 'diario-dei-sogni',
+    kalkulator: 'calcolatore',
+    symboler: 'simboli',
   },
 } as const;

@@ -88,6 +88,11 @@ const NOTISER: Record<Lang, Notis> = {
     tekst:
       'Droomduiding is reflectie, geen diagnose. Als de inhoud van de droom of dit artikel sterke gevoelens oproept, praat dan met iemand die je vertrouwt of neem contact op met 113 Zelfmoordpreventie — gratis te bereiken op 113.',
   },
+  it: {
+    label: 'Spunto di riflessione',
+    tekst:
+      "L'interpretazione dei sogni è riflessione, non diagnosi. Se il contenuto del sogno o questo articolo suscitano emozioni forti, parlane con qualcuno di cui ti fidi oppure contatta Telefono Amico Italia allo 02 2327 2327, attivo tutti i giorni 24 ore su 24.",
+  },
 };
 
 export interface SensitivtNotis {

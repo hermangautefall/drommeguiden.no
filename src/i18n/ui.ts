@@ -387,6 +387,61 @@ export const ui = {
     'dato.publisert': 'Gepubliceerd',
     'dato.oppdatert': 'Bijgewerkt',
   },
+  it: {
+    'nav.symboler': 'Simboli',
+    'nav.kategorier': 'Categorie',
+    'nav.guider': 'Guide',
+    'nav.sovn': 'Sonno',
+    'nav.omOss': 'Chi siamo',
+    'nav.kontakt': 'Contatti',
+    'nav.personvern': 'Privacy',
+    'nav.vilkar': 'Termini',
+    'nav.journal': 'Diario dei sogni',
+    'nav.kalkulatorer': 'Calcolatori',
+
+    'cta.utforskSymboler': 'Esplora i simboli',
+    'cta.lesMer': 'Leggi di più',
+    'cta.tilbake': 'Indietro',
+    'cta.lesGuidene': 'Leggi le guide',
+
+    'hero.undertittel': 'Scopri la guida dei sogni',
+    'hero.beskrivelse': 'Cerca tra più di 200 simboli onirici — dai serpenti al mare, dai denti al volo. Basata sia sulla ricerca sia sulle tradizioni popolari.',
+
+    'sok.placeholder': 'Cerca un simbolo onirico...',
+
+    'footer.tagline': 'La tua guida ai sogni e al loro significato.',
+    'footer.utforsk': 'Esplora',
+    'footer.populart': 'Popolari',
+    'footer.info': 'Info',
+    'footer.copyright': 'Tutti i diritti riservati.',
+
+    'symbol.tolkningerTittel': 'Interpretazioni comuni',
+    'symbol.tlDr': 'Interpretazione rapida',
+    'symbol.metaPublisert': 'Pubblicato',
+    'symbol.lesetid': 'min di lettura',
+    'symbol.relaterte': 'Simboli onirici correlati',
+    'symbol.utforskVidere': 'Continua a esplorare',
+
+    'sovn.tittel': 'Sonno',
+    'sovn.subtitle': 'Scienza, abitudini e notti migliori — tutto quello che devi sapere sul sonno, sulla base della ricerca.',
+    'sovn.artikler': 'articoli',
+    'sovn.seksjon': 'La sezione sul sonno',
+    'sovn.forbindelsen': 'Il legame',
+    'sovn.bridgeTittel': 'Sonno e sogni sono collegati',
+    'sovn.bridgeTekst': 'I sogni nascono durante il sonno REM — e la qualità del tuo sonno determina direttamente ciò che sogni. Esplora più di 200 simboli onirici nella nostra guida completa.',
+    'sovn.bridgeCta': 'Esplora i simboli onirici',
+
+    'sitemap.alle': 'Tutti i simboli onirici',
+    'sitemap.alleSovn': 'Tutti gli articoli sul sonno',
+    'sitemap.alleGuider': 'Tutte le guide',
+    'sitemap.alleKategorier': 'Tutte le categorie',
+
+    'lang.label': 'Lingua',
+    'lang.bytt': 'Cambia lingua',
+
+    'dato.publisert': 'Pubblicato',
+    'dato.oppdatert': 'Aggiornato',
+  },
 } as const satisfies Record<Lang, Record<string, string>>;
 
 export type UIKey = keyof typeof ui.nb;

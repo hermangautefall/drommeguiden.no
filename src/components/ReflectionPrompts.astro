@@ -120,11 +120,25 @@ const labelsByLang: Record<Lang, {
     delete: 'Verwijderen',
     confirmDelete: 'Deze reflectie verwijderen?',
   },
+  it: {
+    heading: 'La Guida dei Sogni consiglia',
+    intro: 'I sogni danno di rado una risposta semplice — ti parlano per immagini e sensazioni. Chiediti:',
+    q1: 'Quale sensazione ti è rimasta addosso al risveglio?',
+    q2: 'Che cosa sta succedendo nella tua vita in questo momento?',
+    q3: `Hai sognato ${displayName} altre volte?`,
+    placeholder: 'Scrivi qui la tua riflessione...',
+    save: 'Salva la mia riflessione',
+    saved: 'Salvata!',
+    previousTitle: 'Riflessioni precedenti',
+    previousEmpty: 'Nessuna riflessione salvata — comincia qui sopra.',
+    delete: 'Elimina',
+    confirmDelete: 'Vuoi eliminare questa riflessione?',
+  },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
 const questions = [labels.q1, labels.q2, labels.q3];
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL', it: 'it-IT' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 ---
 

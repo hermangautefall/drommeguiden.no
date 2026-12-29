@@ -30,6 +30,7 @@ const SAMLING: Record<Lang, string> = {
   en: 'kategorier-en',
   fr: 'kategorier-fr',
   nl: 'kategorier-nl',
+  it: 'kategorier-it',
 };
 
 const BASE = 'https://drommeguiden.no';

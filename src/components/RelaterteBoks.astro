@@ -10,9 +10,9 @@ interface Props {
 }
 
 const { relaterte, lang = defaultLang } = Astro.props;
-const labelByLang: Record<Lang, string> = { nb: 'Utforsk videre', sv: 'Utforska vidare', da: 'Udforsk videre', de: 'Weiter erkunden', en: 'Explore further', fr: 'Poursuivre l’exploration', nl: 'Verder verkennen' };
+const labelByLang: Record<Lang, string> = { nb: 'Utforsk videre', sv: 'Utforska vidare', da: 'Udforsk videre', de: 'Weiter erkunden', en: 'Explore further', fr: 'Poursuivre l’exploration', nl: 'Verder verkennen', it: 'Continua a esplorare' };
 const label = labelByLang[lang] ?? labelByLang.nb;
-const titleByLang: Record<Lang, string> = { nb: 'Relaterte drømmesymboler', sv: 'Relaterade drömsymboler', da: 'Relaterede drømmesymboler', de: 'Verwandte Traumsymbole', en: 'Related dream symbols', fr: 'Symboles oniriques associés', nl: 'Verwante droomsymbolen' };
+const titleByLang: Record<Lang, string> = { nb: 'Relaterte drømmesymboler', sv: 'Relaterade drömsymboler', da: 'Relaterede drømmesymboler', de: 'Verwandte Traumsymbole', en: 'Related dream symbols', fr: 'Symboles oniriques associés', nl: 'Verwante droomsymbolen', it: 'Simboli onirici correlati' };
 const title = titleByLang[lang] ?? titleByLang.nb;
 
 // Dropp slugger uten artikkel — de ble tidligere rendret som doede lenker

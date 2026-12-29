@@ -231,4 +231,24 @@ export const collections = {
     loader: glob({ pattern: '**/*.md', base: './src/content/symboler-nl' }),
     schema: symbolerSchema,
   }),
+  'drommer-it': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/drommer-it' }),
+    schema: drommerSchema,
+  }),
+  'sovn-it': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/sovn-it' }),
+    schema: sovnSchema,
+  }),
+  'guider-it': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/guider-it' }),
+    schema: looseSchema,
+  }),
+  'kategorier-it': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/kategorier-it' }),
+    schema: looseSchema,
+  }),
+  'symboler-it': defineCollection({
+    loader: glob({ pattern: '**/*.md', base: './src/content/symboler-it' }),
+    schema: symbolerSchema,
+  }),
 };

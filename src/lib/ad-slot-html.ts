@@ -23,7 +23,7 @@ export function adSlotHtml(opts: AdSlotOptions): string {
   // spraakdekning.py kartet. Etiketten rendres faktisk paa hver symbol- og
   // soevnside, saa et manglende spraak gir «Annonse» til lesere som ikke
   // leser norsk.
-  const labelByLang: Record<Lang, string> = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement', fr: 'Publicité', nl: 'Advertentie' };
+  const labelByLang: Record<Lang, string> = { nb: 'Annonse', sv: 'Annons', da: 'Annonce', de: 'Anzeige', en: 'Advertisement', fr: 'Publicité', nl: 'Advertentie', it: 'Pubblicità' };
   const label = labelByLang[lang] ?? labelByLang.nb;
   const isPlaceholder = slotId === 'placeholder';
 

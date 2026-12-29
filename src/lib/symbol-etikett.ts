@@ -10,7 +10,7 @@ import type { Lang } from '../i18n/config';
  * `text-transform: capitalize` ble det «Avdod Person». Etiketten utledes nå
  * fra artikkelens egen tittel.
  */
-const MAPPE: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr', nl: 'drommer-nl' };
+const MAPPE: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr', nl: 'drommer-nl', it: 'drommer-it' };
 
 /**
  * Halen er en spoersmaalsformulering etter tankestrek. Moenstret er generisk
@@ -28,6 +28,7 @@ const HALE: Record<Lang, RegExp> = {
   // tar baade det og et vanlig, slik at halen kuttes uansett hvilket som sto der.
   fr: / — [^—]*[?]$/,
   nl: / — [^—]*\?$/,
+  it: / — [^—]*\?$/,
 };
 
 const HODE: Record<Lang, RegExp> = {
@@ -43,6 +44,10 @@ const HODE: Record<Lang, RegExp> = {
   // Nederlandsk foelger de germanske: hodet kan strykes rent, og
   // «slangen» staar igjen som en etikett som passer i en setning.
   nl: /^Dromen over |^Dromen van |^Gedroomd over /i,
+  // Italiensk: «Sognare X» er grunnformen. «Sognare di» tar infinitiv
+  // («sognare di volare»), «Sogni di» staar i noen titler som begynner med
+  // substantivet. Alle tre kuttes, slik at etiketten blir selve symbolet.
+  it: /^Sognare di |^Sognare |^Sogni di |^Sognato /i,
 };
 
 /**
@@ -103,6 +108,7 @@ const STED: Record<Lang, RegExp> = {
   en: / in dreams$| in a dream$| in the dream$/i,
   fr: / en rêve$| dans un rêve$| dans les rêves$| dans le rêve$/i,
   nl: / in dromen$| in een droom$| in de droom$/i,
+  it: / nei sogni$| in sogno$| nel sogno$| in un sogno$/i,
 };
 
 /**
@@ -185,6 +191,7 @@ const OVERSTYR: Record<Lang, Record<string, string>> = {
   // Fylles naar de nederlandske titlene finnes. Tom er riktigere enn
   // gjettede unntak: et unntak som ikke treffer, skjuler at det mangler.
   nl: {},
+  it: {},
 };
 
 function storForbokstav(s: string): string {

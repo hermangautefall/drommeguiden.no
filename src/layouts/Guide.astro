@@ -39,11 +39,12 @@ const labelsByLang: Record<Lang, { hjem: string; guider: string; breadcrumb: str
   en: { hjem: 'Home', guider: 'Guides', breadcrumb: 'Breadcrumbs', lesetid: 'min read', innhold: 'Contents', byline: 'Written by', oppdatert: 'Last updated' },
   fr: { hjem: 'Accueil', guider: 'Guides', breadcrumb: 'Fil d’Ariane', lesetid: 'min de lecture', innhold: 'Sommaire', byline: 'Écrit par', oppdatert: 'Dernière mise à jour' },
   nl: { hjem: 'Home', guider: 'Gidsen', breadcrumb: 'Kruimelpad', lesetid: 'min leestijd', innhold: 'Inhoud', byline: 'Geschreven door', oppdatert: 'Laatst bijgewerkt' },
+  it: { hjem: 'Home', guider: 'Guide', breadcrumb: 'Percorso di navigazione', lesetid: 'min di lettura', innhold: 'Indice', byline: 'Scritto da', oppdatert: 'Ultimo aggiornamento' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
 const canonical = `https://drommeguiden.no${pathFor(lang, 'guider', slug)}`;
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL', it: 'it-IT' };
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(dateLocaleByLang[lang] ?? 'nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
 const aboutUrl = pathFor(lang, 'omOss');

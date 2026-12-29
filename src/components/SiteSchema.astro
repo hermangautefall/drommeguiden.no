@@ -54,6 +54,12 @@ const configByLang: Record<Lang, { name: string; url: string; inLanguage: string
     inLanguage: 'nl',
     searchTarget: `${baseSite}/nl/dromen/?q={search_term_string}`,
   },
+  it: {
+    name: 'La Guida dei Sogni',
+    url: `${baseSite}/it/`,
+    inLanguage: 'it',
+    searchTarget: `${baseSite}/it/sogni/?q={search_term_string}`,
+  },
 };
 const config = configByLang[lang] ?? configByLang.nb;
 

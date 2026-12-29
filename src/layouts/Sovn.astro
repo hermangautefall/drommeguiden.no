@@ -103,6 +103,14 @@ const kategoriMapNl: Record<string, { label: string; color: string; bg: string }
   produkter: { label: 'Producten', color: '#B8960C', bg: 'rgba(184, 150, 12, 0.1)' },
   psykologi: { label: 'Slaappsychologie', color: '#9B7FBF', bg: 'rgba(155, 127, 191, 0.1)' },
 };
+const kategoriMapIt: Record<string, { label: string; color: string; bg: string }> = {
+  vitenskap: { label: 'Scienza del sonno', color: '#7B6FA0', bg: 'rgba(123, 111, 160, 0.1)' },
+  hygiene: { label: 'Igiene del sonno', color: '#1D9E75', bg: 'rgba(29, 158, 117, 0.1)' },
+  lidelser: { label: 'Disturbi del sonno', color: '#C07050', bg: 'rgba(192, 112, 80, 0.1)' },
+  livsfaser: { label: 'Fasi della vita', color: '#4A8BBF', bg: 'rgba(74, 139, 191, 0.1)' },
+  produkter: { label: 'Prodotti', color: '#B8960C', bg: 'rgba(184, 150, 12, 0.1)' },
+  psykologi: { label: 'Psicologia del sonno', color: '#9B7FBF', bg: 'rgba(155, 127, 191, 0.1)' },
+};
 const kategoriMapByLang: Record<Lang, Record<string, { label: string; color: string; bg: string }>> = {
   nb: kategoriMapNb,
   sv: kategoriMapSv,
@@ -111,6 +119,7 @@ const kategoriMapByLang: Record<Lang, Record<string, { label: string; color: str
   en: kategoriMapEn,
   fr: kategoriMapFr,
   nl: kategoriMapNl,
+  it: kategoriMapIt,
 };
 const kategoriMap = kategoriMapByLang[lang] ?? kategoriMapByLang.nb;
 const kat = kategoriMap[kategori] || kategoriMap.vitenskap;
@@ -123,12 +132,13 @@ const labelsByLang: Record<Lang, { hjem: string; sovn: string; breadcrumb: strin
   en: { hjem: 'Home', sovn: 'Sleep', breadcrumb: 'Breadcrumbs', lesetid: 'min read', oppdatert: 'Updated', innhold: 'Contents', relatert: 'Related', lesMer: 'Read more about sleep', fraGuiden: 'From the dream guide', drommerOgSovn: 'Dreams and sleep', guideLabel: 'Guide', dateLocale: 'en-GB' },
   fr: { hjem: 'Accueil', sovn: 'Sommeil', breadcrumb: 'Fil d’Ariane', lesetid: 'min de lecture', oppdatert: 'Mis à jour', innhold: 'Sommaire', relatert: 'Associé', lesMer: 'En savoir plus sur le sommeil', fraGuiden: 'Du Guide des Rêves', drommerOgSovn: 'Rêves et sommeil', guideLabel: 'Guide', dateLocale: 'fr-FR' },
   nl: { hjem: 'Home', sovn: 'Slaap', breadcrumb: 'Kruimelpad', lesetid: 'min leestijd', oppdatert: 'Bijgewerkt', innhold: 'Inhoud', relatert: 'Gerelateerd', lesMer: 'Meer lezen over slaap', fraGuiden: 'Uit De Droomgids', drommerOgSovn: 'Dromen en slaap', guideLabel: 'Gids', dateLocale: 'nl-NL' },
+  it: { hjem: 'Home', sovn: 'Sonno', breadcrumb: 'Percorso di navigazione', lesetid: 'min di lettura', oppdatert: 'Aggiornato', innhold: 'Indice', relatert: 'Correlati', lesMer: 'Altro sul sonno', fraGuiden: 'Da La Guida dei Sogni', drommerOgSovn: 'Sogni e sonno', guideLabel: 'Guida', dateLocale: 'it-IT' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
-const sovnCollectionByLang: Record<Lang, string> = { nb: 'sovn', sv: 'sovn-sv', da: 'sovn-da', de: 'sovn-de', en: 'sovn-en', fr: 'sovn-fr', nl: 'sovn-nl' };
+const sovnCollectionByLang: Record<Lang, string> = { nb: 'sovn', sv: 'sovn-sv', da: 'sovn-da', de: 'sovn-de', en: 'sovn-en', fr: 'sovn-fr', nl: 'sovn-nl', it: 'sovn-it' };
 const sovnCollection = sovnCollectionByLang[lang] ?? sovnCollectionByLang.nb;
-const guiderCollectionByLang: Record<Lang, string> = { nb: 'guider', sv: 'guider-sv', da: 'guider-da', de: 'guider-de', en: 'guider-en', fr: 'guider-fr', nl: 'guider-nl' };
+const guiderCollectionByLang: Record<Lang, string> = { nb: 'guider', sv: 'guider-sv', da: 'guider-da', de: 'guider-de', en: 'guider-en', fr: 'guider-fr', nl: 'guider-nl', it: 'guider-it' };
 const guiderCollection = guiderCollectionByLang[lang] ?? guiderCollectionByLang.nb;
 
 const alleSovn = await getCollection(sovnCollection as any);
@@ -141,7 +151,7 @@ const relaterteGuiderArtikler = (relaterte_guider || [])
   .map(s => alleGuider.find((g: any) => g.data.slug === s))
   .filter(Boolean);
 
-const drommerCollectionByLang: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr', nl: 'drommer-nl' };
+const drommerCollectionByLang: Record<Lang, string> = { nb: 'drommer', sv: 'drommer-sv', da: 'drommer-da', de: 'drommer-de', en: 'drommer-en', fr: 'drommer-fr', nl: 'drommer-nl', it: 'drommer-it' };
 const drommerCollection = drommerCollectionByLang[lang] ?? drommerCollectionByLang.nb;
 const alleDrommer = await getCollection(drommerCollection as any);
 const relaterteDrommerArtikler = (relaterte_drommer || [])
@@ -151,9 +161,9 @@ const relaterteDrommerArtikler = (relaterte_drommer || [])
 const baseSite = 'https://drommeguiden.no';
 const canonical = `${baseSite}${pathFor(lang, 'sovn', slug)}`;
 
-const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/', nl: '/nl/over-ons/' };
+const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/', nl: '/nl/over-ons/', it: '/it/chi-siamo/' };
 const aboutUrl = aboutUrlByLang[lang] ?? aboutUrlByLang.nb;
-const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par', nl: 'Geschreven door' };
+const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par', nl: 'Geschreven door', it: 'Scritto da' };
 const bylineLabel = bylineLabelByLang[lang] ?? bylineLabelByLang.nb;
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(labels.dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
@@ -166,9 +176,10 @@ const disclaimerByLang: Record<Lang, string> = {
   en: 'This article is meant as general information and reflection, not medical advice. If you have persistent sleep problems or serious symptoms, please see a doctor or other healthcare professional.',
   fr: 'Cet article est une information générale et une invitation à la réflexion, pas un avis médical. En cas de troubles du sommeil persistants ou de symptômes sérieux, consultez votre médecin ou un autre professionnel de santé.',
   nl: 'Dit artikel is bedoeld als algemene informatie en reflectie, niet als medisch advies. Heb je aanhoudende slaapproblemen of ernstige klachten, neem dan contact op met je huisarts of een andere zorgverlener.',
+  it: 'Questo articolo è pensato come informazione generale e spunto di riflessione, non come consulenza medica. Se hai disturbi del sonno persistenti o sintomi gravi, rivolgiti al tuo medico di base o a un altro professionista sanitario.',
 };
 const disclaimer = disclaimerByLang[lang] ?? disclaimerByLang.nb;
-const disclaimerLabelByLang: Record<Lang, string> = { nb: 'Viktig', sv: 'Viktigt', da: 'Vigtigt', de: 'Wichtig', en: 'Important', fr: 'Important', nl: 'Belangrijk' };
+const disclaimerLabelByLang: Record<Lang, string> = { nb: 'Viktig', sv: 'Viktigt', da: 'Vigtigt', de: 'Wichtig', en: 'Important', fr: 'Important', nl: 'Belangrijk', it: 'Importante' };
 const disclaimerLabel = disclaimerLabelByLang[lang] ?? disclaimerLabelByLang.nb;
 
 const crumbs = [

@@ -23,7 +23,7 @@ import re
 import sys
 import pathlib
 
-SPRAAK = ['nb', 'sv', 'da', 'de', 'en', 'fr', 'nl']
+SPRAAK = ['nb', 'sv', 'da', 'de', 'en', 'fr', 'nl', 'it']
 MAPPER = ['src/components', 'src/layouts', 'src/lib', 'src/pages', 'src/i18n']
 FILTYPER = ('.ts', '.astro', '.mjs')
 
@@ -299,7 +299,18 @@ def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
 
 
 if __name__ == '__main__':
-    maal = [a for a in sys.argv[1:] if a in SPRAAK] or SPRAAK
+    # Et ukjent argument ble foer filtrert bort, og lista falt tilbake til
+    # SPRAAK. `spraakdekning.py it` meldte da «0 kart mangler spraak» for de
+    # sju andre spraakene og gikk ut med 0 — altsaa groent lys for et spraak
+    # porten aldri hadde hoert om. Det er noeyaktig den blindsonen dette
+    # verktoeyet finnes for, og den satt i verktoeyet selv.
+    ukjent = [a for a in sys.argv[1:] if a not in SPRAAK]
+    if ukjent:
+        print(f'  ukjent spraak: {", ".join(ukjent)}')
+        print(f'  gyldige: {", ".join(SPRAAK)}')
+        print('  Et nytt spraak maa foerst legges inn i SPRAAK oeverst i fila.')
+        sys.exit(2)
+    maal = list(sys.argv[1:]) or SPRAAK
     funn = skann(maal)
     for sti, lnr, mangler in funn:
         print(f'  {sti}:{lnr}  mangler {", ".join(mangler)}')

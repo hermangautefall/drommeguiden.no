@@ -52,7 +52,7 @@ const { tittel, kortbeskrivelse, tolkninger_kort, relaterte_drommer, slug, dato,
 const resolvedAuthor = getAuthor(author);
 const forfatterNavn = resolvedAuthor.navnPerSprak?.[lang] ?? resolvedAuthor.name;
 const og = await resolveOgImage(bilde);
-const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read', fr: 'min de lecture', nl: 'min leestijd' };
+const lesetidLabelByLang: Record<Lang, string> = { nb: 'min lesetid', sv: 'min läsning', da: 'min læsetid', de: 'Min. Lesezeit', en: 'min read', fr: 'min de lecture', nl: 'min leestijd', it: 'min di lettura' };
 const lesetidLabel = lesetidLabelByLang[lang] ?? lesetidLabelByLang.nb;
 const bildeFilnavn = bilde ? bilde.split('/').pop() : undefined;
 const displayTitle = tittel
@@ -73,13 +73,13 @@ const langConfig = languages[lang];
 const baseSite = 'https://drommeguiden.no';
 const canonical = `${baseSite}${pathFor(lang, 'symboler', slug)}`;
 
-const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/', nl: '/nl/over-ons/' };
+const aboutUrlByLang: Record<Lang, string> = { nb: '/om-oss/', sv: '/sv/om-oss/', da: '/da/om-os/', de: '/de/ueber-uns/', en: '/en/about/', fr: '/fr/a-propos/', nl: '/nl/over-ons/', it: '/it/chi-siamo/' };
 const aboutUrl = aboutUrlByLang[lang] ?? aboutUrlByLang.nb;
-const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par', nl: 'Geschreven door' };
+const bylineLabelByLang: Record<Lang, string> = { nb: 'Skrevet av', sv: 'Skriven av', da: 'Skrevet af', de: 'Geschrieben von', en: 'Written by', fr: 'Écrit par', nl: 'Geschreven door', it: 'Scritto da' };
 const bylineLabel = bylineLabelByLang[lang] ?? bylineLabelByLang.nb;
-const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated', fr: 'Dernière mise à jour', nl: 'Laatst bijgewerkt' };
+const oppdatertLabelByLang: Record<Lang, string> = { nb: 'Sist oppdatert', sv: 'Senast uppdaterad', da: 'Sidst opdateret', de: 'Zuletzt aktualisiert', en: 'Last updated', fr: 'Dernière mise à jour', nl: 'Laatst bijgewerkt', it: 'Ultimo aggiornamento' };
 const oppdatertLabel = oppdatertLabelByLang[lang] ?? oppdatertLabelByLang.nb;
-const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL' };
+const dateLocaleByLang: Record<Lang, string> = { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK', de: 'de-DE', en: 'en-GB', fr: 'fr-FR', nl: 'nl-NL', it: 'it-IT' };
 const dateLocale = dateLocaleByLang[lang] ?? dateLocaleByLang.nb;
 const oppdatertDato = oppdatert ?? dato;
 const oppdatertFmt = oppdatertDato.toLocaleDateString(dateLocale, { day: 'numeric', month: 'long', year: 'numeric' });
@@ -94,6 +94,7 @@ const labelsByLang: Record<Lang, { hjem: string; symboler: string; breadcrumb: s
   en: { hjem: 'Home', symboler: 'Symbols', breadcrumb: 'Breadcrumbs' },
   fr: { hjem: 'Accueil', symboler: 'Symboles', breadcrumb: 'Fil d’Ariane' },
   nl: { hjem: 'Home', symboler: 'Symbolen', breadcrumb: 'Kruimelpad' },
+  it: { hjem: 'Home', symboler: 'Simboli', breadcrumb: 'Percorso di navigazione' },
 };
 const labels = labelsByLang[lang] ?? labelsByLang.nb;
 
@@ -105,6 +106,7 @@ const seksjonsnavnByLang: Record<Lang, string> = {
   en: 'Symbol meaning',
   fr: 'Signification du symbole',
   nl: 'Symboolbetekenis',
+  it: 'Significato del simbolo',
 };
 const seksjonsnavn = seksjonsnavnByLang[lang] ?? seksjonsnavnByLang.nb;
 
@@ -300,6 +302,11 @@ const crumbs = [
                 `${symbol}: wat betekent dit symbool?`,
                 `${symbol}: wat is de symboliek?`,
                 `${symbol}: is het een voorteken?`,
+              ],
+              it: [
+                `${symbol}: cosa significa questo simbolo?`,
+                `${symbol}: qual è il simbolismo?`,
+                `${symbol}: è un presagio?`,
               ],
             };
             const patterns = patternsByLang[lang] ?? patternsByLang.nb;
