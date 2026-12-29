@@ -72,7 +72,7 @@ const artiklerPerKategori = kategorier.map(kat => ({
                 </div>
               )}
               <div class="sovn-article-body">
-                <span class="sovn-article-meta">{art.data.leseminutter} min di lettura</span>
+                {art.data.leseminutter && <span class="sovn-article-meta">{art.data.leseminutter} min di lettura</span>}
                 <h3 class="sovn-article-title">{art.data.tittel}</h3>
                 <p class="sovn-article-desc">{art.data.kortbeskrivelse}</p>
               </div>
