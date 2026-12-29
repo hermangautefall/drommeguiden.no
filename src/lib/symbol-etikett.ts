@@ -151,6 +151,24 @@ const ARTIKKEL_FR = /^(?:un|une|des|le|la|les|du|votre|vos|son|sa|ses)\s+|^l['\u
  */
 const ARTIKKEL_NL = /^(?:een|het|de)\s+(?=\S)/i;
 
+/**
+ * Italiensk har flest artikler av alle spraakene her: bestemt «il», «lo»,
+ * «la», «i», «gli», «le», ubestemt «un», «uno», «una», pluss de elliderte
+ * «l'» og «un'» som ikke har mellomrom etter seg og derfor maa ha egne
+ * alternativer, slik «l'» har det i ARTIKKEL_FR.
+ *
+ * Uten dette klumpet hele registeret seg under tre bokstaver: «Un gatto»,
+ * «Un koala», «Una casa» og «Uno xilofono» under U, «Il mare», «I jeans» og
+ * «Il whisky» under I, «La morte» og «Lo yoga» under L. Verre: de fem
+ * laanebokstavene J, K, W, X og Y ville aldri blitt tatt i bruk, fordi ordet
+ * som avgjoer bokstaven aldri staar foerst. Det er nettopp de bokstavene den
+ * italienske A-Z-siden holder av plass til.
+ *
+ * At «la», «le» og «i» ogsaa er pronomen gjoer ikke noe: moensteret river
+ * bare av et ord med etterfoelgende mellomrom heilt i starten av etiketten.
+ */
+const ARTIKKEL_IT = /^(?:un|uno|una|il|lo|la|i|gli|le)\s+(?=\S)|^(?:un|l)['\u2019]/i;
+
 /** Tysk boeyer artikkelen etter kasus: «Traeume von einer …» gir «einer …». */
 const ARTIKKEL_DE = /^(?:der|die|das|den|dem|des|ein|eine|einer|einem|einen|eines) (?=\S)/i;
 
@@ -282,6 +300,7 @@ export function kortTittel(
   if (lang === 'en' && utenArtikkel) s = s.replace(ARTIKKEL_EN, '');
   if (lang === 'fr' && utenArtikkel) s = s.replace(ARTIKKEL_FR, '');
   if (lang === 'nl' && utenArtikkel) s = s.replace(ARTIKKEL_NL, '');
+  if (lang === 'it' && utenArtikkel) s = s.replace(ARTIKKEL_IT, '');
   const stor = storForbokstav(s.trim());
   return lang === 'de' ? deNominativ(stor) : stor;
 }

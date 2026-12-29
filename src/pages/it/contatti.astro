@@ -1,0 +1,53 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="it"
+  tittel="Contatti"
+  beskrivelse="Una domanda su un simbolo onirico, un suggerimento su qualcosa che ci manca o una correzione? Scrivici — leggiamo tutti i messaggi che riceviamo."
+  canonicalUrl="https://drommeguiden.no/it/contatti/"
+  alternates={alternatesFor('kontakt')}
+>
+  <div class="static-page">
+    <span class="static-label">Contatti</span>
+    <h1 class="static-title">Mettiti in contatto con noi</h1>
+
+    <div class="prose">
+      <p>
+        Ci fa piacere sentire i nostri lettori. Che tu abbia una domanda su un simbolo onirico, voglia proporre un simbolo che ci manca o semplicemente condividere un sogno che non ti lascia in pace — leggiamo tutti i messaggi.
+      </p>
+
+      <p>Scrivici a questo indirizzo:</p>
+
+      <p class="kontakt-email">
+        <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>
+      </p>
+
+      <p>
+        Cerchiamo di rispondere entro qualche giorno lavorativo. Indica pure l’oggetto del tuo messaggio nel campo apposito: ci aiuta a risponderti meglio.
+      </p>
+
+      <h2>Le correzioni sono benvenute</h2>
+      <p>
+        Hai trovato un errore di fatto, un passaggio poco chiaro o una prospettiva culturale che abbiamo frainteso? Faccelo sapere. La Guida dei Sogni è un progetto vivo, e la sua qualità dipende dai lettori che ci segnalano quello che non torna.
+      </p>
+
+      <h2>Che cosa non offriamo</h2>
+      <p>
+        La Guida dei Sogni non offre interpretazioni personali dei tuoi sogni né consulenza terapeutica. Se soffri di incubi ricorrenti o di problemi di sonno che incidono sulla tua vita quotidiana, ti consigliamo di parlarne con il tuo medico di famiglia.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

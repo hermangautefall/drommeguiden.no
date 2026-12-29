@@ -1,0 +1,73 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="it"
+  tittel="Termini di utilizzo"
+  beskrivelse="I termini di utilizzo de La Guida dei Sogni: che cosa sono e che cosa non sono i contenuti, diritto d’autore, limitazione di responsabilità e pubblicità."
+  canonicalUrl="https://drommeguiden.no/it/termini/"
+  alternates={alternatesFor('vilkar')}
+>
+  <div class="static-page">
+    <span class="static-label">Termini</span>
+    <h1 class="static-title">Termini di utilizzo</h1>
+
+    <div class="prose">
+      <p>
+        Usando drommeguiden.no accetti i termini qui sotto. Ultimo aggiornamento: 11 settembre 2026.
+      </p>
+
+      <h2>Che cosa sono i contenuti</h2>
+      <p>
+        La Guida dei Sogni è una risorsa editoriale su sogni e sonno. I contenuti si basano sulla letteratura psicologica, sulla ricerca sul sonno e sulla storia culturale, e sono scritti per far riflettere — non per dare una risposta definitiva.
+      </p>
+
+      <h2>Che cosa non sono i contenuti</h2>
+      <p>
+        Non siamo psicologi, non siamo medici e non siamo terapeuti. Niente di quello che trovi sul sito è un consiglio medico, psicologico o legale, e niente sostituisce l’aiuto professionale. L’interpretazione dei sogni è riflessione, non diagnosi.
+      </p>
+      <p>
+        Non sosteniamo che i sogni predicano il futuro. Quando riportiamo le credenze popolari e la tradizione onirica nordica, lo facciamo come storia culturale.
+      </p>
+
+      <h2>Cerca aiuto quando ne hai bisogno</h2>
+      <p>
+        Se soffri di incubi ricorrenti, di gravi problemi di sonno o di difficoltà psichiche, rivolgiti al tuo medico di famiglia. Se stai attraversando un periodo difficile, puoi chiamare Telefono Amico Italia allo 02 2327 2327, attivo tutti i giorni 24 ore su 24.</p>
+
+      <h2>Diritto d’autore</h2>
+      <p>
+        I testi del sito sono opera nostra e non possono essere copiati o ripubblicati senza un accordo preventivo. Brevi citazioni con la fonte chiaramente indicata e un link sono benvenute. Le immagini provengono da Pexels e sono accreditate con il nome in ogni articolo.
+      </p>
+
+      <h2>Pubblicità e link partner</h2>
+      <p>
+        Il sito è finanziato dalla pubblicità. Alcuni annunci sono <strong>link partner</strong>: riceviamo una commissione se clicchi e acquisti qualcosa. Tutti gli annunci sono contrassegnati dall’etichetta «Pubblicità», e un acquisto non ti costa più che rivolgerti direttamente al fornitore.
+      </p>
+      <p>
+        Il fatto che un annuncio venga mostrato non è una raccomandazione editoriale. Non garantiamo per i prodotti e non ci assumiamo responsabilità per gli accordi che prendi con terze parti.
+      </p>
+
+      <h2>Limitazione di responsabilità</h2>
+      <p>
+        Facciamo del nostro meglio per tenere i contenuti corretti e aggiornati, ma non possiamo garantire che tutto sia privo di errori in ogni momento. Usi il sito a tuo rischio. Se trovi un errore, ci fa piacere saperlo.
+      </p>
+
+      <h2>Modifiche</h2>
+      <p>
+        I termini possono essere aggiornati. Le modifiche importanti vengono segnalate con una nuova data in cima alla pagina.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

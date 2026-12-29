@@ -236,6 +236,22 @@ function buildAllEntries(srcDir = 'src') {
     }
   }
 
+  // A-til-AA-siden hoerer til droemmeseksjonen, men staar som en egen statisk
+  // rad og fanges derfor ikke av loekken over. Siden setter `noindex` naar
+  // samlingen er tom, og en noindex-side i sitemapen er en selvmotsigelse: vi
+  // ber Google hente en side vi samtidig ber den la vaere aa indeksere.
+  // Den italienske utgaven lanserte med tomt korpus og ble dermed den eneste
+  // siden paa aatte spraak som laa i sitemapen med noindex satt.
+  const drommeSeksjonen = SEKSJONER.find((s) => s.navn === 'drommer');
+  const aTilAaRaden = statiske.find((r) => r.nb && r.nb[0].endsWith('/a-til-aa/'));
+  if (drommeSeksjonen && aTilAaRaden) {
+    for (const l of SPRAAK) {
+      const liste = drommeSeksjonen.data[l];
+      if (liste && liste.length) continue;
+      if (aTilAaRaden[l]) tommeSeksjoner.add(aTilAaRaden[l][0]);
+    }
+  }
+
   for (const rad of statiske) {
     const finnes = {};
     for (const l of SPRAAK) {

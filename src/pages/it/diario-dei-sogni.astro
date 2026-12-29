@@ -1,0 +1,140 @@
+---
+import Base from '../../layouts/Base.astro';
+import Drommejournal from '../../components/Drommejournal.astro';
+import { alternatesFor } from '../../lib/statiske-alternates';
+import { finnesSlugger } from '../../lib/sections';
+
+/*
+ * De nederlandske dypenkene nederst peker rett paa to symbolsider. Paa
+ * italiensk finnes de ikke ennaa — `drommer-it` er tom til de 241 sidene er
+ * skrevet — saa en fast lenke ville vaert doed fra foerste deploy.
+ *
+ * finnesSlugger er bygget for akkurat dette (Footer.astro bruker den av
+ * samme grunn, etter 22 doede tyske lenker), og lenkene dukker opp av seg
+ * selv naar artiklene kommer. Sluggene er de samme som Footer.astro og den
+ * italienske forsiden alt bruker: `perdere-i-denti` og `cadere`.
+ */
+const FORSLAG = [
+  { slug: 'perdere-i-denti', label: 'perdere i denti' },
+  { slug: 'cadere', label: 'cadere' },
+];
+const finnes = finnesSlugger('it', FORSLAG.map((f) => f.slug));
+const forslag = FORSLAG.filter((f) => finnes.has(f.slug));
+---
+
+<Base
+  lang="it"
+  tittel="Diario dei sogni"
+  beskrivelse="Un diario dei sogni semplice da compilare ogni mattina. Annota il sogno, riconosci i simboli e guarda emergere gli schemi. Tutto resta nel tuo browser."
+  canonicalUrl="https://drommeguiden.no/it/diario-dei-sogni/"
+  alternates={alternatesFor('journal')}
+>
+  <div class="journal-side">
+    <span class="static-label">Strumento</span>
+    <h1 class="static-title">Diario dei sogni</h1>
+
+    <div class="prose journal-intro">
+      <p>
+        Quello che ricordi di un sogno svanisce in fretta. I primi minuti dopo il risveglio
+        sono di solito gli unici che hai — a colazione spesso ne resta soltanto
+        un'impressione. Per questo tenere un diario è la cosa più semplice ed efficace che
+        puoi fare per capire meglio i tuoi sogni: non perché scrivere interpreti qualcosa di
+        per sé, ma perché ti lascia qualcosa da rileggere.
+      </p>
+      <p>
+        Quello che rende utile il diario non è un singolo sogno. È ciò che ritorna. Un simbolo
+        che la prima volta avevi preso per un caso si rivela essere comparso otto volte in due
+        mesi. Una sensazione che associ agli incubi appartiene in realtà a un tipo di sogno
+        del tutto diverso. Schemi che di notte in notte restano invisibili diventano visibili
+        quando li metti uno sotto l'altro.
+      </p>
+    </div>
+
+    <Drommejournal lang="it" />
+
+    <div class="prose journal-rad">
+      <h2>Come ricavare il massimo dal diario</h2>
+      <p>
+        <strong>Scrivi prima di fare qualsiasi altra cosa.</strong> Metti via il telefono e
+        resta sdraiato. La memoria dei sogni si indebolisce in fretta non appena cominci a
+        pensare alla giornata. Se hai soltanto tre parole chiave, scrivi quelle tre.
+      </p>
+      <p>
+        <strong>Scrivi al presente.</strong> “Sono in un corridoio e la porta è chiusa a
+        chiave” evoca molto più di “ho sognato che ero in un corridoio”. Il presente ti
+        tiene dentro la scena, e i dettagli vengono più facilmente.
+      </p>
+      <p>
+        <strong>Annota la sensazione, non solo quello che succede.</strong> Due persone
+        possono sognare uno svolgimento quasi identico e svegliarsi per ragioni molto diverse.
+        La sensazione al risveglio è spesso l'indizio migliore di che cosa parlava il sogno —
+        ed è anche la prima cosa che dimentichi.
+      </p>
+      <p>
+        <strong>Segna i simboli, ma non interpretare subito.</strong> Segnare serve a poter
+        contare più avanti. L'interpretazione può aspettare che tu abbia quindici note e
+        qualcosa da confrontare.
+      </p>
+      <p>
+        <strong>Non scrivere ogni notte.</strong> La maggior parte di chi prova a tenere un
+        diario quotidiano molla entro due settimane. Tre mattine a settimana per sei mesi ti
+        lasciano molto di più di quindici giorni di fila.
+      </p>
+
+      <h2>Privacy e archiviazione</h2>
+      <p>
+        Il diario resta esclusivamente nel tuo browser, nel cosiddetto localStorage. Non viene
+        inviato niente a noi, non viene salvato niente su un server e non abbiamo alcun modo di
+        leggere quello che scrivi. Questo significa anche che il diario è legato esattamente a
+        questo browser su esattamente questo dispositivo: non ti segue sul telefono e sparisce
+        se cancelli i dati del browser o navighi in una finestra privata. È per questo che
+        esiste il pulsante di download — usalo ogni tanto.
+      </p>
+
+      <h2>Per approfondire</h2>
+      <p>
+        Se vuoi guardare più da vicino un simbolo in particolare, trovi le interpretazioni tra
+        i <a href="/it/sogni/">simboli onirici</a>, ordinati anche
+        <a href="/it/categoria/">per tema</a>.{forslag.length > 0 && (
+          <Fragment>
+            {' '}Se non sai da dove cominciare,{' '}
+            {forslag.map((f, i) => (
+              <Fragment>{i > 0 ? ' e ' : ''}<a href={`/it/sogni/${f.slug}/`}>{f.label}</a></Fragment>
+            ))}
+            {forslag.length > 1 ? ' sono' : ' è'} tra i sogni che più persone hanno fatto.
+          </Fragment>
+        )}
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .journal-side {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .static-label {
+    display: block;
+    font-family: var(--font-nav);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+  }
+  .static-title {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    color: var(--color-text-heading);
+    margin-bottom: 24px;
+    font-weight: 400;
+  }
+  @media (min-width: 768px) {
+    .static-title { font-size: 44px; }
+  }
+  .journal-intro { margin-bottom: 2.5rem; }
+  .journal-rad { margin-top: 3rem; }
+  .journal-rad h2 { margin-top: 2.5rem; }
+</style>

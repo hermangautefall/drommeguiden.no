@@ -1,0 +1,66 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="it"
+  tittel="Cookie"
+  beskrivelse="Come La Guida dei Sogni usa i cookie: quelli necessari, quelli per cui serve il tuo consenso e come puoi modificare le tue scelte in qualsiasi momento."
+  canonicalUrl="https://drommeguiden.no/it/cookie/"
+  alternates={alternatesFor('cookies')}
+>
+  <div class="static-page">
+    <span class="static-label">Cookie</span>
+    <h1 class="static-title">Informazioni sui cookie</h1>
+
+    <div class="prose">
+      <p>
+        Un cookie è un piccolo file di testo che un sito salva nel tuo browser. Alcuni servono a far funzionare il sito stesso; altri servono per le statistiche e la pubblicità e vengono installati solo se dici di sì. Ultimo aggiornamento: 11 settembre 2026.
+      </p>
+
+      <h2>Cookie necessari</h2>
+      <p>
+        Questi vengono installati da <strong>Cloudflare</strong>, che distribuisce il sito, e servono per la sicurezza e il funzionamento. Non puoi rifiutarli, perché senza questi cookie il sito non può essere mostrato. Non ti identificano come persona.
+      </p>
+
+      <h2>Statistiche</h2>
+      <p>
+        <strong>Google Analytics</strong> ci dice quali pagine vengono lette e per quanto tempo. Lo usiamo per decidere quali argomenti trattare per primi. I dati sono anonimi, e non possiamo vedere chi sono i visitatori.
+      </p>
+
+      <h2>Pubblicità</h2>
+      <p>
+        <strong>Google AdSense</strong> installa dei cookie per mostrare gli annunci e misurarne l’effetto. Se hai dato il consenso agli annunci personalizzati, possono essere usati anche per adattare quello che vedi.
+      </p>
+      <p>
+        I link partner (affiliazione) presenti sul sito usano i cookie del fornitore per registrare che il clic è arrivato da qui. Succede solo quando clicchi sull’annuncio, non quando lo vedi soltanto.
+      </p>
+
+      <h2>Il diario dei sogni non usa cookie</h2>
+      <p>
+        Il diario salva in <code>localStorage</code>, non nei cookie. Questo significa che il testo resta nel tuo browser e non viene mai inviato da nessuna parte — ma anche che sparisce se cancelli i dati del tuo browser.
+      </p>
+
+      <h2>Come modificare le tue scelte</h2>
+      <p>
+        Puoi modificare il tuo consenso in qualsiasi momento dalle impostazioni dei cookie del sito. Puoi anche bloccare o cancellare i cookie dalle impostazioni del tuo browser. Se blocchi tutti i cookie, alcune parti del sito potrebbero non funzionare più.
+      </p>
+
+      <h2>Domande</h2>
+      <p>
+        Scrivi a <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

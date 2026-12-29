@@ -257,6 +257,27 @@ def utypede_kart(tekst: str) -> list[tuple[int, set[str]]]:
     return ut
 
 
+def spraaklister(tekst: str) -> list[tuple[int, set[str]]]:
+    """Lister av spraakkoder — ikke kart noeklet paa spraak.
+
+    `supportedLangs: Lang[] = ['nb', …, 'nl']` i `src/i18n/config.ts` er en
+    liste. Alle de andre modusene her leter etter kart med spraaknoekler, saa
+    lista var usynlig for porten. `alternatesFor()` filtrerer paa den, saa da
+    italiensk ble lagt til manglet de italienske sidene i hvert eneste
+    hreflang-sett — ogsaa sitt eget — mens porten meldte 0 mangler.
+
+    Kravet om minst tre spraakkoder holder vanlige lister ute, samme avveining
+    som i `utypede_kart`.
+    """
+    ut = []
+    spraak = set(SPRAAK)
+    for m in re.finditer(r'\[([^\[\]]*)\]', tekst):
+        funnet = {k for k in re.findall(r"['\"]([a-z]{2})['\"]", m.group(1))}
+        if len(funnet & spraak) >= 3:
+            ut.append((m.start(), funnet & spraak))
+    return ut
+
+
 def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
     rot = pathlib.Path(__file__).resolve().parents[2]
     funn = []
@@ -270,6 +291,11 @@ def skann(maal: list[str]) -> list[tuple[str, int, list[str]]]:
                 apn = apnende_klamme(tekst, m.start())
                 if apn is not None:
                     treff.append((m, tekst[apn:m.start() + 1]))
+            for pos, noekler in spraaklister(tekst):
+                mangler = [s for s in maal if s not in noekler]
+                if mangler:
+                    funn.append((str(fil.relative_to(rot)),
+                                 tekst[:pos].count('\n') + 1, mangler))
             if fil.suffix == '.mjs' or fil.suffix == '.js':
                 for pos, noekler in utypede_kart(tekst):
                     mangler = [s for s in maal if s not in noekler]

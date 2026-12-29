@@ -1,0 +1,87 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  lang="it"
+  tittel="Informativa sulla privacy"
+  beskrivelse="Leggi l’informativa sulla privacy de La Guida dei Sogni: quali dati raccogliamo, perché lo facciamo, quali diritti hai in base al GDPR e come contattarci."
+  canonicalUrl="https://drommeguiden.no/it/privacy/"
+  alternates={alternatesFor('personvern')}
+>
+  <div class="static-page">
+    <span class="static-label">Privacy</span>
+    <h1 class="static-title">Informativa sulla privacy</h1>
+
+    <div class="prose">
+      <p>
+        Questa informativa descrive quali informazioni raccoglie drommeguiden.no, perché, e quali diritti hai. Ultimo aggiornamento: 11 settembre 2026.
+      </p>
+
+      <h2>Chi siamo</h2>
+      <p>
+        Drommeguiden.no è un sito editoriale su sogni e sonno. Il sito è statico e non ha account utente, non ha accesso con login e non ha un database di dati personali.
+      </p>
+
+      <h2>Le informazioni che raccogliamo</h2>
+      <p>
+        Non raccogliamo né il nome, né l’indirizzo e-mail, né altri dati di contatto, a meno che non sia tu a scriverci. Quello che raccogliamo passa per i servizi esterni descritti qui sotto e riguarda l’uso del sito — non te come persona.
+      </p>
+      <p>
+        Se ci scrivi per e-mail, conserviamo il tuo messaggio per il tempo necessario a risponderti.
+      </p>
+
+      <h2>I servizi che usiamo</h2>
+      <p>
+        <strong>Google Analytics</strong> ci fornisce statistiche anonime su quali pagine vengono visitate. <strong>Google AdSense</strong> mostra gli annunci e a questo scopo installa dei cookie. <strong>Cloudflare</strong> distribuisce il sito e installa i cookie tecnici necessari al suo funzionamento e alla sua sicurezza.
+      </p>
+
+      <h2>Pubblicità e link partner</h2>
+      <p>
+        Il sito è finanziato dalla pubblicità. Oltre ad AdSense mostriamo <strong>link partner</strong> (affiliazione) — annunci per i quali riceviamo una commissione se clicchi e acquisti qualcosa. Sono sempre contrassegnati dall’etichetta «Pubblicità» e non ti costano più che rivolgerti direttamente al fornitore.
+      </p>
+      <p>
+        Non raccomandiamo questi prodotti dal punto di vista editoriale. Il fatto che un annuncio compaia sul sito non è un giudizio da parte nostra.
+      </p>
+
+      <h2>Il diario dei sogni</h2>
+      <p>
+        Se scrivi nel <a href="/it/diario-dei-sogni/">diario dei sogni</a>, il testo viene salvato esclusivamente nel tuo browser (localStorage). Non viene inviato niente a noi, non viene salvato niente su un server e noi non possiamo leggere quello che scrivi.
+      </p>
+
+      <h2>Base giuridica del trattamento</h2>
+      <p>
+        I cookie tecnici vengono usati sulla base del legittimo interesse a poter distribuire il sito. I cookie statistici e pubblicitari vengono installati solo se hai dato il consenso nel banner dei cookie.
+      </p>
+
+      <h2>I tuoi diritti in base al GDPR</h2>
+      <p>
+        Hai il diritto di accedere ai dati che ti riguardano, di farli correggere e di farli cancellare, il diritto di limitare il trattamento, il diritto alla portabilità dei dati e il diritto di opposizione. Poiché, al di fuori degli eventuali messaggi e-mail, non conserviamo dati personali su di te, una richiesta riguarderà di solito proprio quelli.
+      </p>
+      <p>
+        Puoi presentare un reclamo al <a href="https://www.datatilsynet.no" target="_blank" rel="noopener">Datatilsynet, l’autorità norvegese per la protezione dei dati</a>, se ritieni che il trattamento violi le regole.
+      </p>
+
+      <h2>Come revocare il consenso</h2>
+      <p>
+        Puoi modificare o revocare il tuo consenso in qualsiasi momento dalle impostazioni dei cookie del sito, oppure cancellando i cookie dal tuo browser. Vedi la <a href="/it/cookie/">pagina sui cookie</a> per maggiori dettagli.
+      </p>
+
+      <h2>Contatti</h2>
+      <p>
+        Le domande su questa informativa puoi inviarle a <a href="mailto:hej@drommeguiden.no">hej@drommeguiden.no</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

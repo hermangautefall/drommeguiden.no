@@ -1,0 +1,68 @@
+---
+import { alternatesFor } from '../../lib/statiske-alternates';
+import Base from '../../layouts/Base.astro';
+import { getAuthor } from '../../data/authors';
+
+const author = getAuthor('default');
+const navn = author.navnPerSprak?.it ?? author.name;
+---
+
+<Base
+  lang="it"
+  tittel="Chi siamo"
+  beskrivelse="La Guida dei Sogni è qui per te, quando ti svegli con un sogno in testa. Scopri chi siamo e come lavoriamo sull’interpretazione dei sogni e sul sonno."
+  canonicalUrl="https://drommeguiden.no/it/chi-siamo/"
+  alternates={alternatesFor('omOss')}
+>
+  <div class="static-page">
+    <span class="static-label">Chi siamo</span>
+    <h1 class="static-title">Che cos’è La Guida dei Sogni</h1>
+
+    <div class="prose">
+      <p>
+        La Guida dei Sogni è qui per te, che ti svegli con un sogno in testa e vuoi sapere che cosa può significare. Consideriamo i sogni una fonte preziosa di conoscenza di sé — non magia e non divinazione, ma una finestra sull’inconscio che merita di essere presa sul serio.
+      </p>
+
+      <h2>Chi c’è dietro il sito</h2>
+      <p>La Guida dei Sogni è curata e scritta da <strong>{navn}</strong>.</p>
+
+      <h2>Perché questo sito esiste</h2>
+      <p>
+        Gran parte di quello che si trova sui sogni è fatta di elenchi di parole superficiali o di siti di divinazione senza basi serie. A noi è sembrato che l’argomento meriti di meglio — una fonte seria, calorosa e piacevole da leggere, che non riduce e non fa la mistica. Scriviamo perché i sogni fanno parte della vita umana, perché hanno affascinato le persone attraverso i secoli e in tutte le culture, e perché il linguaggio per immagini della notte merita lo stesso rispetto di quello del giorno.
+      </p>
+
+      <h2>Come lavoriamo sull’interpretazione dei sogni</h2>
+      <p>
+        Quando scriviamo di simboli onirici, mettiamo insieme tre fonti. L’<strong>eredità nordica</strong> ci offre un linguaggio simbolico locale, che nei libri dei sogni internazionali spesso manca. La <strong>psicologia junghiana</strong> ci dà un vocabolario per gli archetipi dell’inconscio, la persona e il processo di individuazione. Gli <strong>approcci comparativi tra culture e religioni</strong> portano prospettive dall’islam, dall’induismo, dal buddismo, dalle tradizioni indigene e dalle mitologie del mondo — perché i sogni non sono mai stati un fenomeno puramente locale.
+      </p>
+      <p>
+        Evitiamo di proposito le affermazioni assolute. Da noi non leggerai mai «questo sogno SIGNIFICA che…»; leggerai «può significare», «viene spesso letto come» e «chiediti». I sogni sono personali, e l’interpretazione resta sempre tua.
+      </p>
+
+      <h2>Come lavoriamo sul sonno</h2>
+      <p>
+        La sezione sul sonno poggia su basi diverse da quelle delle pagine sui sogni. Lì scriviamo di scienza del sonno, igiene del sonno e disturbi del sonno, sulla base di ricerche sottoposte a revisione paritaria, linee guida cliniche e raccomandazioni delle autorità sanitarie. Non diamo mai consigli medici concreti. I problemi di sonno che durano o che ti pesano vanno sempre valutati dal tuo medico di famiglia o da uno specialista del sonno.
+      </p>
+
+      <h2>Non siamo terapeuti</h2>
+      <p>
+        È importante che sia chiaro: non siamo psicologi, non siamo psichiatri, non siamo terapeuti e non siamo medici. I contenuti non sostituiscono l’assistenza sanitaria professionale. Offriamo <em>riflessione</em>, non <em>diagnosi</em>. Se convivi con incubi ricorrenti, gravi problemi di sonno, un trauma o un disturbo psichico, ti consigliamo vivamente di parlarne con il tuo medico di famiglia o con un professionista qualificato.
+      </p>
+
+      <h2>Correzioni e commenti</h2>
+      <p>
+        Commenti, correzioni e suggerimenti sono i benvenuti. Hai visto un errore di fatto, un passaggio poco chiaro, un simbolo che ti manca o una prospettiva culturale che abbiamo frainteso? <a href="/it/contatti/">Scrivici</a>.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .static-page { max-width: 720px; margin: 0 auto; }
+  .static-label { display: block; font-family: var(--font-nav); font-size: 11px; font-weight: 600;
+    letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 10px; }
+  .static-title { font-family: var(--font-heading); font-size: 36px; color: var(--color-text-heading);
+    margin-bottom: 32px; font-weight: 400; }
+  @media (min-width: 768px) { .static-title { font-size: 44px; } }
+  .prose h2 { margin-top: 2.5rem; }
+</style>

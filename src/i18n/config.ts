@@ -93,7 +93,7 @@ export type Lang = keyof typeof languages;
 
 export const defaultLang: Lang = 'nb';
 
-export const supportedLangs: Lang[] = ['nb', 'sv', 'da', 'de', 'en', 'fr', 'nl'];
+export const supportedLangs: Lang[] = ['nb', 'sv', 'da', 'de', 'en', 'fr', 'nl', 'it'];
 
 export const pathSegments = {
   nb: {
